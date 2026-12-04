@@ -1,0 +1,335 @@
+{
+ "A": [
+  "d12",
+  "c12",
+  "c14",
+  "d13",
+  "d15"
+ ],
+ "B": [
+  "bwv62",
+  "bwv298",
+  "bwv115",
+  "bwv340",
+  "bwv87"
+ ],
+ "C": [
+  "d01",
+  "d07",
+  "d03"
+ ],
+ "stats": {
+  "d12": {
+   "off": [
+    [
+     0,
+     81
+    ],
+    [
+     7,
+     88
+    ],
+    [
+     8,
+     89
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 8,
+   "key": "C minor"
+  },
+  "c12": {
+   "off": [
+    [
+     0,
+     87
+    ],
+    [
+     6,
+     93
+    ],
+    [
+     9,
+     96
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 9,
+   "key": "C minor"
+  },
+  "c14": {
+   "off": [
+    [
+     0,
+     83
+    ],
+    [
+     6,
+     89
+    ],
+    [
+     11,
+     94
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 8,
+   "key": "F# minor"
+  },
+  "d13": {
+   "off": [
+    [
+     0,
+     85
+    ],
+    [
+     4,
+     89
+    ],
+    [
+     12,
+     97
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 8,
+   "key": "A major"
+  },
+  "d15": {
+   "off": [
+    [
+     0,
+     88
+    ],
+    [
+     4,
+     92
+    ],
+    [
+     13,
+     101
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 12,
+   "key": "E major"
+  },
+  "bwv62": {
+   "off": [
+    [
+     0,
+     94
+    ],
+    [
+     54,
+     143
+    ],
+    [
+     54,
+     143
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 7,
+   "bars": 8,
+   "key": "G minor"
+  },
+  "bwv298": {
+   "off": [
+    [
+     0,
+     92
+    ],
+    [
+     40,
+     128
+    ],
+    [
+     40,
+     128
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 3,
+   "bars": 8,
+   "key": "C major"
+  },
+  "bwv115": {
+   "off": [
+    [
+     0,
+     79
+    ],
+    [
+     33,
+     112
+    ],
+    [
+     33,
+     112
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 2,
+   "bars": 8,
+   "key": "G major"
+  },
+  "bwv340": {
+   "off": [
+    [
+     0,
+     93
+    ],
+    [
+     38,
+     131
+    ],
+    [
+     38,
+     131
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 3,
+   "bars": 8,
+   "key": "A minor"
+  },
+  "bwv87": {
+   "off": [
+    [
+     0,
+     78
+    ],
+    [
+     28,
+     106
+    ],
+    [
+     28,
+     106
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 5,
+   "bars": 8,
+   "key": "D minor"
+  },
+  "d01": {
+   "off": [
+    [
+     0,
+     85
+    ],
+    [
+     1,
+     86
+    ],
+    [
+     10,
+     95
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 8,
+   "key": "C major"
+  },
+  "d07": {
+   "off": [
+    [
+     0,
+     87
+    ],
+    [
+     2,
+     89
+    ],
+    [
+     10,
+     97
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 8,
+   "key": "F major"
+  },
+  "d03": {
+   "off": [
+    [
+     0,
+     86
+    ],
+    [
+     3,
+     89
+    ],
+    [
+     10,
+     96
+    ]
+   ],
+   "parallels": [
+    0,
+    0,
+    0
+   ],
+   "later_note_kept": 0,
+   "bars": 12,
+   "key": "G major"
+  }
+ }
+}
