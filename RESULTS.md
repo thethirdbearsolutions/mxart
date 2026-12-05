@@ -252,3 +252,12 @@ Three findings for the knowledge base:
   `N_REPAIR_FLATTENS` caught in the act. `revise` now marks such notes.
 - **Still no line for:** a wrong chord at the final cadence (now at least shown: `revise` prints
   both last chords), a suspension, or a wrong note that happens not to disturb a measure.
+
+## 15. Base rates on 31,000 human pieces: the rules are styles
+
+Five new corpora (`corpora/`), predictions first, results in `bench/genres/RESULTS.md`. Parallel
+fifths per 1,000 moves in four-part writing: Palestrina 0.1, Bach 0.6 (365 chorales, replicating
+the 36), Classical quartets 1.3, hymns 1.9, Josquin's generation 3.3, shape-note 42.3 (in 91% of
+pieces). `W_LEAP` fires on 72 to 100% of chamber movements; `W_MONOTONE` on 44% of hymns. Six of
+nine predictions held. The run also exposed a bug: crossed voices a fourth apart were counted as
+fifths (fixed, tested; earlier Bach and model figures unchanged).

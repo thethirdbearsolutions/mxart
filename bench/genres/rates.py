@@ -24,20 +24,22 @@ def one(job):
         if 3 <= len(tr) <= 6 and d.grid % d.num == 0:
             tr.sort(key=lambda t: -sum(n.pitch for n in t.notes) / len(t.notes))
             snd = [{n.start + k: n for n in t.notes for k in range(n.dur)} for t in tr]
-            held = 2 * d.grid // d.num; p5 = p8 = mv = h5 = cross = 0; total = d.nbars * d.grid
+            held = 2 * d.grid // d.num; p5 = p8 = mv = h5 = cross = x4 = 0; total = d.nbars * d.grid
             for a, b in combinations(range(len(tr)), 2):
                 A, B = snd[a], snd[b]
                 for c in range(1, total):
                     x0, y0, x1, y1 = A.get(c - 1), B.get(c - 1), A.get(c), B.get(c)
                     if not (x0 and y0 and x1 and y1) or x0.pitch == x1.pitch or y0.pitch == y1.pitch: continue
                     mv += 1
-                    i0, i1 = (x0.pitch - y0.pitch) % 12, (x1.pitch - y1.pitch) % 12
+                    i0, i1 = abs(x0.pitch - y0.pitch) % 12, abs(x1.pitch - y1.pitch) % 12
+                    j0 = (x0.pitch - y0.pitch) % 12
+                    if j0 == (x1.pitch - y1.pitch) % 12 == 7 and i0 != 7 and (x1.pitch - x0.pitch) * (y1.pitch - y0.pitch) > 0: x4 += 1
                     if i0 == i1 and i0 in (0, 7) and (x1.pitch - x0.pitch) * (y1.pitch - y0.pitch) > 0:
                         if min(c - x0.start, c - y0.start) >= held: h5 += 1
                         elif i0: p5 += 1
                         else: p8 += 1
             low = [n for t in tr[1:] for n in t.notes]
-            rec.update(p5=p5, p8=p8, held=h5, moves=mv, low_off=sum(not d.on_beat(n.start) for n in low), low_n=len(low))
+            rec.update(p5=p5, p8=p8, crossed4=x4, held=h5, moves=mv, low_off=sum(not d.on_beat(n.start) for n in low), low_n=len(low))
     except TimeoutError: rec["err"] = "timeout"
     except Exception as e: rec["err"] = type(e).__name__
     finally: signal.alarm(0)
