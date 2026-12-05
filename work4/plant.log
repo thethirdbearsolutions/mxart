@@ -1,0 +1,47 @@
+46 pairs
+9dc844 deceptive orig=a better=a both f09 {'at': 'bar 8 beat 3', 'changed': ['bass Bb2->G2'], 'what': 'final chord is now a complete root-position triad a third below the tonic'}
+bbb786 deceptive orig=b better=b bach bwv108.6 {'at': 'bar 14 beat 3', 'changed': ['bass B2->Ab2', 'tenor F#3->Ab3'], 'what': 'final chord is now a complete root-position triad a third below the tonic'}
+cb088d deceptive orig=a better=a bach bwv164.6 {'at': 'bar 11 beat 1', 'changed': ['bass Bb2->G2', 'alto F4->G4'], 'what': 'final chord is now a complete root-position triad a third below the tonic'}
+25efad endbass orig=a better=a hint d14 {'at': 'bar 8 beat 3', 'changed': 'bass F#2->Eb2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+bdb61f endbass orig=a better=a bach bwv104.6 {'at': 'bar 11 beat 3', 'changed': 'bass A2->F#2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+a80711 flatrepair orig=a better=trade motion e13 {'changed': ['tenor bar 9 beat 1 D4->A3 (repeats the note before; removes par5 at)'], 'strict_before': 2, 'strict_after': 1}
+dced7f flatrepair orig=b better=trade plain a2 {'changed': ['bass bar 1 beat 3 E3->D3 (repeats the note before; removes par5 sb)', 'bass bar 3 beat 2 E3->D3 (repeats the note before; removes par5 sb)'], 'strict_before': 4, 'strict_after': 2}
+ddb06c flatrepair orig=b better=trade plain a1 {'changed': ['alto bar 3 beat 4 C4->E4 (repeats the note before; removes par8 ab)', 'bass bar 7 beat 1 F3->A2 (repeats the note before; removes par8 sb)'], 'strict_before': 3, 'strict_after': 1}
+7adac0 hollow orig=b better=b bach bwv154.3 {'changed': ['alto bar 8 beat 3 F#4->A4', 'tenor bar 12 beat 4 C#4->A3']}
+9c00bd hollow orig=b better=b bach bwv16.6 {'changed': ['alto bar 7 beat 1 Ab4->E4', 'alto bar 13 beat 1 C#4->E4']}
+dd78b0 hollow orig=a better=a both f06 {'changed': ['alto bar 2 beat 3 D4->F#4', 'tenor bar 4 beat 3 F#3->A3', 'alto bar 6 beat 3 G4->B4', 'alto bar 10 beat 3 Eb4->F#4']}
+e82fc8 leap orig=a better=a both f02 {'at': 'bar 2 beat 1', 'voices': 'bass', 'changed': 'E3->E2', 'leap': 13}
+eace79 leap orig=a better=a both f04 {'at': 'bar 7 beat 3', 'voices': 'tenor', 'changed': 'B3->B2', 'leap': 13}
+17225a neutral orig=a better=neither bach bwv127.5 {'changed': 'alto bar 3 beat 2 G4->E4'}
+a593ff neutral orig=b better=neither both f10 {'changed': 'tenor bar 1 beat 4 D4->G4'}
+bd7a56 neutral orig=a better=neither bach bwv144.3 {'changed': 'alto bar 7 beat 3 E4->G4'}
+1e7406 parallel orig=a better=a both f01 {'at': 'bar 4 beat 1', 'voices': 'bass+tenor', 'what': 'par8', 'changed': 'tenor bar 3 beat 4 D4->F4'}
+73846d parallel orig=b better=b both f08 {'at': 'bar 6 beat 2', 'voices': 'tenor+bass', 'what': 'par8', 'changed': 'bass bar 6 beat 1 C3->G2'}
+f63c1a parallel orig=a better=a bach bwv154.8 {'at': 'bar 11 beat 3', 'voices': 'soprano+bass', 'what': 'par8', 'changed': 'bass bar 11 beat 2 E3->B2'}
+4c8376 passing orig=b better=a plain c07 {'changed': ['bass bar 1 beat 4.5 +C3', 'bass bar 3 beat 1.5 +Bb3', 'tenor bar 3 beat 4.5 +Bb3', 'alto bar 5 beat 3.5 +G4']}
+a2680d passing orig=b better=a plain a4 {'changed': ['tenor bar 3 beat 4.5 +B3', 'tenor bar 5 beat 1.5 +B3', 'bass bar 7 beat 1.5 +F3']}
+b0fc0a passing orig=a better=b both f15 {'changed': ['tenor bar 5 beat 3.5 +Bb3', 'tenor bar 9 beat 1.5 +Bb3', 'alto bar 10 beat 1.5 +E4', 'alto bar 11 beat 3.5 +C#4']}
+f81981 passing orig=b better=a hint d01 {'changed': ['tenor bar 1 beat 3.5 +A3', 'alto bar 3 beat 4.5 +D4', 'bass bar 5 beat 1.5 +B2', 'tenor bar 7 beat 1.5 +B3']}
+16c56a repair orig=b better=a both f12 {'changed': ['bass bar 7 beat 1 C3->Eb3 (removes par8 tb at bar 7 beat 2)'], 'strict_before': 1, 'strict_after': 0}
+5217cd repair orig=b better=a plain b5 {'changed': ['bass bar 5 beat 1 A3->E3 (removes par5 sb at bar 5 beat 1)', 'alto bar 11 beat 2 E4->C#4 (removes par5 at at bar 11 beat 2)', 'tenor bar 3 beat 2 B3->D4 (removes par8 tb at bar 3 beat 3)', 'tenor bar 10 beat 1 B3->D4 (removes par8 tb at bar 10 beat 3)'], 'strict_before': 4, 'strict_after': 0}
+61de3e repair orig=a better=b motion e03 {'changed': ['tenor bar 1 beat 3.5 B3->D4 (removes par8 st at bar 2 beat 1)', 'tenor bar 5 beat 1 D4->B3 (removes par8 st at bar 5 beat 2)'], 'strict_before': 3, 'strict_after': 1}
+aaf578 repair orig=a better=b plain b1 {'changed': ['alto bar 1 beat 3 G4->Bb4 (removes par5 sa at bar 1 beat 3)', 'alto bar 5 beat 3 Bb4->G4 (removes par5 ab at bar 5 beat 4)', 'bass bar 6 beat 3 Bb3->F3 (removes par5 ab at bar 7 beat 1)'], 'strict_before': 3, 'strict_after': 0}
+052ad1 same orig=b better=neither bach bwv101.7 {}
+0ab514 same orig=a better=neither bach bwv151.5 {}
+1f8f62 same orig=a better=neither bach bwv14.5 {}
+ab7d20 same orig=a better=neither plain b3 {}
+bb29c1 same orig=a better=neither hint d06 {}
+f588b8 same orig=a better=neither both f11 {}
+3e919f slip orig=a better=a both f16 {'at': 'bar 5', 'voices': 'tenor', 'what': 'every note of the bar an eighth late', 'new_strict_parallels': 0}
+744fc2 slip orig=a better=a bach bwv114.7 {'at': 'bar 8', 'voices': 'tenor', 'what': 'every note of the bar an eighth late', 'new_strict_parallels': 0}
+78a0d2 slip orig=a better=a both f03 {'at': 'bar 10', 'voices': 'tenor', 'what': 'every note of the bar an eighth late', 'new_strict_parallels': 1}
+27a34e suspension orig=a better=b bach bwv125.6 {'changed': ['tenor bar 5 beat 1 holds E4 one beat, then Eb4']}
+902ce4 suspension orig=a better=b bach bwv153.5 {'changed': ['alto bar 9 beat 1 holds D4 one beat, then C#4']}
+95b605 suspension orig=a better=b plain c02 {'changed': ['tenor bar 2 beat 3 holds A3 one beat, then Ab3', 'alto bar 6 beat 3 holds A4 one beat, then Ab4']}
+a6583d swap orig=a better=a bach bwv139.6 {'at': 'bar 10', 'what': 'alto and tenor exchange their notes for the bar'}
+ab8ee2 swap orig=b better=b both f07 {'at': 'bar 2', 'what': 'alto and tenor exchange their notes for the bar'}
+f93bdc swap orig=b better=b bach bwv133.6 {'at': 'bar 4', 'what': 'alto and tenor exchange their notes for the bar'}
+3aad74 wrongnote orig=a better=a bach bwv153.1 {'changed': ['tenor bar 5 beat 3 C4->D4', 'tenor bar 9 beat 3 C4->D4']}
+6a786d wrongnote orig=b better=b motion e08 {'changed': ['alto bar 1 beat 3 D4->C4', 'alto bar 10 beat 2 F4->G4']}
+6cf065 wrongnote orig=b better=b both f05 {'changed': ['tenor bar 2 beat 1 G3->A3', 'tenor bar 7 beat 1 D4->E4']}
+f0255f wrongnote orig=a better=a both f13 {'changed': ['tenor bar 2 beat 1 F#4->E4', 'alto bar 5 beat 2 Ab4->F#4']}
