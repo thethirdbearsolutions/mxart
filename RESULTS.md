@@ -153,3 +153,26 @@ Sixteen fresh chorales, prediction registered first (`bench/sentence-motion/`). 
 attacks off the beat went from 5.6% to 14.1% against Bach's 24.8%; parallel fifths went from 6.3
 to 8.2 per 1,000 moves and parallel octaves from 0 to 4.4. One sentence gets a little over half
 way and makes the other fault worse.
+
+## 10. Two gaps the blind reader found in the parallel check, measured
+
+The sibling session that reads our work blind pointed out that `W_PARALLEL_*` compares adjacent
+cells only, so it misses (a) a parallel with a short rest between the two chords and (b) a
+parallel between the notes on consecutive beats when something moves in between. Before adding
+either check, both were counted on the corpora (`bench/gaps/gaps.py`, output in
+`bench/gaps/results.txt`). Rates are per 1,000 beat-to-beat moves where both voices change.
+
+| set | pieces | shipped check | across a rest | beat to beat |
+|---|---|---|---|---|
+| Bach | 36 | 1.1 (6 pieces) | 0 | 5.4 (18 pieces) |
+| model, no sentence | 26 | 13.8 (19) | 0 | 1.4 (4) |
+| model, fifths sentence | 16 | 1.8 (3) | 0 | 1.2 (2) |
+| model, motion sentence | 16 | 18.4 (14) | 0 | 8.7 (9) |
+| model, both sentences | 16 | 3.8 (6) | 0 | 4.4 (5) |
+
+- **Across a rest**: a real hole in the code, but nothing in 110 pieces falls into it. Worth
+  closing because it is cheap and a repairing model could learn to hide a parallel behind a
+  rest; not worth a claim.
+- **Beat to beat**: Bach does it in half his chorales, four times as often as the plain model
+  set. It tracks how much the lower voices move, not how well the piece is written. As a
+  warning it would run backwards, the same way `W_CLASH` and `W_OFF_KEY` did. Not added.
