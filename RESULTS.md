@@ -199,3 +199,17 @@ need no key, and puts them against a reference like the others:
 
 These were fitted with the key open, so they count as hypotheses until a fresh packet tests
 them. The first looks like a check; the second is only a measure.
+
+## 12. The third blind read: the two chord measures held; improvements stay invisible
+
+A fresh packet of 55 chorales (20 Bach, 35 model, none seen before; 22 untouched, ten kinds of
+change, four of them new), read with shipped commands only and rules fixed in advance
+(`relay/003-*`). The four kinds that have a shipped line were found 12 of 12 in the right place,
+including the two measures added after packet 2: "last chord is a triad on its bass" 3 of 3 with
+no false alarm in 52 other files, and "no third" at a 16% cut 4 of 4 with none. The six kinds with
+no line were found 0 of 21, among them all 12 improvements. Overall 30 of 55 files were called
+correctly, short of the 65% I had put at 45%. Six of seven registered expectations held.
+
+Two things to carry forward. `W_LEAP` fires on 2 of 20 fresh Bach chorales as written, so its
+threshold now has a false-alarm rate. And a single file cannot show an improvement: that needs a
+before and an after.
