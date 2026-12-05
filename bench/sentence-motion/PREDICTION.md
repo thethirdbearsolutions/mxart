@@ -30,3 +30,27 @@ without a sentence, 0.6 with the parallel-fifths sentence, 0.7 in Bach.
 **What would be interesting either way.** If the share barely moves, motion is unlike parallel
 fifths: knowing the rule is not enough, and a check or an edit step has a job. If it moves but
 parallels rise, the two sentences have to be tested together.
+
+## Result, 2026-12-05 (appended after scoring; nothing above was changed)
+
+Raw output is in `results.txt`; the sixteen chorales and their scripts are in `bench/model/chorale_motion/`.
+
+| | Lower-voice attacks off the beat, median (range) | Parallel 5ths / 8ves per 1,000 moves | Voices on one pitch | Bars with a new rhythm |
+|---|---|---|---|---|
+| No sentence (15) | 5.6% (0 to 10) | 6.3 / 0.0 | 5 | 38% |
+| Parallel-fifths sentence (16) | 3.4% (1 to 8) | 0.6 / 0.6 | 3 | 38% |
+| Motion sentence (16) | 14.1% (9 to 20) | 8.2 / 4.4 | 1 | 62% |
+| Bach, 36 chorales | 24.8% (3 to 51) | 0.7 / 0.1 | 0 | 72% |
+
+1. Median at least 15%: **missed, narrowly** (14.1%). Seven of sixteen pieces reach 15%.
+2. Does not reach Bach's median: **held**. No piece reaches 24.8%; the highest is 20%.
+3. Parallel fifths worse than with no sentence: **held** (8.2 against 6.3 on the same scorer), and
+   parallel octaves went from none to 4.4. Thirteen of sixteen pieces have a mid-phrase parallel.
+4. Fewer voices parked on one pitch: **held** (1 in 16 pieces against 5 in 15).
+
+Reading: the sentence moves every piece (the lowest motion chorale is as busy as the busiest
+unprompted one) but gets a little over half way to Bach, and the extra motion comes with more
+parallels. Motion is not like parallel fifths: one sentence does not close it, and it trades
+against the other fault. Composing took longer too (median about 5 minutes against about 4).
+
+Not tested: both sentences together.

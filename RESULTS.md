@@ -145,3 +145,11 @@ voices of the 26 chorales without the sentence (5 altos, 3 tenors), and on 3 of 
 One listener, blind, preferred the chorale as written over its repair in 6 of 9 pairs, and
 never heard a parallel fifth as wrong. The full record, the corrected reading of it, and the
 questions it opened are in `listening/round1/README.md`.
+
+## 9. A sentence for motion (2026-12-05)
+
+"Let the lower voices move between the beats with passing notes and suspensions, as Bach's do."
+Sixteen fresh chorales, prediction registered first (`bench/sentence-motion/`). Lower-voice
+attacks off the beat went from 5.6% to 14.1% against Bach's 24.8%; parallel fifths went from 6.3
+to 8.2 per 1,000 moves and parallel octaves from 0 to 4.4. One sentence gets a little over half
+way and makes the other fault worse.

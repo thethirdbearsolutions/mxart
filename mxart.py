@@ -861,6 +861,11 @@ KB = {
         evidence=["Attacks off the beat, median per voice: model chorales 1 to 3%, Bach 20%, Corelli 32%, Haydn 42%, "
                   "Buxtehude 52%. Bars with a rhythm not heard before: model 38%, Bach 69%.",
                   "The parallel-fifths sentence did not move it (3.4% with and without).",
+                  "The sentence below, tried on 16 chorales with the prediction registered first: lower-voice attacks off "
+                  "the beat rose from 5.6% to 14.1% (Bach 24.8%); every piece moved and none reached Bach's median. Bars "
+                  "with a new rhythm rose from 38% to 62% (Bach 72%).",
+                  "It costs parallels: fifths 8.2 and octaves 4.4 per 1000 moves against 6.3 and 0.0 without it, in 13 of "
+                  "16 pieces. Use it together with the parallel-fifths sentence and check the result; the pair is untested.",
                   "Model folk melodies are closer: 20% off the beat against 34% in Essen."],
         exceptions=["Not a fault. A hymn in plain block chords is a legitimate thing to want."],
         remedy="Let the lower voices move between the beats with passing notes and suspensions, as Bach's do."),
