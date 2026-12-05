@@ -1,0 +1,13 @@
+mxart 1
+tempo 66
+time 3/4
+grid 6
+
+@track right program=0 vel=80
+| .  .  .  .  A5 - | G5 - A5 - E5 - | E5 - - - A5 - |
+| G5 - F#5 - E5 - | E5 - - - D5 F5 | A5 - - - G5 - |
+| E5 - E5 - C6 - | B5 - - - F#5 - | A5+E6+A6 - - - - - |
+@track left program=0 vel=70
+| D2+A2 - C4+E4 - - - | D2+A2 - B3+E4 - - - | D2+A2 - C4+E4 - - - |
+| D2+A2 - B3+F#4 - - - | Bb1+F2 - A3+D4 - - - | Bb1+F2 - C4+E4 - - - |
+| G1+D2 - A3+C4 - - - | E1+B1 - G#3+D4 - - - | D1+A1+E3 - - - - - |

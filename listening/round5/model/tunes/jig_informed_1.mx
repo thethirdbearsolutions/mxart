@@ -1,0 +1,15 @@
+mxart 1
+tempo 180
+time 6/8
+grid 6
+key D major
+
+@track fiddle program=40 vel=95
+| F#5 E5 D5 A4 F#4 A4 | B4 C#5 D5 E5 C#5 A4 |
+| F#5 E5 D5 A4 F#4 A4 | B4 G4 E4 F#4 G4 A4 |
+| F#5 E5 D5 A4 F#4 A4 | B4 C#5 D5 E5 F#5 G5 |
+| A5 F#5 D5 E5 C#5 A4 | D5 - - - - - |
+| F#5 G5 A5 A5 F#5 D5 | G5 F#5 G5 E5 C#5 A4 |
+| F#5 G5 A5 A5 F#5 D5 | E5 F#5 G5 F#5 E5 D5 |
+| F#5 G5 A5 B5 A5 F#5 | G5 F#5 E5 E5 C#5 A4 |
+| B4 C#5 D5 E5 C#5 A4 | D5 - - - - - |

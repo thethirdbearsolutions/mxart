@@ -1,0 +1,47 @@
+mxart 1
+tempo 120
+time 4/4
+grid 16
+key D minor
+
+@track p1 program=80 vel=90
+| D5 - - E5 F5 - E5 - D5 - - - A4 - D5 - |
+| F5 - - - - - E5 D5 A#4 - - - D5 - - - |
+| E5 - - F5 G5 - F5 - E5 - - - C5 - E5 - |
+| E5 - - - C#5 - D5 - E5 - - - - . A4 C#5 |
+| D5 - - E5 F5 - A5 - G5 - - - F5 - E5 - |
+| F5 - - - D5 - A#4 - D5 - - F5 E5 - D5 - |
+| G5 - - - - - F5 E5 D5 - - - A#4 - D5 - |
+| E5 - - - - - - - C#5 - E5 - A4 - - . |
+| A#4 - D5 - F5 - - - G5 - F5 - D5 - - - |
+| C5 - E5 - G5 - - - A5 - G5 - E5 - - - |
+| F5 - - E5 D5 - - - A4 - - - D5 - F5 - |
+| E5 - - - - - D5 C#5 E5 - - - C#5 - A4 - |
+
+@track p2 program=80 vel=80
+| F4 - A4 - D4 - A4 - F4 - A4 - D4 - A4 - |
+| D4 - F4 - A#3 - F4 - D4 - F4 - A#4 - F4 - |
+| E4 - G4 - C4 - G4 - E4 - G4 - C5 - G4 - |
+| E4 - A4 - C#4 - A4 - E4 - A4 - G4 - E4 - |
+| D4 - F4 - A4 - F4 - D4 - F4 - A4 G4 F4 E4 |
+| F4 - A#4 - D4 - A#4 - F4 - D4 - A#3 - D4 F4 |
+| A#4 - D4 - G4 - D4 - A#4 - G4 - D4 - G4 A#4 |
+| C#4 - E4 - A4 - E4 - C#4 E4 A4 - G4 - E4 - |
+| D4 - F4 - A#3 - F4 - D4 - F4 - A#4 - F4 - |
+| G4 - C5 - E4 - C5 - G4 - E4 - C4 - E4 G4 |
+| F4 - A4 - D4 - A4 - F4 - A4 - D4 - A4 - |
+| A4 - E4 - C#4 - E4 - A4 G4 E4 - C#4 - E4 - |
+
+@track tr program=38 vel=90
+| D3 - . D3 A3 - . . D3 - . A2 D3 - A3 . |
+| A#2 - . A#2 F3 - . . A#2 - . F3 A#3 - F3 . |
+| C3 - . C3 G3 - . . C3 - . G3 C4 - G3 . |
+| A2 - . A2 E3 - . . A2 - . E3 A3 - E3 . |
+| D3 - . D3 A3 - . . D3 - . A2 D3 - A3 . |
+| A#2 - . A#2 F3 - . . A#2 - . F3 A#3 - F3 . |
+| G2 - . G2 D3 - . . G3 - . D3 A#2 - D3 . |
+| A2 - . A2 E3 - . . A3 - . E3 C#3 - A2 . |
+| A#2 - . A#2 F3 - . . A#2 - . F3 A#3 - F3 . |
+| C3 - . C3 G3 - . . C3 - . G3 C4 - G3 . |
+| D3 - . D3 A3 - . . D3 - . A2 D3 - A3 . |
+| A2 - . A2 E3 - . . A3 - . E3 C#3 - A2 . |

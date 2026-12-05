@@ -1,0 +1,11 @@
+mxart 1
+tempo 72
+time 3/4
+grid 6
+
+@track right program=0 vel=80
+| .  .  C#5 - -  - | C#5 - -  - F#5 - | E5 - D#5 - B4 - | C#5 - - - - - | C#5 - F#5 - A5 - |
+| G#5 - - - E5 - | E5 - D5 - B4 - | C#5+F#5 - - - - - | B4 - - - C#5 - | E5+B5 - - - A6 - |
+@track left program=0 vel=70
+| A1 - E3+G#3+B3 - - - | E1 - D3+F#3+B3 - - - | A1 - E3+G#3+B3 - - - | E1 - D3+F#3+B3 - - - | A1 - E3+G#3+B3 - - - |
+| F#1 - C#3+E3+A3 - - - | F#1 - E3+G3+B3 - - - | B1 - F#3+A3+D4 - - - | E1 - D3+F#3+B3 - - - | A1 - - - E2+B2 - |
