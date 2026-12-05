@@ -1,0 +1,10 @@
+mx/8fa61a77.mx: 12 bars, 3/4, grid 12, 76 bpm, no key, 28.4 s
+  soprano  program 19   28 notes  E4..F#5  most used C#5 25%  largest leap 7
+           9 of 12 bars are new material: bar 8 = bar 4 -11, bar 11 = bar 9 +7, bar 12 = bar 4 -2
+  alto     program 19   32 notes  B3..A4  most used F#4 28%  largest leap 5
+           10 of 12 bars are new material: bar 11 = bar 3 +5, bar 12 = bar 4 +5
+  tenor    program 19   30 notes  D#3..C#4  most used G#3 27%  largest leap 7
+           11 of 12 bars are new material: bar 12 = bar 8
+  bass     program 19   30 notes  E2..E3  most used C#3 23%  largest leap 12
+           9 of 12 bars are new material: bar 7 = bar 4 +3, bar 8 = bar 4 -4, bar 12 = bar 4 +5
+no warnings

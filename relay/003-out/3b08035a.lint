@@ -1,0 +1,14 @@
+mx/3b08035a.mx: 10 bars, 4/4, grid 16, 76 bpm, no key, 31.6 s
+  soprano  program 19   35 notes  G4..F5  most used A#4 20%  largest leap 5
+           10 of 10 bars are new material
+  alto     program 19   38 notes  B3..G#4  most used D4 24%  largest leap 5
+           10 of 10 bars are new material
+  tenor    program 19   39 notes  F3..D4  most used G3 26%  largest leap 5
+           10 of 10 bars are new material
+  bass     program 19   42 notes  D2..G3  most used D3 24%  largest leap 12
+           9 of 10 bars are new material: bar 6 = bar 4 +2
+  not listed: 0 line(s) of notes outside the key, 2 semitone clash(es), 0 voice crossing(s). Written music is full of all three; lint --harmony lists them
+W_PARALLEL_5TH (bar 9 beat 1): tenor and bass move A3/D3 to D4/G3, after a held note (fine if that is a phrase break)
+W_PARALLEL_8VE (bar 5 beat 1): soprano and tenor move A#4/A#3 to D5/D4, after a held note (fine if that is a phrase break)
+W_PARALLEL_8VE (bar 7 beat 2): alto and bass move G4/G3 to F4/F3
+3 warning(s)

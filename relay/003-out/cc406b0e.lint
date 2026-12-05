@@ -1,0 +1,12 @@
+mx/cc406b0e.mx: 11 bars, 4/4, grid 16, 76 bpm, no key, 34.7 s
+  soprano  program 19   47 notes  D4..D5  most used A4 26%  largest leap 7
+           11 of 11 bars are new material
+  alto     program 19   49 notes  A#3..A4  most used D4 35%  largest leap 7
+           11 of 11 bars are new material
+  tenor    program 19   48 notes  D3..G4  most used A#3 17%  largest leap 12
+           11 of 11 bars are new material
+  bass     program 19   52 notes  G2..A#3  most used D3 23%  largest leap 12
+           11 of 11 bars are new material
+  not listed: 0 line(s) of notes outside the key, 2 semitone clash(es), 1 voice crossing(s). Written music is full of all three; lint --harmony lists them
+W_PARALLEL_5TH (bar 7 beat 4): tenor and bass move E3/A2 to A3/D3
+1 warning(s)

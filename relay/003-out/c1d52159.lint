@@ -1,0 +1,11 @@
+mx/c1d52159.mx: 8 bars, 4/4, grid 16, 76 bpm, no key, 25.3 s
+  soprano  program 19   28 notes  F#4..E5  most used B4 32%  largest leap 5
+           8 of 8 bars are new material
+  alto     program 19   32 notes  C#4..G#4  most used F#4 47%  largest leap 5
+           8 of 8 bars are new material
+  tenor    program 19   32 notes  G#3..D#4  most used B3 38%  largest leap 7
+           8 of 8 bars are new material
+  bass     program 19   31 notes  F#2..B3  most used F#3 23%  largest leap 12
+           8 of 8 bars are new material
+  not listed: 0 line(s) of notes outside the key, 2 semitone clash(es), 0 voice crossing(s). Written music is full of all three; lint --harmony lists them
+no warnings

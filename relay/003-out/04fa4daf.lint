@@ -1,0 +1,13 @@
+mx/04fa4daf.mx: 8 bars, 4/4, grid 16, 76 bpm, no key, 25.3 s
+  soprano  program 19   28 notes  D4..D5  most used G4 18%  largest leap 9
+           7 of 8 bars are new material: bar 6 = bar 2 -5
+  alto     program 19   29 notes  A3..G4  most used D4 24%  largest leap 5
+           8 of 8 bars are new material
+  tenor    program 19   29 notes  E3..D4  most used F3 28%  largest leap 7
+           8 of 8 bars are new material
+  bass     program 19   29 notes  F2..G3  most used C3 28%  largest leap 7
+           8 of 8 bars are new material
+  not listed: 0 line(s) of notes outside the key, 1 semitone clash(es), 0 voice crossing(s). Written music is full of all three; lint --harmony lists them
+W_PARALLEL_5TH (bar 1 beat 3): soprano and bass move G4/C3 to A4/D3
+W_PARALLEL_5TH (bar 3 beat 2): soprano and bass move G4/C3 to A4/D3
+2 warning(s)

@@ -1,0 +1,12 @@
+mx/aae1ef9d.mx: 13 bars, 4/4, grid 16, 76 bpm, no key, 41.1 s
+  soprano  program 19   48 notes  D4..E5  most used A4 23%  largest leap 12
+           13 of 13 bars are new material
+  alto     program 19   58 notes  A3..B4  most used F#4 28%  largest leap 9
+           12 of 13 bars are new material: bar 13 = bar 9
+  tenor    program 19   59 notes  E3..F#4  most used B3 24%  largest leap 7
+           13 of 13 bars are new material
+  bass     program 19   81 notes  G2..D4  most used E3 16%  largest leap 17
+           13 of 13 bars are new material
+  not listed: 0 line(s) of notes outside the key, 7 semitone clash(es), 0 voice crossing(s). Written music is full of all three; lint --harmony lists them
+W_LEAP (track bass, bar 5 beat 3): A2 to D4 is 17 semitones
+1 warning(s)

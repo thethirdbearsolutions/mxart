@@ -1,0 +1,12 @@
+mx/83b6d6ca.mx: 10 bars, 4/4, grid 16, 76 bpm, no key, 31.6 s
+  soprano  program 19   34 notes  E4..E5  most used B4 21%  largest leap 5
+           9 of 10 bars are new material: bar 6 = bar 2 -5
+  alto     program 19   37 notes  B3..A4  most used G4 38%  largest leap 5
+           9 of 10 bars are new material: bar 10 = bar 6 +3
+  tenor    program 19   44 notes  F#3..E4  most used D4 25%  largest leap 5
+           10 of 10 bars are new material
+  bass     program 19   43 notes  D2..A3  most used D3 19%  largest leap 12
+           10 of 10 bars are new material
+W_PARALLEL_5TH (bar 3 beat 2): soprano and bass move B4/E3 to A4/D3
+W_PARALLEL_5TH (bar 9 beat 1): alto and tenor move D4/G3 to G4/C4
+2 warning(s)

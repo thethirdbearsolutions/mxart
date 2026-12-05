@@ -1,0 +1,11 @@
+mx/aabc48e7.mx: 13 bars, 4/4, grid 16, 76 bpm, no key, 41.1 s
+  soprano  program 19   44 notes  E4..D5  most used G4 23%  largest leap 5
+           11 of 13 bars are new material: bar 10 = bar 2, bar 11 = bar 3
+  alto     program 19   45 notes  A3..A4  most used D4 31%  largest leap 5
+           12 of 13 bars are new material: bar 9 = bar 7
+  tenor    program 19   42 notes  D3..E4  most used G3 38%  largest leap 7
+           12 of 13 bars are new material: bar 9 = bar 7
+  bass     program 19   44 notes  G2..G3  most used C3 18%  largest leap 12
+           13 of 13 bars are new material
+  not listed: 0 line(s) of notes outside the key, 6 semitone clash(es), 1 voice crossing(s). Written music is full of all three; lint --harmony lists them
+no warnings

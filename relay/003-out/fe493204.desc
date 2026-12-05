@@ -1,0 +1,11 @@
+mx/fe493204.mx: median over its voices, against 36 pieces under /home/user/mxbench/human/chorale
+  attacks off the beat, %                    14.3   reference   21.0  (middle 80%: 14.1 to 28.6)
+  bars with a rhythm not heard before, %     60.0   reference   72.7  (middle 80%: 50.0 to 88.5)
+  different note lengths                      3.5   reference    4.5  (middle 80%: 3.0 to 5.0)
+  time spent resting, %                       0.0   reference    7.5  (middle 80%: 0.0 to 10.4)
+  repeated notes, %                          16.9   reference   15.7  (middle 80%: 9.9 to 22.0)
+  moves by step, %                           61.4   reference   65.1  (middle 80%: 59.4 to 73.1)
+  leaps of a fifth or more, %                 2.6   reference    3.3  (middle 80%: 1.2 to 5.3)
+  most-used pitch, % of notes                26.2   reference   24.1  (middle 80%: 21.2 to 30.0)
+  beats where the chord has no third, %       7.5   reference    3.8  (middle 80%: 0.0 to 8.3)
+  last chord is a triad on its bass (100 = yes)  100.0   reference  100.0  (middle 80%: 100.0 to 100.0)

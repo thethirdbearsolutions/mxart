@@ -1,0 +1,15 @@
+mx/f03fa477.mx: 12 bars, 3/4, grid 12, 76 bpm, no key, 28.4 s
+  soprano  program 19   27 notes  F4..D5  most used A4 26%  largest leap 5
+           9 of 12 bars are new material: bar 6 = bar 1 +2, bar 8 = bar 4 +5, bar 12 = bar 4 -2
+  alto     program 19   36 notes  C4..G4  most used F4 39%  largest leap 4
+           11 of 12 bars are new material: bar 10 = bar 5
+  tenor    program 19   33 notes  F3..D4  most used A3 27%  largest leap 5
+           11 of 12 bars are new material: bar 11 = bar 8
+  bass     program 19   35 notes  F2..A#3  most used C3 20%  largest leap 13
+           11 of 12 bars are new material: bar 12 = bar 8 -7
+  not listed: 0 line(s) of notes outside the key, 2 semitone clash(es), 0 voice crossing(s). Written music is full of all three; lint --harmony lists them
+W_LEAP (track bass, bar 3 beat 2): A#3 to A2 is 13 semitones
+W_PARALLEL_5TH (bar 1 beat 3): alto and tenor move D4/G3 to C4/F3
+W_PARALLEL_8VE (bar 2 beat 1): soprano and tenor move A4/A3 to C5/C4
+W_PARALLEL_8VE (bar 5 beat 2): soprano and tenor move C5/C4 to A4/A3
+4 warning(s)

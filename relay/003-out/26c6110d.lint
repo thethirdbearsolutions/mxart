@@ -1,0 +1,10 @@
+mx/26c6110d.mx: 8 bars, 4/4, grid 16, 76 bpm, no key, 25.3 s
+  soprano  program 19   28 notes  F#4..A5  most used E5 21%  largest leap 8
+           7 of 8 bars are new material: bar 7 = bar 3 +5
+  alto     program 19   29 notes  D#4..C#5  most used E4 31%  largest leap 9
+           8 of 8 bars are new material
+  tenor    program 19   28 notes  A3..G#4  most used B3 25%  largest leap 5
+           8 of 8 bars are new material
+  bass     program 19   29 notes  C#3..C#4  most used A3 24%  largest leap 9
+           7 of 8 bars are new material: bar 6 = bar 2 -3
+no warnings

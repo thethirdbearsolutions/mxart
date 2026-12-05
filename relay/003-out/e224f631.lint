@@ -1,0 +1,12 @@
+mx/e224f631.mx: 12 bars, 3/4, grid 12, 76 bpm, no key, 28.4 s
+  soprano  program 19   30 notes  E4..A5  most used B4 17%  largest leap 8
+           8 of 12 bars are new material: bar 5 = bar 2 -4, bar 8 = bar 4 +1, bar 10 = bar 3 -7, bar 12 = bar 4 -14
+  alto     program 19   32 notes  B3..C5  most used G4 28%  largest leap 7
+           12 of 12 bars are new material
+  tenor    program 19   32 notes  F#3..E4  most used B3 25%  largest leap 5
+           11 of 12 bars are new material: bar 12 = bar 8 -3
+  bass     program 19   35 notes  E2..B3  most used E3 20%  largest leap 12
+           11 of 12 bars are new material: bar 12 = bar 8 -3
+W_PARALLEL_5TH (bar 5 beat 1): soprano and alto move F#5/B4 to B4/E4, after a held note (fine if that is a phrase break)
+W_PARALLEL_5TH (bar 6 beat 2): alto and tenor move G4/C4 to A4/D4
+2 warning(s)

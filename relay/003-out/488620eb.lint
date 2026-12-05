@@ -1,0 +1,11 @@
+mx/488620eb.mx: 12 bars, 3/4, grid 12, 76 bpm, no key, 28.4 s
+  soprano  program 19   29 notes  G4..F#5  most used B4 24%  largest leap 5
+           8 of 12 bars are new material: bar 7 = bar 4 +7, bar 9 = bar 2, bar 11 = bar 4, bar 12 = bar 8 -7
+  alto     program 19   30 notes  D4..A4  most used G4 40%  largest leap 4
+           9 of 12 bars are new material: bar 9 = bar 1 +5, bar 11 = bar 4, bar 12 = bar 8 -4
+  tenor    program 19   30 notes  G3..E4  most used D4 27%  largest leap 5
+           11 of 12 bars are new material: bar 12 = bar 4 -3
+  bass     program 19   29 notes  G2..G3  most used D3 21%  largest leap 8
+           7 of 12 bars are new material: bar 7 = bar 4 -5, bar 8 = bar 4, bar 10 = bar 1 -7, bar 11 = bar 4, bar 12 = bar 4 -7
+  not listed: 0 line(s) of notes outside the key, 2 semitone clash(es), 0 voice crossing(s). Written music is full of all three; lint --harmony lists them
+no warnings

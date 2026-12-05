@@ -1,0 +1,14 @@
+mx/1d592a8b.mx: 12 bars, 3/4, grid 12, 76 bpm, no key, 28.4 s
+  soprano  program 19   24 notes  G4..E5  most used A4 21%  largest leap 9
+           9 of 12 bars are new material: bar 8 = bar 4 -2, bar 9 = bar 6, bar 12 = bar 4 -2
+  alto     program 19   23 notes  C4..A4  most used E4 30%  largest leap 5
+           6 of 12 bars are new material: bar 5 = bar 2 +5, bar 7 = bar 4 -3, bar 8 = bar 6, bar 9 = bar 1 +5, bar 10 = bar 1 +2, bar 12 = bar 6 -2
+  tenor    program 19   22 notes  F#3..B3  most used G3 45%  largest leap 3
+           6 of 12 bars are new material: bar 5 = bar 1, bar 6 = bar 4 +2, bar 8 = bar 4 -2, bar 9 = bar 2, bar 10 = bar 1 -2, bar 12 = bar 4 -2
+  bass     program 19   23 notes  G2..G3  most used G3 13%  largest leap 7
+           7 of 12 bars are new material: bar 5 = bar 1, bar 6 = bar 4 +2, bar 8 = bar 4 +2, bar 9 = bar 1 -7, bar 12 = bar 4 -7
+W_PARALLEL_5TH (bar 5 beat 1): soprano and bass move A4/D3 to D5/G3, after a held note (fine if that is a phrase break)
+W_PARALLEL_5TH (bar 11 beat 2): alto and tenor move E4/A3 to D4/G3
+W_PARALLEL_8VE (bar 3 beat 3): tenor and bass move A3/A2 to G3/G2
+W_PARALLEL_8VE (bar 10 beat 3): tenor and bass move A3/A2 to G3/G2, after a held note (fine if that is a phrase break)
+4 warning(s)

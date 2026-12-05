@@ -1,0 +1,14 @@
+mx/ef5280d4.mx: 8 bars, 4/4, grid 16, 76 bpm, no key, 25.3 s
+  soprano  program 19   25 notes  F#4..D5  most used A4 24%  largest leap 4
+           7 of 8 bars are new material: bar 8 = bar 6 -5
+  alto     program 19   27 notes  G#3..G#4  most used C#4 26%  largest leap 5
+           8 of 8 bars are new material
+  tenor    program 19   27 notes  F3..D4  most used A3 26%  largest leap 5
+           8 of 8 bars are new material
+  bass     program 19   29 notes  F#2..A3  most used F#3 21%  largest leap 7
+           8 of 8 bars are new material
+W_PARALLEL_5TH (bar 4 beat 1): alto and bass move E4/A3 to C#4/F#3
+W_PARALLEL_5TH (bar 5 beat 1): alto and bass move G#3/C#3 to C#4/F#3, after a held note (fine if that is a phrase break)
+W_PARALLEL_8VE (bar 4 beat 2): soprano and tenor move A4/A3 to F#4/F#3
+W_PARALLEL_8VE (bar 7 beat 1): soprano and bass move B4/B2 to D5/D3, after a held note (fine if that is a phrase break)
+4 warning(s)
