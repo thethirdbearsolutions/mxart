@@ -1,0 +1,174 @@
+<title>Screech Probe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Layout: one reading column; each pair is a bench card with a bar ruler, two sides (X verdigris, Y plum) and a short answer sheet. */
+:root{
+  --bg:#f2f4f7; --panel:#ffffff; --ink:#1a2230; --dim:#5b6676; --line:#d5dbe4; --track:#e6eaf0;
+  --x:#17705f; --x-soft:#dcefea; --y:#8b3a78; --y-soft:#f3e1ee; --mark:#b8860b; --ok:#2f7d4f; --warn:#a4541a;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#12161d; --panel:#1b212b; --ink:#e8ecf2; --dim:#9aa5b5; --line:#313a48; --track:#262e3a;
+  --x:#5cc4ae; --x-soft:#17352f; --y:#d98bc6; --y-soft:#3a2136; --mark:#e0b24a; --ok:#6fcf97; --warn:#e6a15f; color-scheme:dark } }
+:root[data-theme="dark"]{
+  --bg:#12161d; --panel:#1b212b; --ink:#e8ecf2; --dim:#9aa5b5; --line:#313a48; --track:#262e3a;
+  --x:#5cc4ae; --x-soft:#17352f; --y:#d98bc6; --y-soft:#3a2136; --mark:#e0b24a; --ok:#6fcf97; --warn:#e6a15f; color-scheme:dark }
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);padding-block:28px 80px;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:22px}
+h1{font:700 clamp(28px,6vw,40px)/1.05 var(--display);margin:0;text-wrap:balance}
+h2{font:700 20px/1.2 var(--display);margin:0}
+p{margin:0;max-width:66ch}
+.dim{color:var(--dim)}
+.lede{display:flex;flex-direction:column;gap:10px}
+ol.how{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px;max-width:66ch}
+.status{font-size:14px;padding:8px 12px;border-radius:8px;background:var(--panel);border:1px solid var(--line)}
+.status.ok{color:var(--ok)} .status.warn{color:var(--warn)}
+.progress{display:flex;flex-wrap:wrap;gap:6px}
+.progress a{font:500 13px var(--body);font-variant-numeric:tabular-nums;text-decoration:none;color:var(--dim);
+  border:1px solid var(--line);border-radius:6px;padding:4px 9px;background:var(--panel)}
+.progress a.done{color:var(--bg);background:var(--ok);border-color:var(--ok)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.card header{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.card header .meta{color:var(--dim);font-size:14px;font-variant-numeric:tabular-nums}
+.card header .saved{margin-left:auto;font-size:13px;color:var(--dim);min-height:20px}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.side{font:700 17px var(--display);border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);
+  padding:12px 10px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;min-width:0}
+.side[data-s="x"].on{border-color:var(--x);background:var(--x-soft);color:var(--x)}
+.side[data-s="y"].on{border-color:var(--y);background:var(--y-soft);color:var(--y)}
+.side small{font:500 13px var(--body);color:inherit;opacity:.8}
+.ruler{position:relative;height:38px;border-radius:6px;background:var(--track);cursor:pointer;overflow:hidden;touch-action:none}
+.ruler .bar{position:absolute;top:0;bottom:0;border-left:1px solid var(--line);font:500 11px var(--body);color:var(--dim);
+  padding:2px 0 0 4px;font-variant-numeric:tabular-nums;pointer-events:none}
+.ruler .bar.spot{background:color-mix(in srgb,var(--mark) 28%,transparent);color:var(--ink)}
+.ruler .head{position:absolute;top:0;bottom:0;width:2px;background:var(--ink);pointer-events:none}
+.transport{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button.t,.chips label{font:500 14px var(--body)}
+button.t{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+.where{margin-left:auto;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+legend{padding:0;font-weight:600;font-size:15px;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips label{border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer;background:var(--bg);color:var(--ink)}
+.chips input:checked + label{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips input:focus-visible + label, button:focus-visible, .ruler:focus-visible, textarea:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+textarea{width:100%;min-height:64px;font:15px/1.45 var(--body);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 11px;resize:vertical}
+.q{display:flex;flex-direction:column;gap:14px}
+.export textarea{min-height:120px;font-family:ui-monospace,Menlo,monospace;font-size:12px}
+@media (max-width:420px){ .card{padding:14px} .where{margin-left:0;width:100%} }
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row b{font-size:14px;min-width:70px}
+.tog{font:500 14px var(--body);border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer;background:var(--bg);color:var(--ink)}
+.tog[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tog:focus-visible{outline:2px solid var(--mark);outline-offset:2px}
+.big{font:700 15px var(--display);padding:9px 16px}
+.marks{font-size:13px;color:var(--dim);display:flex;flex-direction:column;gap:3px}
+.marks span.h{color:var(--warn)} .marks span.c{color:var(--ok)}
+</style>
+<div class="wrap">
+  <div class="lede">
+    <h1>Screech Probe</h1>
+    <p>Three bars where you heard a harsh, glitchy sound in round 1. Each one loops here, played live in your browser by the same recipe that made the recordings, so you can take it apart: switch voices off, change the tone, drop the echo.</p>
+    <p class="dim">Two guesses of mine are already ruled out by measurement (overtones beating against each other, and the files clipping), so I need your ear to find what it depends on.</p>
+  </div>
+  <ol class="how">
+    <li>Play <b>the recording</b> first, to confirm the sound is there.</li>
+    <li>Play <b>live</b> with everything on. If the sound is there too, start switching things off one at a time.</li>
+    <li>Each time you are sure, press <b>I hear it</b> or <b>Clean</b>. That saves exactly what was switched on.</li>
+  </ol>
+  <div id="status" class="status">Connecting to the answer store…</div>
+  <div id="spots" style="display:flex;flex-direction:column;gap:22px"></div>
+  <section class="card">
+    <header><h2>What you concluded</h2><span class="saved" id="note-saved"></span></header>
+    <textarea id="conclusion" placeholder="What makes it appear, what makes it go away, and whether the live version sounds like the recording"></textarea>
+  </section>
+  <section class="card export" id="export" hidden>
+    <header><h2>Your marks</h2></header>
+    <p class="dim">The answer store is not available in this view. Copy this and paste it into the chat.</p>
+    <textarea id="export-text" readonly></textarea>
+  </section>
+</div>
+<script>
+const SPOTS=[{"id":"c03","label":"Chorale 4 repaired, bar 6","bars":[5,6],"len":4.7368,"at":9.474,"audio":"audio/c03-fixed.mp3","notes":[["s",0.0,0.7895,71],["s",0.7895,0.7895,72],["s",1.5789,0.7895,74],["s",2.3684,1.5789,76],["s",3.9474,0.7895,74],["a",0.0,0.7895,67],["a",0.7895,0.7895,66],["a",1.5789,0.7895,67],["a",2.3684,0.7895,67],["a",3.1579,0.7895,72],["a",3.9474,0.7895,67],["t",0.0,0.7895,59],["t",0.7895,0.7895,62],["t",1.5789,0.7895,62],["t",2.3684,1.5789,60],["t",3.9474,0.7895,62],["b",0.0,0.7895,43],["b",0.7895,0.7895,45],["b",1.5789,0.7895,47],["b",2.3684,0.7895,48],["b",3.1579,0.7895,45],["b",3.9474,0.7895,47]]},{"id":"a2","label":"Chorale 7 repaired, bar 7","bars":[6,7],"len":6.3158,"at":15.789,"audio":"audio/a2-fixed.mp3","notes":[["s",0.0,0.7895,67],["s",0.7895,0.7895,66],["s",1.5789,1.5789,64],["s",3.1579,0.7895,67],["s",3.9474,0.7895,76],["s",4.7368,0.7895,74],["s",5.5263,0.7895,72],["a",0.0,0.7895,64],["a",0.7895,0.7895,63],["a",1.5789,1.5789,59],["a",3.1579,0.7895,64],["a",3.9474,0.7895,64],["a",4.7368,0.7895,67],["a",5.5263,0.7895,64],["t",0.0,0.7895,59],["t",0.7895,0.7895,57],["t",1.5789,1.5789,55],["t",3.1579,0.7895,55],["t",3.9474,0.7895,60],["t",4.7368,0.7895,55],["t",5.5263,0.7895,55],["b",0.0,0.7895,47],["b",0.7895,0.7895,47],["b",1.5789,1.5789,52],["b",3.1579,0.7895,48],["b",3.9474,0.7895,45],["b",4.7368,0.7895,47],["b",5.5263,0.7895,48]]},{"id":"c06","label":"Chorale 9 as written, bar 3","bars":[2,3],"len":6.3158,"at":3.158,"audio":"audio/c06-orig.mp3","notes":[["s",0.0,0.7895,76],["s",0.7895,0.7895,74],["s",1.5789,1.5789,73],["s",3.1579,0.7895,74],["s",3.9474,0.7895,76],["s",4.7368,0.7895,78],["s",5.5263,0.7895,76],["a",0.0,0.7895,64],["a",0.7895,0.7895,66],["a",1.5789,1.5789,66],["a",3.1579,0.7895,66],["a",3.9474,0.7895,64],["a",4.7368,0.7895,69],["a",5.5263,0.7895,67],["t",0.0,0.7895,59],["t",0.7895,0.7895,59],["t",1.5789,1.5789,58],["t",3.1579,0.7895,59],["t",3.9474,0.7895,57],["t",4.7368,0.7895,62],["t",5.5263,0.7895,59],["b",0.0,0.7895,43],["b",0.7895,0.7895,42],["b",1.5789,1.5789,42],["b",3.1579,0.7895,47],["b",3.9474,0.7895,49],["b",4.7368,0.7895,50],["b",5.5263,0.7895,55]]}];
+const TONES={rendered:"As rendered",sine:"Plain sine",soft:"Soft",vibrato:"As rendered, with vibrato"};
+const HARM={rendered:[[1,1],[3,.33],[5,.2],[7,.1]],bass:[[1,1],[2,.35],[3,.12]],sine:[[1,1]],soft:[[1,1],[2,.3],[3,.1]]};
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+let ctx=null, db=null, live=null, marks=[];
+function stopAll(){ if(live){ live.stop(); live=null; } $$("audio").forEach(a=>a.pause()); $$(".big").forEach(b=>b.setAttribute("aria-pressed","false")); }
+function startLive(spot,cfg){
+  ctx = ctx || new (window.AudioContext||window.webkitAudioContext)();
+  if(ctx.state==="suspended") ctx.resume();
+  const master=ctx.createGain(); master.gain.value=0.22;
+  if(cfg.echo){ [[.07,.22],[.13,.12]].forEach(([t,g])=>{ const d=ctx.createDelay(1); d.delayTime.value=t; const gg=ctx.createGain(); gg.gain.value=g; master.connect(d); d.connect(gg); gg.connect(ctx.destination); }); }
+  master.connect(ctx.destination);
+  const nodes=[]; let stopped=false, timer=null;
+  function pass(t0){
+    for(const [v,s,d,p0] of spot.notes){
+      if(!cfg.voices[v]) continue;
+      const p = (v==="s" && cfg.sopDown) ? p0-12 : p0;
+      const f=440*Math.pow(2,(p-69)/12), bass=p<48;
+      const set = cfg.tone==="sine"?HARM.sine : cfg.tone==="soft"?HARM.soft : (bass?HARM.bass:HARM.rendered);
+      const env=ctx.createGain(); const a=t0+s, e=a+d;
+      env.gain.setValueAtTime(0,a); env.gain.linearRampToValueAtTime(1,a+0.006); env.gain.setTargetAtTime(0.55,a+0.006,0.2);
+      env.gain.setValueAtTime(0.55+0.45*Math.exp(-5*d),e); env.gain.linearRampToValueAtTime(0,e+0.04); env.connect(master);
+      for(const [h,amp] of set){ if(f*h>10000) continue;
+        const o=ctx.createOscillator(); o.frequency.value=f*h; const g=ctx.createGain(); g.gain.value=amp*(bass?.5:.28)*(90/127);
+        if(cfg.tone==="vibrato"){ const l=ctx.createOscillator(); l.frequency.value=5.5; const lg=ctx.createGain(); lg.gain.value=f*h*0.004; l.connect(lg); lg.connect(o.frequency); l.start(a); l.stop(e+0.05); nodes.push(l); }
+        o.connect(g); g.connect(env); o.start(a); o.stop(e+0.05); nodes.push(o); }
+    }
+    timer=setTimeout(()=>{ if(!stopped) pass(t0+spot.len+0.4); },(spot.len+0.4-0.3)*1000);
+  }
+  pass(ctx.currentTime+0.08);
+  return {stop(){ stopped=true; clearTimeout(timer); nodes.forEach(n=>{try{n.stop()}catch(e){}}); try{master.disconnect()}catch(e){} }};
+}
+function build(spot){
+  const cfg={voices:{s:true,a:true,t:true,b:true},tone:"rendered",echo:true,sopDown:false};
+  const sec=document.createElement("section"); sec.className="card"; sec.id="spot-"+spot.id;
+  sec.innerHTML=`<header><h2>${spot.label}</h2><span class="meta">bars ${spot.bars[0]} and ${spot.bars[1]}, looping</span><span class="saved" id="saved-${spot.id}"></span></header>
+  <div class="row"><button class="tog big" type="button" id="rec-${spot.id}" aria-pressed="false">Play the recording</button><button class="tog big" type="button" id="live-${spot.id}" aria-pressed="false">Play live</button><button class="tog" type="button" id="stop-${spot.id}">Stop</button></div>
+  <div class="row"><b>Voices</b>${[["s","Soprano"],["a","Alto"],["t","Tenor"],["b","Bass"]].map(([k,n])=>`<button class="tog" type="button" data-v="${k}" id="v-${spot.id}-${k}" aria-pressed="true">${n}</button>`).join("")}</div>
+  <div class="row"><b>Tone</b>${Object.entries(TONES).map(([k,n])=>`<button class="tog" type="button" data-tone="${k}" id="tone-${spot.id}-${k}" aria-pressed="${k==="rendered"}">${n}</button>`).join("")}</div>
+  <div class="row"><b>Also</b><button class="tog" type="button" id="echo-${spot.id}" aria-pressed="true">Echo</button><button class="tog" type="button" id="oct-${spot.id}" aria-pressed="false">Soprano an octave lower</button></div>
+  <div class="row"><button class="tog big" type="button" id="hear-${spot.id}">I hear it</button><button class="tog big" type="button" id="clean-${spot.id}">Clean</button><button class="tog" type="button" id="unsure-${spot.id}">Not sure</button></div>
+  <audio id="au-${spot.id}" src="${spot.audio}" preload="none"></audio>
+  <div class="marks" id="marks-${spot.id}"></div>`;
+  let source="none";
+  const au=$("audio",sec);
+  const restart=()=>{ if(source==="live"){ if(live) live.stop(); live=startLive(spot,cfg); } };
+  $(`#rec-${spot.id}`,sec).onclick=()=>{ stopAll(); source="recording"; $(`#rec-${spot.id}`).setAttribute("aria-pressed","true");
+    const go=()=>{ try{au.currentTime=spot.at}catch(e){} au.play().catch(()=>{}); }; au.ontimeupdate=()=>{ if(au.currentTime>=spot.at+spot.len) { try{au.currentTime=spot.at}catch(e){} } };
+    if(au.readyState>=1) go(); else { au.addEventListener("loadedmetadata",go,{once:true}); au.load(); } };
+  $(`#live-${spot.id}`,sec).onclick=()=>{ stopAll(); source="live"; $(`#live-${spot.id}`).setAttribute("aria-pressed","true"); live=startLive(spot,cfg); };
+  $(`#stop-${spot.id}`,sec).onclick=()=>{ stopAll(); source="none"; };
+  $$("[data-v]",sec).forEach(b=>b.onclick=()=>{ cfg.voices[b.dataset.v]=!cfg.voices[b.dataset.v]; b.setAttribute("aria-pressed",cfg.voices[b.dataset.v]); restart(); });
+  $$("[data-tone]",sec).forEach(b=>b.onclick=()=>{ cfg.tone=b.dataset.tone; $$("[data-tone]",sec).forEach(x=>x.setAttribute("aria-pressed",x===b)); restart(); });
+  $(`#echo-${spot.id}`,sec).onclick=e=>{ cfg.echo=!cfg.echo; e.currentTarget.setAttribute("aria-pressed",cfg.echo); restart(); };
+  $(`#oct-${spot.id}`,sec).onclick=e=>{ cfg.sopDown=!cfg.sopDown; e.currentTarget.setAttribute("aria-pressed",cfg.sopDown); restart(); };
+  const mark=v=>()=>{ if(source==="none"){ $(`#saved-${spot.id}`).textContent="Play something first"; return; }
+    save({spot:spot.id,source,verdict:v,voices:Object.keys(cfg.voices).filter(k=>cfg.voices[k]).join(""),tone:cfg.tone,echo:cfg.echo,sopDown:cfg.sopDown,at:new Date().toISOString()}); };
+  $(`#hear-${spot.id}`,sec).onclick=mark("hear"); $(`#clean-${spot.id}`,sec).onclick=mark("clean"); $(`#unsure-${spot.id}`,sec).onclick=mark("unsure");
+  return sec;
+}
+function describe(m){ return m.source==="recording" ? "recording" : `live: voices ${m.voices||"none"}, ${TONES[m.tone]||m.tone}, echo ${m.echo?"on":"off"}${m.sopDown?", soprano down an octave":""}`; }
+function render(){ for(const s of SPOTS){ const box=$(`#marks-${s.id}`); box.textContent=""; marks.filter(m=>m.spot===s.id).forEach(m=>{ const d=document.createElement("span"); d.className=m.verdict==="hear"?"h":m.verdict==="clean"?"c":""; d.textContent=({hear:"Heard it",clean:"Clean",unsure:"Not sure"})[m.verdict]+" · "+describe(m); box.append(d); }); }
+  $("#export-text").value=JSON.stringify({marks,conclusion:$("#conclusion").value},null,1); }
+async function save(m){ marks.push(m); render(); try{localStorage.setItem("probe-marks",JSON.stringify(marks))}catch(e){}
+  const el=$(`#saved-${m.spot}`); if(!db){ el.textContent="Kept in this browser"; return; }
+  try{ await db.collection("marks").add(m); el.textContent="Saved"; }catch(e){ el.textContent="Not saved: "+(e&&e.code||"error"); $("#export").hidden=false; } }
+let nt=null; $("#conclusion").addEventListener("input",()=>{ clearTimeout(nt); $("#note-saved").textContent="Saving…"; nt=setTimeout(async()=>{ const text=$("#conclusion").value; try{localStorage.setItem("probe-note",text)}catch(e){}
+  if(!db){ $("#note-saved").textContent="Kept in this browser"; render(); return; } try{ await db.doc("notes/conclusion").set({text,updatedAt:new Date().toISOString()}); $("#note-saved").textContent="Saved"; }catch(e){ $("#note-saved").textContent="Not saved"; } },900); });
+SPOTS.forEach(s=>$("#spots").append(build(s)));
+try{ marks=JSON.parse(localStorage.getItem("probe-marks")||"[]"); $("#conclusion").value=localStorage.getItem("probe-note")||""; }catch(e){}
+render();
+(async()=>{ const st=$("#status"); const local=()=>{ st.textContent="Marks are kept in this browser only. Copy them from the box at the bottom when you finish."; st.className="status warn"; $("#export").hidden=false; };
+  let got=null; try{ got=await (window.claude&&window.claude.use?window.claude.use("db"):null); }catch(e){}
+  if(!got){ local(); return; } db=got;
+  const timer=setTimeout(()=>{ st.textContent="The answer store is slow to respond. You can start; marks are also kept in this browser."; st.className="status warn"; },10000);
+  try{ const snap=await db.collection("marks").get(); clearTimeout(timer); const seen=new Set(marks.map(m=>m.at)); snap.docs.forEach(d=>{ const m=d.data(); if(m&&!seen.has(m.at)) marks.push(m); }); marks.sort((a,b)=>a.at<b.at?-1:1);
+    const n=await db.doc("notes/conclusion").get(); if(n.exists&&n.data()&&!$("#conclusion").value) $("#conclusion").value=n.data().text||""; render(); st.textContent="Marks save as you go, and Claude can read them."; st.className="status ok"; }
+  catch(e){ clearTimeout(timer); db=null; local(); } })();
+</script>
