@@ -102,6 +102,26 @@ and one, certain, went the other. It is recorded as a hypothesis with a test des
   wrong kind and the pattern is 2 of 3.
 - The first format had `grid` as cells per bar, which silently mis-imports 3/4.
 
+## The relay (2026-12-05)
+
+Ethan asked for a sibling session to trade blind reads with. It read our work cold, then planted
+changes in chorales for me to find, four packets in a day. Every packet: expectations committed
+first, key in a later commit, both sides scored. All of it is under `relay/`.
+
+- Packet 1: the sibling read 48 pieces blind. 10 of 11 of my expectations held. It found the
+  one-template habit and direct fifths, and that my Bach excerpts were badly cut.
+- Packet 2 (40 files, one planted change each): I found every leap and parallel and none of the
+  20 changes that live in the chord. Its best line: my scan had computed the number that
+  separates the hollow cadences and I had not used it, because "a measure without a reference
+  is not a check".
+- Packet 3 (55 fresh files, shipped commands only): the two chord measures added after packet 2
+  held, 7 of 7. Improvements found: 0 of 12. "You cannot see an improvement in one file."
+- Packet 4 (46 pairs, read with the new `revise`): improvements 7 of 11. And the first measure
+  caught rewarding a fault: a voice shifted an eighth late reads as "more like Bach".
+
+Mistakes this added to the list: importing 3/4 at the wrong grid again (caught before any call);
+treating "toward the reference" as "better"; calling three lazy repairs clean wins.
+
 ## Where things are
 
 - This repo: the tool, `RESULTS.md` (tables), `PROMPTS.md` (briefs as sent), `bench/`, `repair/`,
@@ -123,4 +143,6 @@ and one, certain, went the other. It is recorded as a hypothesis with a test des
   pavanes and courtly dance.
 - Fruitapella's music, which Ethan says is generally great but has some checkable bugs.
 - Listening with chorales written with and without the one sentence.
+- From the relay: no line yet for a suspension, a wrong chord tone, or a wrong cadence chord;
+  the flat-repair and last-chord lines in `revise` were added with the key open and are untested.
 - The repo has no licence file.

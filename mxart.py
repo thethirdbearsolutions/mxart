@@ -1041,7 +1041,7 @@ KB = {
         remedy=None),
     "N_REPAIR_FLATTENS": dict(
         what="Finding with no check yet: a fix that satisfies a warning by deleting motion.",
-        status="hypothesis; 2 of 3 cases",
+        status="seen blind in 3 of 3 lazy repairs (relay packet 4); `revise` marks a changed note that repeats the one before",
         kinds=("parts",),
         evidence=["Three repairs removed a passing note to silence W_PARALLEL_5TH. The listener preferred the original in "
                   "two (certain) and the repair in one (certain). See N_ON_THE_BEAT: the corpus comparison had flagged "
