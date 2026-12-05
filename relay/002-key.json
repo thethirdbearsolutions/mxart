@@ -1,0 +1,400 @@
+{
+ "022d799d": {
+  "kind": "passing",
+  "source": "W/c3014db3",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "tenor bar 1 beat 3.5 +Bb3",
+    "tenor bar 3 beat 4.5 +Bb3",
+    "alto bar 5 beat 2.5 +G4"
+   ]
+  }
+ },
+ "07eb35f6": {
+  "kind": "none",
+  "source": "Z/83e214f2",
+  "transposed": 0,
+  "detail": {}
+ },
+ "0811445e": {
+  "kind": "wrongnote",
+  "source": "X/c2926fae",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "alto bar 3 beat 3 F#4->E4",
+    "tenor bar 6 beat 1 Bb3->C4"
+   ]
+  }
+ },
+ "09caa621": {
+  "kind": "none",
+  "source": "Z/805414ec",
+  "transposed": -2,
+  "detail": {}
+ },
+ "0cf98bbc": {
+  "kind": "hollow",
+  "source": "Y/f29b3d64",
+  "transposed": 0,
+  "detail": {
+   "changed": [
+    "alto bar 2 beat 1 E4->C#4",
+    "alto bar 8 beat 1 Eb4->F#4"
+   ]
+  }
+ },
+ "0ecaed9b": {
+  "kind": "hollow",
+  "source": "W/3eee97d3",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "alto bar 2 beat 3 Bb3->D4",
+    "tenor bar 8 beat 3 B3->G3"
+   ]
+  }
+ },
+ "15a6f694": {
+  "kind": "passing",
+  "source": "W/1e358c91",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "alto bar 1 beat 4.5 +C#4",
+    "tenor bar 5 beat 4.5 +A3",
+    "tenor bar 7 beat 1.5 +A3",
+    "alto bar 8 beat 2.5 +B3"
+   ]
+  }
+ },
+ "2275e8d0": {
+  "kind": "hollow",
+  "source": "W/b4e2f549",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "alto bar 2 beat 1 Ab4->E4",
+    "alto bar 8 beat 1 Eb4->F#4"
+   ]
+  }
+ },
+ "23ed038a": {
+  "kind": "leap",
+  "source": "W/f0a2814c",
+  "transposed": 0,
+  "detail": {
+   "at": "bar 5 beat 2",
+   "voices": "bass",
+   "changed": "F3->F2",
+   "leap": 14
+  }
+ },
+ "3064ab65": {
+  "kind": "ending",
+  "source": "W/a8776cf9",
+  "transposed": 1,
+  "detail": {
+   "at": "bar 8 beat 3",
+   "changed": "bass F2->D2",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "55eaad33": {
+  "kind": "none",
+  "source": "Y/9c466f39",
+  "transposed": 2,
+  "detail": {}
+ },
+ "5f09f32f": {
+  "kind": "ending",
+  "source": "Y/24e9c32b",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 9 beat 1",
+   "changed": "bass F2->G2",
+   "what": "bass to the second degree"
+  }
+ },
+ "6876ce09": {
+  "kind": "passing",
+  "source": "Y/c839e25a",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "tenor bar 1 beat 3.5 +G3",
+    "alto bar 2 beat 2.5 +D4",
+    "alto bar 3 beat 1.5 +G4"
+   ]
+  }
+ },
+ "6af688f1": {
+  "kind": "passing",
+  "source": "W/647b2630",
+  "transposed": 1,
+  "detail": {
+   "changed": [
+    "bass bar 3 beat 4.5 +E3",
+    "alto bar 5 beat 4.5 +E4",
+    "alto bar 8 beat 2.5 +F#4"
+   ]
+  }
+ },
+ "6bb069b1": {
+  "kind": "parallel",
+  "source": "Y/dac68e63",
+  "transposed": 0,
+  "detail": {
+   "at": "bar 7 beat 3",
+   "voices": "bass+tenor",
+   "what": "par8",
+   "changed": "tenor bar 7 beat 2 A3->C#4"
+  }
+ },
+ "6da18f51": {
+  "kind": "wrongnote",
+  "source": "Z/287b2927",
+  "transposed": 1,
+  "detail": {
+   "changed": [
+    "tenor bar 2 beat 1 B3->A3",
+    "alto bar 6 beat 1 D4->E4"
+   ]
+  }
+ },
+ "76ca9178": {
+  "kind": "wrongnote",
+  "source": "Z/2a3c04ed",
+  "transposed": 0,
+  "detail": {
+   "changed": [
+    "tenor bar 5 beat 2 Bb3->Ab3",
+    "tenor bar 10 beat 3 B3->C#4"
+   ]
+  }
+ },
+ "7ba81154": {
+  "kind": "none",
+  "source": "X/af41954b",
+  "transposed": 1,
+  "detail": {}
+ },
+ "7d23c9cf": {
+  "kind": "hollow",
+  "source": "Y/68998161",
+  "transposed": 1,
+  "detail": {
+   "changed": [
+    "alto bar 4 beat 3 B3->D4",
+    "alto bar 6 beat 3 C4->E4",
+    "alto bar 8 beat 3 Eb4->F#4",
+    "tenor bar 10 beat 3 Ab3->E3"
+   ]
+  }
+ },
+ "8458198e": {
+  "kind": "ending",
+  "source": "W/1ab6c23e",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 8 beat 3",
+   "changed": "bass Eb3->C3",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "88889047": {
+  "kind": "none",
+  "source": "X/1b636759",
+  "transposed": -2,
+  "detail": {}
+ },
+ "97cecf74": {
+  "kind": "none",
+  "source": "Y/44f0538b",
+  "transposed": 1,
+  "detail": {}
+ },
+ "9caf12b0": {
+  "kind": "ending",
+  "source": "Z/0557ee7b",
+  "transposed": 2,
+  "detail": {
+   "at": "bar 10 beat 3",
+   "changed": "bass B2->Ab2",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "9e6a74ae": {
+  "kind": "leap",
+  "source": "X/7f045eca",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 5 beat 2",
+   "voices": "bass",
+   "changed": "D3->D2",
+   "leap": 15
+  }
+ },
+ "a2e11cab": {
+  "kind": "none",
+  "source": "X/f897932c",
+  "transposed": -2,
+  "detail": {}
+ },
+ "ae809cad": {
+  "kind": "none",
+  "source": "X/b0469461",
+  "transposed": 2,
+  "detail": {}
+ },
+ "b3bd56c6": {
+  "kind": "leap",
+  "source": "X/3edf70c8",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 4 beat 4",
+   "voices": "tenor",
+   "changed": "D4->D3",
+   "leap": 14
+  }
+ },
+ "c3874d17": {
+  "kind": "wrongnote",
+  "source": "Y/c49b01c7",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "tenor bar 5 beat 1 C4->D4",
+    "tenor bar 11 beat 1 C4->D4"
+   ]
+  }
+ },
+ "c68f530a": {
+  "kind": "wrongnote",
+  "source": "X/858fca3b",
+  "transposed": 2,
+  "detail": {
+   "changed": [
+    "alto bar 2 beat 4 E4->D4",
+    "alto bar 4 beat 4 E4->D4"
+   ]
+  }
+ },
+ "cc754988": {
+  "kind": "leap",
+  "source": "Z/eafeb71a",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 4 beat 1",
+   "voices": "bass",
+   "changed": "Eb3->Eb2",
+   "leap": 14
+  }
+ },
+ "d36f32a1": {
+  "kind": "none",
+  "source": "Z/4d253cf6",
+  "transposed": -1,
+  "detail": {}
+ },
+ "d387c408": {
+  "kind": "parallel",
+  "source": "W/3d341cf5",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 3 beat 2",
+   "voices": "alto+tenor",
+   "what": "par8",
+   "changed": "tenor bar 3 beat 1 A3->E3"
+  }
+ },
+ "d9590a0d": {
+  "kind": "parallel",
+  "source": "X/41174c12",
+  "transposed": 1,
+  "detail": {
+   "at": "bar 5 beat 2",
+   "voices": "soprano+bass",
+   "what": "par8",
+   "changed": "bass bar 5 beat 1 C2->E2"
+  }
+ },
+ "dc9781d5": {
+  "kind": "ending",
+  "source": "Y/c88a6a37",
+  "transposed": 2,
+  "detail": {
+   "at": "bar 12 beat 1",
+   "changed": "bass G2->E2",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "de093c0f": {
+  "kind": "parallel",
+  "source": "W/40a00ac3",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 6 beat 1",
+   "voices": "alto+bass",
+   "what": "par5",
+   "changed": "bass bar 5 beat 3 D3->Bb2"
+  }
+ },
+ "e50be9ed": {
+  "kind": "passing",
+  "source": "Y/f7f8f9f5",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "alto bar 1 beat 2.5 +G4",
+    "bass bar 5 beat 1.5 +G3",
+    "alto bar 9 beat 3.5 +G4"
+   ]
+  }
+ },
+ "eb098fff": {
+  "kind": "wrongnote",
+  "source": "Y/aa056f7f",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "tenor bar 5 beat 1 D4->E4",
+    "alto bar 10 beat 1 D4->E4"
+   ]
+  }
+ },
+ "ed7705d7": {
+  "kind": "parallel",
+  "source": "Z/98b3c019",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 1 beat 4",
+   "voices": "tenor+bass",
+   "what": "par8",
+   "changed": "bass bar 1 beat 3 D3->B2"
+  }
+ },
+ "f6d5b420": {
+  "kind": "leap",
+  "source": "Z/99508fb5",
+  "transposed": 1,
+  "detail": {
+   "at": "bar 7 beat 3",
+   "voices": "bass",
+   "changed": "F#3->F#2",
+   "leap": 13
+  }
+ },
+ "fb8613fd": {
+  "kind": "parallel",
+  "source": "X/98db42f0",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 2 beat 1",
+   "voices": "soprano+bass",
+   "what": "par8",
+   "changed": "bass bar 1 beat 4 A2->F#2"
+  }
+ }
+}
