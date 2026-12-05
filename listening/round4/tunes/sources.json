@@ -1,0 +1,32 @@
+[
+ {
+  "id": "t1",
+  "title": "WOHER DIE FLOCKEN UEBERALL",
+  "file": "midi/song/essen-boehme20_0146_woher-die-flocken-ueberall.mid"
+ },
+ {
+  "id": "t2",
+  "title": "Mir bluehet kein Fruehling, mit lachet keine Sonne,",
+  "file": "midi/song/essen-dva0_0116_mir-bluehet-kein-fruehling-mit-lachet-keine-sonne.mid"
+ },
+ {
+  "id": "t3",
+  "title": "AUS DEM HIMMEL FERNE",
+  "file": "midi/song/essen-boehme20_0151_aus-dem-himmel-ferne.mid"
+ },
+ {
+  "id": "t4",
+  "title": "JUNGFER LIESCHEN SCHLIEF DA DROBEN",
+  "file": "midi/song/essen-erk30_0475_jungfer-lieschen-schlief-da-droben.mid"
+ },
+ {
+  "id": "t5",
+  "title": "Verschlafener Jaeger",
+  "file": "midi/song/essen-ballad70_0096_verschlafener-jaeger.mid"
+ },
+ {
+  "id": "t6",
+  "title": "BEI SEDAN AUF DEN HOEHEN",
+  "file": "midi/song/essen-erk30_0246_bei-sedan-auf-den-hoehen.mid"
+ }
+]

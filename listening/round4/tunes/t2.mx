@@ -1,0 +1,14 @@
+mxart 1
+tempo 84
+time 4/4
+grid 8
+
+@track soprano program=19 vel=90
+| A4  -   F#4 -   -   -   G4  F#4|
+| E4  D4  C#4 E4  G4  -   .   .  |
+| A4  -   G4  -   -   G4  A4  -  |
+| -   E4  G4  F#4 F#4 -   .   .  |
+| D4  -   D4  B4  B4  -   -   -  |
+| A4  -   A4  G#4 G4  -   -   -  |
+| G4  -   F#4 -   -   A4  A4  G4 |
+| E4  C#4 D4  -   -   -   .   .  |
