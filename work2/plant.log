@@ -1,0 +1,41 @@
+40 files
+022d799d passing W/c3014db3 -2 {'changed': ['tenor bar 1 beat 3.5 +Bb3', 'tenor bar 3 beat 4.5 +Bb3', 'alto bar 5 beat 2.5 +G4']}
+07eb35f6 none Z/83e214f2 0 {}
+0811445e wrongnote X/c2926fae -1 {'changed': ['alto bar 3 beat 3 F#4->E4', 'tenor bar 6 beat 1 Bb3->C4']}
+09caa621 none Z/805414ec -2 {}
+0cf98bbc hollow Y/f29b3d64 0 {'changed': ['alto bar 2 beat 1 E4->C#4', 'alto bar 8 beat 1 Eb4->F#4']}
+0ecaed9b hollow W/3eee97d3 -1 {'changed': ['alto bar 2 beat 3 Bb3->D4', 'tenor bar 8 beat 3 B3->G3']}
+15a6f694 passing W/1e358c91 -2 {'changed': ['alto bar 1 beat 4.5 +C#4', 'tenor bar 5 beat 4.5 +A3', 'tenor bar 7 beat 1.5 +A3', 'alto bar 8 beat 2.5 +B3']}
+2275e8d0 hollow W/b4e2f549 -2 {'changed': ['alto bar 2 beat 1 Ab4->E4', 'alto bar 8 beat 1 Eb4->F#4']}
+23ed038a leap W/f0a2814c 0 {'at': 'bar 5 beat 2', 'voices': 'bass', 'changed': 'F3->F2', 'leap': 14}
+3064ab65 ending W/a8776cf9 1 {'at': 'bar 8 beat 3', 'changed': 'bass F2->D2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+55eaad33 none Y/9c466f39 2 {}
+5f09f32f ending Y/24e9c32b -1 {'at': 'bar 9 beat 1', 'changed': 'bass F2->G2', 'what': 'bass to the second degree'}
+6876ce09 passing Y/c839e25a -1 {'changed': ['tenor bar 1 beat 3.5 +G3', 'alto bar 2 beat 2.5 +D4', 'alto bar 3 beat 1.5 +G4']}
+6af688f1 passing W/647b2630 1 {'changed': ['bass bar 3 beat 4.5 +E3', 'alto bar 5 beat 4.5 +E4', 'alto bar 8 beat 2.5 +F#4']}
+6bb069b1 parallel Y/dac68e63 0 {'at': 'bar 7 beat 3', 'voices': 'bass+tenor', 'what': 'par8', 'changed': 'tenor bar 7 beat 2 A3->C#4'}
+6da18f51 wrongnote Z/287b2927 1 {'changed': ['tenor bar 2 beat 1 B3->A3', 'alto bar 6 beat 1 D4->E4']}
+76ca9178 wrongnote Z/2a3c04ed 0 {'changed': ['tenor bar 5 beat 2 Bb3->Ab3', 'tenor bar 10 beat 3 B3->C#4']}
+7ba81154 none X/af41954b 1 {}
+7d23c9cf hollow Y/68998161 1 {'changed': ['alto bar 4 beat 3 B3->D4', 'alto bar 6 beat 3 C4->E4', 'alto bar 8 beat 3 Eb4->F#4', 'tenor bar 10 beat 3 Ab3->E3']}
+8458198e ending W/1ab6c23e -2 {'at': 'bar 8 beat 3', 'changed': 'bass Eb3->C3', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+88889047 none X/1b636759 -2 {}
+97cecf74 none Y/44f0538b 1 {}
+9caf12b0 ending Z/0557ee7b 2 {'at': 'bar 10 beat 3', 'changed': 'bass B2->Ab2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+9e6a74ae leap X/7f045eca -2 {'at': 'bar 5 beat 2', 'voices': 'bass', 'changed': 'D3->D2', 'leap': 15}
+a2e11cab none X/f897932c -2 {}
+ae809cad none X/b0469461 2 {}
+b3bd56c6 leap X/3edf70c8 -1 {'at': 'bar 4 beat 4', 'voices': 'tenor', 'changed': 'D4->D3', 'leap': 14}
+c3874d17 wrongnote Y/c49b01c7 -2 {'changed': ['tenor bar 5 beat 1 C4->D4', 'tenor bar 11 beat 1 C4->D4']}
+c68f530a wrongnote X/858fca3b 2 {'changed': ['alto bar 2 beat 4 E4->D4', 'alto bar 4 beat 4 E4->D4']}
+cc754988 leap Z/eafeb71a -2 {'at': 'bar 4 beat 1', 'voices': 'bass', 'changed': 'Eb3->Eb2', 'leap': 14}
+d36f32a1 none Z/4d253cf6 -1 {}
+d387c408 parallel W/3d341cf5 -1 {'at': 'bar 3 beat 2', 'voices': 'alto+tenor', 'what': 'par8', 'changed': 'tenor bar 3 beat 1 A3->E3'}
+d9590a0d parallel X/41174c12 1 {'at': 'bar 5 beat 2', 'voices': 'soprano+bass', 'what': 'par8', 'changed': 'bass bar 5 beat 1 C2->E2'}
+dc9781d5 ending Y/c88a6a37 2 {'at': 'bar 12 beat 1', 'changed': 'bass G2->E2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+de093c0f parallel W/40a00ac3 -2 {'at': 'bar 6 beat 1', 'voices': 'alto+bass', 'what': 'par5', 'changed': 'bass bar 5 beat 3 D3->Bb2'}
+e50be9ed passing Y/f7f8f9f5 -1 {'changed': ['alto bar 1 beat 2.5 +G4', 'bass bar 5 beat 1.5 +G3', 'alto bar 9 beat 3.5 +G4']}
+eb098fff wrongnote Y/aa056f7f -1 {'changed': ['tenor bar 5 beat 1 D4->E4', 'alto bar 10 beat 1 D4->E4']}
+ed7705d7 parallel Z/98b3c019 -1 {'at': 'bar 1 beat 4', 'voices': 'tenor+bass', 'what': 'par8', 'changed': 'bass bar 1 beat 3 D3->B2'}
+f6d5b420 leap Z/99508fb5 1 {'at': 'bar 7 beat 3', 'voices': 'bass', 'changed': 'F#3->F#2', 'leap': 13}
+fb8613fd parallel X/98db42f0 -1 {'at': 'bar 2 beat 1', 'voices': 'soprano+bass', 'what': 'par8', 'changed': 'bass bar 1 beat 4 A2->F#2'}
