@@ -29,3 +29,28 @@ attacks off the beat before and after; note events changed; soprano notes change
 the motion" is a working route to both properties, and the wording of the repair instruction is
 part of the knowledge-base entry. If K fails to keep motion or fails to clear parallels, the two
 properties are hard to hold together even with a check.
+
+## Result, 2026-12-05 (appended after scoring; nothing above was changed)
+
+Raw output is in `results.txt`; the pieces before and after are in `orig/`, `K/` and `P/`.
+
+| | Mid-phrase parallels | music21's count | Off-beat attacks | Pieces that lost motion | Note events changed per piece | Soprano changed |
+|---|---|---|---|---|---|---|
+| Before | 26 | 27 | 193 | | | |
+| K, keep the motion | 0 | 4 | 193 | 0 of 13 | 3.8 | 0 |
+| P, plain | 0 | 3 | 193 | 0 of 13 | 3.8 | 0 |
+
+1. Both arms remove nearly all parallels: **held** (none left in either).
+2. Arm P loses motion in at least 4 of 13: **missed**. It lost none. No plain-arm agent deleted a note.
+3. Arm K keeps motion: **held**.
+4. Arm K changes more notes: **missed** (the same, 3.8).
+5. Arm K introduces more contrary-motion faults: **not shown** (4 left by music21's count against 3).
+
+Reading: the two arms are indistinguishable. The keep-the-motion clause was not needed here: in
+this sample the plain repair changed pitches and never deleted a note, unlike round 1 where three
+of ten repairs deleted a passing note. I cannot say why. The pieces differ (these have four times
+the off-beat notes), the tool's README has changed since, and three in ten against none in
+thirteen is within what chance allows. What does hold: the route "ask for motion, lint, repair"
+ends with motion intact (14% of lower-voice attacks off the beat) and no mid-phrase parallels,
+at about 25 seconds per repair. music21 still counts three or four parallels by contrary motion
+that mxart's check does not see.
