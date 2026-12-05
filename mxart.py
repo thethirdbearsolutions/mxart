@@ -643,6 +643,10 @@ def part_writing(doc, names):
                                f"{name_of(run[1], fl)}, for {c - run[0]} cell(s)")
                     run = None
             x0, y0 = snd[a].get(c - 1), snd[b].get(c - 1)
+            if x1 and y1 and not (x0 and y0) and c in (x1[1], y1[1]):   # a rest of up to a beat does not hide a parallel
+                back = range(c - 1, max(-1, c - 1 - max(1, doc.grid // doc.num)), -1)
+                x0 = x0 or next((snd[a][k] for k in back if k in snd[a]), None)
+                y0 = y0 or next((snd[b][k] for k in back if k in snd[b]), None)
             if not (x0 and y0 and x1 and y1) or x0[0] == x1[0] or y0[0] == y1[0]:
                 continue
             i0, i1 = (x0[0] - y0[0]) % 12, (x1[0] - y1[0]) % 12

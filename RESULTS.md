@@ -172,7 +172,7 @@ either check, both were counted on the corpora (`bench/gaps/gaps.py`, output in
 
 - **Across a rest**: a real hole in the code, but nothing in 110 pieces falls into it. Worth
   closing because it is cheap and a repairing model could learn to hide a parallel behind a
-  rest; not worth a claim.
+  rest; not worth a claim. Closed in `part_writing`, with a test (a rest of up to one beat no longer hides a parallel).
 - **Beat to beat**: Bach does it in half his chorales, four times as often as the plain model
   set. It tracks how much the lower voices move, not how well the piece is written. As a
   warning it would run backwards, the same way `W_CLASH` and `W_OFF_KEY` did. Not added.

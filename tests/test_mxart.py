@@ -167,3 +167,9 @@ if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):
             v(); print("ok", k)
+
+
+def test_rest_does_not_hide_parallel():
+    src = "mxart 1\ntempo 100\ntime 4/4\ngrid 8\n@voices hi lo\n@track hi\n| C5 - . D5 - - - - |\n@track lo\n| F4 - . G4 - - - - |\n"
+    info, warn = mxart.lint(mxart.parse(src, "t"), None)
+    assert any(w.startswith("W_PARALLEL_5TH") for w in warn)
