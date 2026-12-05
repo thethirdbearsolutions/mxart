@@ -1,0 +1,1400 @@
+{
+ "022d799d": {
+  "ev": [],
+  "warn": [
+   "W_CLASH (bar 3 beat 3+2/4): bass F3 against tenor Gb3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 4 beat 4+2/4): bass F3 against soprano Gb4, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track tenor, bar 9 beat 1): G3 isn't in Eb minor  [022d799d:40]",
+   "W_PARALLEL_5TH (bar 6 beat 1): alto and tenor move Gb4/B3 to Db4/Gb3"
+  ],
+  "offs": [
+   [
+    "bar 9 beat 1",
+    "G3"
+   ]
+  ],
+  "imp": []
+ },
+ "07eb35f6": {
+  "ev": [
+   "beat-to-beat 5th s/t bar 10 beat 1",
+   "no chord bar 2 beat 3 ['C3', 'C4', 'F4', 'G4']",
+   "no chord bar 4 beat 3 ['C#4', 'D#4', 'G#2', 'G#4']",
+   "no chord bar 6 beat 3 ['C3', 'C5', 'F4', 'G3']",
+   "no chord bar 7 beat 2 ['A#4', 'C#4', 'E4', 'G3']",
+   "no chord bar 9 beat 4 ['C3', 'C4', 'F4', 'G4']",
+   "no chord bar 10 beat 1 ['A#3', 'C4', 'F2', 'F4']",
+   "leap b +13 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_LEAP (track bass, bar 5 beat 1): Ab2 to A3 is 13 semitones",
+   "W_OFF_KEY (track tenor, bar 10 beat 2): A3 isn't in F minor  [07eb35f6:43]",
+   "W_OFF_KEY (track bass, bar 5 beat 1): A3 isn't in F minor  [07eb35f6:50]",
+   "W_PARALLEL_5TH (bar 6 beat 1): soprano and alto move F5/Bb4 to Eb5/Ab4",
+   "W_PARALLEL_5TH (bar 5 beat 4+2/4): alto and bass move Ab4/Db3 to Bb4/Eb3",
+   "W_PARALLEL_5TH (bar 7 beat 1): tenor and bass move G3/C3 to C4/F3, after a held note (fine if that is a phrase break)"
+  ],
+  "offs": [
+   [
+    "bar 10 beat 2",
+    "A3"
+   ],
+   [
+    "bar 5 beat 1",
+    "A3"
+   ]
+  ],
+  "imp": []
+ },
+ "0811445e": {
+  "ev": [
+   "cross a>s bar 1 beat 4+2/4",
+   "no chord bar 1 beat 2 ['A4', 'C#3', 'C#4', 'F4']",
+   "no chord bar 1 beat 3 ['C#4', 'C#4', 'F#4', 'G#4']",
+   "no chord bar 2 beat 3 ['A4', 'C#4', 'F#3', 'G#4']",
+   "no chord bar 3 beat 2 []",
+   "no chord bar 3 beat 3 ['B4', 'C#4', 'D#4', 'G#2']",
+   "no chord bar 4 beat 3 ['C#3', 'D4', 'F#4', 'G#4']",
+   "no chord bar 6 beat 1 ['B3', 'C#4', 'F#3', 'F#4']",
+   "leap b +12 bar 1 beat 3",
+   "leap b +12 bar 6 beat 1",
+   "leap b -6 bar 6 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 4+2/4): alto G#4 against bass A3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 2 beat 1, on the beat): alto A4 against bass G#3, a minor 2nd/9th, for 2 cell(s), both attacked together",
+   "W_CLASH (bar 2 beat 3, on the beat): alto G#4 against soprano A4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 4 beat 3, on the beat): bass C#3 against tenor D4, a minor 2nd/9th, for 2 cell(s), both attacked together",
+   "W_CROSSING (bar 1 beat 4+2/4): alto G#4 is above soprano F#4, for 2 cell(s)",
+   "W_EMPTY_BAR (bar 8): no track attacks a note",
+   "W_OFF_KEY (track alto, bar 1 beat 2): F4 isn't in Db minor  [0811445e:20]",
+   "W_OFF_KEY (track alto, bar 1 beat 3+2/4): F4 isn't in Db minor  [0811445e:20]",
+   "W_OFF_KEY (track alto, bar 2 beat 4): F4 isn't in Db minor  [0811445e:21]",
+   "W_OFF_KEY (track alto, bar 4 beat 2): D4 isn't in Db minor  [0811445e:23]",
+   "W_OFF_KEY (track alto, bar 5 beat 1): F4 isn't in Db minor  [0811445e:24]",
+   "W_OFF_KEY (track tenor, bar 4 beat 3): D4 isn't in Db minor  [0811445e:33]",
+   "W_OFF_KEY (track bass, bar 2 beat 2): F3 isn't in Db minor  [0811445e:41]",
+   "W_OFF_KEY (track bass, bar 4 beat 2): D3 isn't in Db minor  [0811445e:43]"
+  ],
+  "offs": [
+   [
+    "bar 1 beat 2",
+    "F4"
+   ],
+   [
+    "bar 1 beat 3+2/4",
+    "F4"
+   ],
+   [
+    "bar 2 beat 4",
+    "F4"
+   ],
+   [
+    "bar 4 beat 2",
+    "D4"
+   ],
+   [
+    "bar 5 beat 1",
+    "F4"
+   ],
+   [
+    "bar 4 beat 3",
+    "D4"
+   ]
+  ],
+  "imp": []
+ },
+ "09caa621": {
+  "ev": [
+   "contrary 8ve s/b bar 7 beat 1",
+   "no chord bar 2 beat 2 ['A#3', 'C4', 'D#4', 'F2']",
+   "no chord bar 2 beat 3 ['A#2', 'C4', 'D4', 'F3']",
+   "no chord bar 4 beat 3 ['A#3', 'C4', 'F2', 'F4']",
+   "no chord bar 6 beat 2 ['A4', 'C4', 'D2', 'G3']",
+   "no third bar 8 beat 3",
+   "leap b -12 bar 2 beat 2",
+   "leap b -12 bar 6 beat 2",
+   "leap b -12 bar 8 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 5 beat 3+2/4): bass Bb2 against tenor A3, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 4 beat 2+2/4): E4 isn't in Bb major  [09caa621:23]",
+   "W_OFF_KEY (track tenor, bar 6 beat 2+2/4): Gb3 isn't in Bb major  [09caa621:35]",
+   "W_OFF_KEY (track bass, bar 3 beat 4): E3 isn't in Bb major  [09caa621:42]",
+   "W_OFF_KEY (track bass, bar 7 beat 4): E3 isn't in Bb major  [09caa621:46]",
+   "W_PARALLEL_5TH (bar 1 beat 4): soprano and alto move A4/D4 to G4/C4",
+   "W_PARALLEL_5TH (bar 3 beat 2): soprano and bass move D4/G2 to G4/C3",
+   "W_PARALLEL_5TH (bar 5 beat 1): alto and bass move C4/F2 to D4/G2, after a held note (fine if that is a phrase break)"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 2+2/4",
+    "E4"
+   ],
+   [
+    "bar 6 beat 2+2/4",
+    "F#3"
+   ],
+   [
+    "bar 3 beat 4",
+    "E3"
+   ],
+   [
+    "bar 7 beat 4",
+    "E3"
+   ]
+  ],
+  "imp": []
+ },
+ "0cf98bbc": {
+  "ev": [
+   "no third bar 2 beat 1",
+   "no chord bar 4 beat 1 ['B2', 'B3', 'E4', 'F#4']",
+   "no third bar 8 beat 1",
+   "no third bar 8 beat 2",
+   "no third bar 8 beat 3",
+   "leap b -9 bar 6 beat 1",
+   "leap b +12 bar 6 beat 2",
+   "leap b -12 bar 7 beat 3",
+   "leap b -12 bar 11 beat 2"
+  ],
+  "warn": [
+   "W_MONOTONE (track alto): 15 of 26 notes (58%) are E4",
+   "W_OFF_KEY (track tenor, bar 7 beat 2): A#3 isn't in E major  [0cf98bbc:44]",
+   "W_OFF_KEY (track bass, bar 3 beat 3): A#2 isn't in E major  [0cf98bbc:54]",
+   "W_OFF_KEY (track bass, bar 9 beat 2): D3 isn't in E major  [0cf98bbc:60]"
+  ],
+  "offs": [
+   [
+    "bar 7 beat 2",
+    "A#3"
+   ],
+   [
+    "bar 3 beat 3",
+    "A#2"
+   ],
+   [
+    "bar 9 beat 2",
+    "D3"
+   ]
+  ],
+  "imp": []
+ },
+ "0ecaed9b": {
+  "ev": [
+   "no third bar 2 beat 3",
+   "no third bar 2 beat 4",
+   "no chord bar 6 beat 2 ['A4', 'C3', 'D#4', 'F#4']",
+   "no third bar 8 beat 3",
+   "no third bar 8 beat 4"
+  ],
+  "warn": [
+   "W_OFF_KEY (track tenor, bar 6 beat 2): D#4 isn't in F# minor  [0ecaed9b:35]",
+   "W_OFF_KEY (track bass, bar 5 beat 2): A#2 isn't in F# minor  [0ecaed9b:44]",
+   "W_OFF_KEY (track bass, bar 6 beat 2): C3 isn't in F# minor  [0ecaed9b:45]"
+  ],
+  "offs": [
+   [
+    "bar 6 beat 2",
+    "D#4"
+   ],
+   [
+    "bar 5 beat 2",
+    "A#2"
+   ],
+   [
+    "bar 6 beat 2",
+    "C3"
+   ]
+  ],
+  "imp": []
+ },
+ "15a6f694": {
+  "ev": [
+   "contrary 8ve s/b bar 7 beat 1",
+   "contrary 8ve s/b bar 7 beat 2",
+   "leap b +9 bar 3 beat 4"
+  ],
+  "warn": [
+   "W_CLASH (bar 7 beat 2+2/4): alto C4 against bass B2, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 4 beat 2): F#4 isn't in C major  [15a6f694:23]",
+   "W_OFF_KEY (track tenor, bar 6 beat 2): G#3 isn't in C major  [15a6f694:35]"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 2",
+    "F#4"
+   ],
+   [
+    "bar 6 beat 2",
+    "G#3"
+   ]
+  ],
+  "imp": []
+ },
+ "2275e8d0": {
+  "ev": [
+   "contrary 5th a/b bar 9 beat 1",
+   "no third bar 2 beat 1",
+   "no third bar 8 beat 1",
+   "no third bar 8 beat 2",
+   "no third bar 8 beat 3",
+   "leap b -12 bar 4 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 1+2/4): alto D4 against bass C#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 5 beat 1+2/4): alto D4 against bass C#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 2 beat 2+2/4): bass F#3 against tenor G3, a minor 2nd/9th, for 2 cell(s)",
+   "W_MONOTONE (track alto): 17 of 29 notes (59%) are D4",
+   "W_OFF_KEY (track soprano, bar 7 beat 3): G#4 isn't in D major  [2275e8d0:16]",
+   "W_PARALLEL_5TH (bar 5 beat 1): soprano and bass move E4/A2 to A4/D3, after a held note (fine if that is a phrase break)"
+  ],
+  "offs": [
+   [
+    "bar 7 beat 3",
+    "G#4"
+   ]
+  ],
+  "imp": []
+ },
+ "23ed038a": {
+  "ev": [
+   "leap b -10 bar 5 beat 2",
+   "leap b +14 bar 5 beat 3",
+   "leap b -12 bar 6 beat 2",
+   "leap b -12 bar 8 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 1+2/4): alto Eb4 against bass D3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 3+2/4): bass Eb3 against tenor D4, a major 7th, for 2 cell(s)",
+   "W_LEAP (track bass, bar 5 beat 3): F2 to G3 is 14 semitones"
+  ],
+  "offs": [],
+  "imp": []
+ },
+ "3064ab65": {
+  "ev": [
+   "leap b -10 bar 4 beat 3",
+   "leap b -10 bar 8 beat 3"
+  ],
+  "warn": [
+   "W_CLASH (bar 5 beat 1+2/4): alto F#4 against bass F3, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track soprano, bar 4 beat 3): C5 isn't in F# major  [3064ab65:13]",
+   "W_OFF_KEY (track soprano, bar 6 beat 3): D5 isn't in F# major  [3064ab65:15]"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 3",
+    "C5"
+   ],
+   [
+    "bar 6 beat 3",
+    "D5"
+   ]
+  ],
+  "imp": []
+ },
+ "55eaad33": {
+  "ev": [
+   "contrary 8ve s/b bar 7 beat 1",
+   "contrary 5th a/b bar 7 beat 1",
+   "no chord bar 2 beat 3 ['C4', 'D5', 'G3', 'G4']",
+   "no third bar 7 beat 2",
+   "leap b -12 bar 8 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 1+2/4): bass B3 against soprano C5, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 2 beat 2+2/4): bass F3 against soprano E5, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 2+2/4): soprano F5 against tenor E4, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 4 beat 1+2/4): F#4 isn't in C major  [55eaad33:23]",
+   "W_OFF_KEY (track alto, bar 4 beat 2): G#4 isn't in C major  [55eaad33:23]",
+   "W_OFF_KEY (track alto, bar 6 beat 2): F#4 isn't in C major  [55eaad33:25]",
+   "W_OFF_KEY (track alto, bar 7 beat 3): A#4 isn't in C major  [55eaad33:26]",
+   "W_PARALLEL_5TH (bar 7 beat 2): soprano and alto move D5/G4 to E5/A4"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 1+2/4",
+    "F#4"
+   ],
+   [
+    "bar 4 beat 2",
+    "G#4"
+   ],
+   [
+    "bar 6 beat 2",
+    "F#4"
+   ],
+   [
+    "bar 7 beat 3",
+    "A#4"
+   ]
+  ],
+  "imp": []
+ },
+ "5f09f32f": {
+  "ev": [
+   "no chord bar 2 beat 3 ['B2', 'B3', 'E4', 'F#4']",
+   "no chord bar 9 beat 1 ['B3', 'E3', 'E4', 'F#2']",
+   "no chord bar 9 beat 3 ['B3', 'E4', 'F#2', 'G#3']",
+   "no chord bar 9 beat 4 ['B3', 'E4', 'F#2', 'G#3']",
+   "leap s +9 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 1+2/4): bass F#3 against soprano G4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 6 beat 1+2/4): soprano G4 against tenor F#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_MONOTONE (track alto): 18 of 35 notes (51%) are E4",
+   "W_OFF_KEY (track tenor, bar 5 beat 2): G#3 isn't in E minor  [5f09f32f:36]",
+   "W_OFF_KEY (track tenor, bar 9 beat 3): G#3 isn't in E minor  [5f09f32f:40]"
+  ],
+  "offs": [
+   [
+    "bar 5 beat 2",
+    "G#3"
+   ],
+   [
+    "bar 9 beat 3",
+    "G#3"
+   ]
+  ],
+  "imp": []
+ },
+ "6876ce09": {
+  "ev": [
+   "no chord bar 4 beat 2 ['A#4', 'C#4', 'D#3', 'G#4']",
+   "leap b -12 bar 8 beat 2"
+  ],
+  "warn": [
+   "W_OFF_KEY (track alto, bar 4 beat 2+2/4): G4 isn't in Db major  [6876ce09:23]",
+   "W_OFF_KEY (track tenor, bar 5 beat 2): A3 isn't in Db major  [6876ce09:34]",
+   "W_OFF_KEY (track tenor, bar 6 beat 2+2/4): A3 isn't in Db major  [6876ce09:35]",
+   "W_OFF_KEY (track bass, bar 3 beat 4): G2 isn't in Db major  [6876ce09:42]",
+   "W_OFF_KEY (track bass, bar 5 beat 4): A2 isn't in Db major  [6876ce09:44]",
+   "W_PARALLEL_5TH (bar 2 beat 3): soprano and tenor move F4/Bb3 to Eb4/Ab3"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 2+2/4",
+    "G4"
+   ],
+   [
+    "bar 5 beat 2",
+    "A3"
+   ],
+   [
+    "bar 6 beat 2+2/4",
+    "A3"
+   ],
+   [
+    "bar 3 beat 4",
+    "G2"
+   ],
+   [
+    "bar 5 beat 4",
+    "A2"
+   ]
+  ],
+  "imp": []
+ },
+ "6af688f1": {
+  "ev": [
+   "no chord bar 2 beat 3 ['A#4', 'C5', 'F3', 'F4']"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 1+2/4): bass A3 against soprano Bb4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 5 beat 3+2/4): bass Bb2 against tenor A3, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 6 beat 2): Gb4 isn't in Bb major  [6af688f1:25]",
+   "W_OFF_KEY (track tenor, bar 4 beat 2): E4 isn't in Bb major  [6af688f1:33]",
+   "W_OFF_KEY (track bass, bar 4 beat 1): E3 isn't in Bb major  [6af688f1:43]"
+  ],
+  "offs": [
+   [
+    "bar 6 beat 2",
+    "F#4"
+   ],
+   [
+    "bar 4 beat 2",
+    "E4"
+   ],
+   [
+    "bar 4 beat 1",
+    "E3"
+   ]
+  ],
+  "imp": []
+ },
+ "6bb069b1": {
+  "ev": [
+   "leap b -9 bar 1 beat 2",
+   "leap b +12 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_OFF_KEY (track tenor, bar 8 beat 3): A#3 isn't in F# minor  [6bb069b1:37]",
+   "W_PARALLEL_8VE (bar 7 beat 3): tenor and bass move C#4/C#3 to B3/B2"
+  ],
+  "offs": [
+   [
+    "bar 8 beat 3",
+    "A#3"
+   ]
+  ],
+  "imp": []
+ },
+ "6da18f51": {
+  "ev": [
+   "no chord bar 2 beat 1 ['A#3', 'D#4', 'G#3', 'G#4']",
+   "no chord bar 2 beat 3 ['A#2', 'A#3', 'D#4', 'F4']",
+   "no chord bar 6 beat 1 ['C4', 'C5', 'F4', 'G3']",
+   "no chord bar 9 beat 1 ['A#3', 'D#3', 'D#4', 'G#3']",
+   "leap b -12 bar 2 beat 3",
+   "leap b -12 bar 4 beat 2",
+   "leap b -12 bar 8 beat 4"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 2+2/4): alto G4 against bass Ab3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 1 beat 4+2/4): alto Eb4 against tenor D4, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track soprano, bar 6 beat 2): B4 isn't in Eb major  [6da18f51:15]",
+   "W_OFF_KEY (track tenor, bar 3 beat 4+2/4): A3 isn't in Eb major  [6da18f51:34]",
+   "W_OFF_KEY (track tenor, bar 4 beat 2): A3 isn't in Eb major  [6da18f51:35]",
+   "W_PARALLEL_8VE (bar 8 beat 1): soprano and tenor move C5/C4 to Bb4/Bb3"
+  ],
+  "offs": [
+   [
+    "bar 6 beat 2",
+    "B4"
+   ],
+   [
+    "bar 3 beat 4+2/4",
+    "A3"
+   ],
+   [
+    "bar 4 beat 2",
+    "A3"
+   ]
+  ],
+  "imp": []
+ },
+ "76ca9178": {
+  "ev": [
+   "contrary 5th a/b bar 5 beat 3",
+   "no chord bar 4 beat 1 ['B2', 'B3', 'E4', 'F#4']",
+   "no chord bar 5 beat 2 ['C#4', 'C#5', 'F#3', 'G#3']",
+   "no third bar 8 beat 1",
+   "no chord bar 10 beat 3 ['A4', 'B2', 'C#4', 'D#4']",
+   "no chord bar 12 beat 1 ['A3', 'B3', 'E3', 'E4']",
+   "leap b +12 bar 4 beat 2",
+   "leap b -12 bar 7 beat 3"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 1+2/4): alto E4 against bass D#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 6 beat 1+2/4): bass D#3 against soprano E5, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 10 beat 1+2/4): bass G#3 against tenor A3, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track soprano, bar 7 beat 3): A#4 isn't in E major  [76ca9178:16]",
+   "W_PARALLEL_5TH (bar 6 beat 3): alto and tenor move G#4/C#4 to F#4/B3",
+   "W_PARALLEL_8VE (bar 7 beat 2): alto and bass move E4/E3 to F#4/F#3"
+  ],
+  "offs": [
+   [
+    "bar 7 beat 3",
+    "A#4"
+   ]
+  ],
+  "imp": []
+ },
+ "7ba81154": {
+  "ev": [
+   "beat-to-beat 5th a/b bar 1 beat 4",
+   "beat-to-beat 5th a/b bar 2 beat 1",
+   "beat-to-beat 5th a/b bar 5 beat 4",
+   "beat-to-beat 5th a/b bar 6 beat 1",
+   "no chord bar 1 beat 2 ['A#3', 'D#3', 'F4', 'G#4']",
+   "no chord bar 1 beat 3 ['A#3', 'C5', 'D#4', 'G#2']",
+   "no chord bar 2 beat 2 ['A#3', 'D#5', 'F3', 'G4']",
+   "no chord bar 4 beat 3 ['A#2', 'C4', 'D#4', 'F4']",
+   "no chord bar 5 beat 2 ['A#3', 'D#3', 'F4', 'G#4']",
+   "no chord bar 5 beat 3 ['A#3', 'C5', 'D#4', 'G#2']",
+   "no chord bar 6 beat 2 ['A#3', 'D#5', 'F3', 'G4']",
+   "no chord bar 8 beat 3 ['A#2', 'C4', 'D#4', 'F4']",
+   "leap a +9 bar 5 beat 1",
+   "leap b +10 bar 3 beat 1",
+   "leap b +10 bar 7 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 4+3/4): alto G4 against tenor Ab3, a major 7th, for 1 cell(s)",
+   "W_CLASH (bar 5 beat 4+3/4): alto G4 against tenor Ab3, a major 7th, for 1 cell(s)",
+   "W_MONOTONE (track tenor): 20 of 40 notes (50%) are Bb3",
+   "W_OFF_KEY (track tenor, bar 2 beat 2+2/4): A3 isn't in Eb major  [7ba81154:31]",
+   "W_OFF_KEY (track tenor, bar 6 beat 2+2/4): A3 isn't in Eb major  [7ba81154:35]",
+   "W_OFF_KEY (track bass, bar 3 beat 4+2/4): Db3 isn't in Eb major  [7ba81154:42]",
+   "W_OFF_KEY (track bass, bar 4 beat 1+2/4): B2 isn't in Eb major  [7ba81154:43]",
+   "W_OFF_KEY (track bass, bar 4 beat 2+2/4): A2 isn't in Eb major  [7ba81154:43]",
+   "W_OFF_KEY (track bass, bar 7 beat 4+2/4): Db3 isn't in Eb major  [7ba81154:46]",
+   "W_OFF_KEY (track bass, bar 8 beat 1+2/4): B2 isn't in Eb major  [7ba81154:47]",
+   "W_OFF_KEY (track bass, bar 8 beat 2+2/4): A2 isn't in Eb major  [7ba81154:47]"
+  ],
+  "offs": [
+   [
+    "bar 2 beat 2+2/4",
+    "A3"
+   ],
+   [
+    "bar 6 beat 2+2/4",
+    "A3"
+   ],
+   [
+    "bar 3 beat 4+2/4",
+    "C#3"
+   ],
+   [
+    "bar 4 beat 1+2/4",
+    "B2"
+   ],
+   [
+    "bar 4 beat 2+2/4",
+    "A2"
+   ],
+   [
+    "bar 7 beat 4+2/4",
+    "C#3"
+   ]
+  ],
+  "imp": []
+ },
+ "7d23c9cf": {
+  "ev": [
+   "no third bar 4 beat 3",
+   "no third bar 4 beat 4",
+   "no third bar 6 beat 3",
+   "no third bar 6 beat 4",
+   "no third bar 8 beat 3",
+   "no third bar 8 beat 4",
+   "no third bar 10 beat 3",
+   "no third bar 10 beat 4",
+   "leap b +9 bar 5 beat 1",
+   "leap b -12 bar 6 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 1+2/4): bass G3 against tenor Ab3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 4+2/4): bass Db3 against soprano C5, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 9 beat 2+2/4): alto G4 against tenor Ab3, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track tenor, bar 5 beat 3): A3 isn't in F minor  [7d23c9cf:38]",
+   "W_OFF_KEY (track tenor, bar 6 beat 2): A3 isn't in F minor  [7d23c9cf:39]",
+   "W_PARALLEL_5TH (bar 9 beat 3): alto and bass move G4/C3 to F4/Bb2"
+  ],
+  "offs": [
+   [
+    "bar 5 beat 3",
+    "A3"
+   ],
+   [
+    "bar 6 beat 2",
+    "A3"
+   ]
+  ],
+  "imp": []
+ },
+ "8458198e": {
+  "ev": [
+   "leap b +12 bar 3 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 1+2/4): alto Db4 against bass C3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 5 beat 2+2/4): alto C4 against bass Db3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 2+2/4): alto Db4 against soprano C5, a major 7th, for 2 cell(s)",
+   "W_MONOTONE (track tenor): 14 of 28 notes (50%) are Ab3",
+   "W_OFF_KEY (track soprano, bar 4 beat 2): G4 isn't in Db major  [8458198e:13]",
+   "W_OFF_KEY (track bass, bar 5 beat 3): D3 isn't in Db major  [8458198e:44]"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 2",
+    "G4"
+   ],
+   [
+    "bar 5 beat 3",
+    "D3"
+   ]
+  ],
+  "imp": []
+ },
+ "88889047": {
+  "ev": [
+   "no chord bar 1 beat 3 ['A4', 'C4', 'D#3', 'F#4']",
+   "no chord bar 4 beat 1 ['A3', 'A3', 'D5', 'E4']",
+   "no chord bar 6 beat 3 ['A4', 'C4', 'D#3', 'F#4']",
+   "leap b +12 bar 3 beat 3",
+   "leap b +12 bar 6 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 4+2/4): alto F4 against bass E3, a minor 2nd/9th, for 1 cell(s)",
+   "W_OFF_KEY (track soprano, bar 1 beat 1+2/4): F#4 isn't in A minor  [88889047:10]",
+   "W_OFF_KEY (track soprano, bar 6 beat 1+2/4): F#4 isn't in A minor  [88889047:15]",
+   "W_OFF_KEY (track alto, bar 1 beat 3): F#4 isn't in A minor  [88889047:19]",
+   "W_OFF_KEY (track alto, bar 3 beat 1+2/4): F#4 isn't in A minor  [88889047:21]",
+   "W_OFF_KEY (track alto, bar 6 beat 3): F#4 isn't in A minor  [88889047:24]",
+   "W_OFF_KEY (track tenor, bar 3 beat 3): C#4 isn't in A minor  [88889047:30]",
+   "W_OFF_KEY (track bass, bar 1 beat 3): D#3 isn't in A minor  [88889047:37]",
+   "W_OFF_KEY (track bass, bar 2 beat 2): F#3 isn't in A minor  [88889047:38]",
+   "W_OFF_KEY (track bass, bar 6 beat 3): D#3 isn't in A minor  [88889047:42]",
+   "W_OFF_KEY (track bass, bar 7 beat 2): F#3 isn't in A minor  [88889047:43]"
+  ],
+  "offs": [
+   [
+    "bar 1 beat 1+2/4",
+    "F#4"
+   ],
+   [
+    "bar 6 beat 1+2/4",
+    "F#4"
+   ],
+   [
+    "bar 1 beat 3",
+    "F#4"
+   ],
+   [
+    "bar 3 beat 1+2/4",
+    "F#4"
+   ],
+   [
+    "bar 6 beat 3",
+    "F#4"
+   ],
+   [
+    "bar 3 beat 3",
+    "C#4"
+   ]
+  ],
+  "imp": []
+ },
+ "97cecf74": {
+  "ev": [
+   "no chord bar 5 beat 4 ['A#3', 'C#3', 'E5', 'G4']",
+   "no chord bar 6 beat 3 ['A#3', 'D#3', 'D#5', 'G#4']",
+   "leap a +9 bar 3 beat 1",
+   "leap b +9 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_OFF_KEY (track alto, bar 7 beat 4): A4 isn't in Ab minor  [97cecf74:26]",
+   "W_OFF_KEY (track tenor, bar 8 beat 3): C4 isn't in Ab minor  [97cecf74:37]",
+   "W_PARALLEL_5TH (bar 7 beat 2): alto and tenor move G#4/C#4 to A#4/D#4"
+  ],
+  "offs": [
+   [
+    "bar 7 beat 4",
+    "A4"
+   ],
+   [
+    "bar 8 beat 3",
+    "C4"
+   ]
+  ],
+  "imp": []
+ },
+ "9caf12b0": {
+  "ev": [
+   "contrary 8ve s/b bar 9 beat 1",
+   "no chord bar 2 beat 3 ['C#4', 'D#5', 'G#2', 'G#4']",
+   "no chord bar 6 beat 3 ['B2', 'B4', 'E4', 'F#4']",
+   "no chord bar 7 beat 2 ['A4', 'C4', 'D#3', 'F#5']",
+   "no chord bar 8 beat 3 ['C#5', 'D#4', 'G#2', 'G#5']",
+   "no chord bar 10 beat 2 ['C#4', 'D#5', 'G#2', 'G#4']",
+   "leap b -12 bar 2 beat 3",
+   "leap b -12 bar 4 beat 2",
+   "leap b -12 bar 6 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 5 beat 3+2/4): alto B4 against bass A#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 6 beat 2): A#4 isn't in Db minor  [9caf12b0:27]",
+   "W_OFF_KEY (track alto, bar 10 beat 3): F4 isn't in Db minor  [9caf12b0:31]",
+   "W_OFF_KEY (track bass, bar 5 beat 2): A#3 isn't in Db minor  [9caf12b0:50]",
+   "W_OFF_KEY (track bass, bar 5 beat 3+2/4): A#3 isn't in Db minor  [9caf12b0:50]",
+   "W_OFF_KEY (track bass, bar 10 beat 3): A#2 isn't in Db minor  [9caf12b0:55]",
+   "W_PARALLEL_8VE (bar 7 beat 1): soprano and bass move B4/B2 to E5/E3, after a held note (fine if that is a phrase break)"
+  ],
+  "offs": [
+   [
+    "bar 6 beat 2",
+    "A#4"
+   ],
+   [
+    "bar 10 beat 3",
+    "F4"
+   ],
+   [
+    "bar 5 beat 2",
+    "A#3"
+   ],
+   [
+    "bar 5 beat 3+2/4",
+    "A#3"
+   ],
+   [
+    "bar 10 beat 3",
+    "A#2"
+   ]
+  ],
+  "imp": []
+ },
+ "9e6a74ae": {
+  "ev": [
+   "cross t>a bar 3 beat 4",
+   "cross t>a bar 7 beat 1",
+   "no chord bar 2 beat 3 ['A#2', 'C#4', 'E4', 'G4']",
+   "no chord bar 4 beat 1 ['A#3', 'D#4', 'F3', 'G4']",
+   "no chord bar 4 beat 2 ['A#3', 'A#3', 'D#4', 'F4']",
+   "no chord bar 5 beat 1 []",
+   "leap b +10 bar 2 beat 1",
+   "leap b -12 bar 4 beat 3",
+   "leap b -15 bar 5 beat 2",
+   "leap b +10 bar 5 beat 3"
+  ],
+  "warn": [
+   "W_CROSSING (bar 3 beat 4): tenor D4 is above alto Bb3, for 16 cell(s)",
+   "W_CROSSING (bar 7 beat 1): tenor Db4 is above alto Bb3, for 4 cell(s)",
+   "W_LEAP (track bass, bar 5 beat 2): Eb3 to C2 is 15 semitones",
+   "W_OFF_KEY (track alto, bar 2 beat 3): E4 isn't in Eb major  [9e6a74ae:20]",
+   "W_OFF_KEY (track alto, bar 5 beat 3): Db4 isn't in Eb major  [9e6a74ae:23]",
+   "W_OFF_KEY (track alto, bar 6 beat 3+2/4): Db4 isn't in Eb major  [9e6a74ae:24]",
+   "W_OFF_KEY (track alto, bar 6 beat 4): B3 isn't in Eb major  [9e6a74ae:24]",
+   "W_OFF_KEY (track tenor, bar 2 beat 3): Db4 isn't in Eb major  [9e6a74ae:29]",
+   "W_OFF_KEY (track tenor, bar 6 beat 3): Gb3 isn't in Eb major  [9e6a74ae:33]",
+   "W_OFF_KEY (track tenor, bar 7 beat 1): Db4 isn't in Eb major  [9e6a74ae:34]",
+   "W_OFF_KEY (track bass, bar 2 beat 1): Db3 isn't in Eb major  [9e6a74ae:38]",
+   "W_OFF_KEY (track bass, bar 2 beat 2): B2 isn't in Eb major  [9e6a74ae:38]",
+   "W_OFF_KEY (track bass, bar 3 beat 1): E3 isn't in Eb major  [9e6a74ae:39]",
+   "W_OFF_KEY (track bass, bar 6 beat 4): Db3 isn't in Eb major  [9e6a74ae:42]",
+   "W_OFF_KEY (track bass, bar 7 beat 1): Gb2 isn't in Eb major  [9e6a74ae:43]"
+  ],
+  "offs": [
+   [
+    "bar 2 beat 3",
+    "E4"
+   ],
+   [
+    "bar 5 beat 3",
+    "C#4"
+   ],
+   [
+    "bar 6 beat 3+2/4",
+    "C#4"
+   ],
+   [
+    "bar 6 beat 4",
+    "B3"
+   ],
+   [
+    "bar 2 beat 3",
+    "C#4"
+   ],
+   [
+    "bar 6 beat 3",
+    "F#3"
+   ]
+  ],
+  "imp": []
+ },
+ "a2e11cab": {
+  "ev": [
+   "no chord bar 2 beat 4 []",
+   "no chord bar 3 beat 4 ['B3', 'E3', 'F#4', 'G4']",
+   "no chord bar 4 beat 4 []",
+   "leap t -6 bar 2 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 4+2/4): alto D#4 against bass E3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 4, on the beat): alto F#4 against soprano G4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 8 beat 3+2/4): alto F#4 against soprano G4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 5 beat 4+2/4): bass F#3 against tenor G3, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track soprano, bar 8 beat 1): C5 isn't in B minor  [a2e11cab:17]",
+   "W_OFF_KEY (track alto, bar 1 beat 3+2/4): D#4 isn't in B minor  [a2e11cab:20]",
+   "W_OFF_KEY (track alto, bar 1 beat 4+2/4): D#4 isn't in B minor  [a2e11cab:20]",
+   "W_OFF_KEY (track alto, bar 2 beat 2): D#4 isn't in B minor  [a2e11cab:21]",
+   "W_OFF_KEY (track alto, bar 4 beat 1): D#4 isn't in B minor  [a2e11cab:23]",
+   "W_OFF_KEY (track alto, bar 4 beat 2): D#4 isn't in B minor  [a2e11cab:23]",
+   "W_OFF_KEY (track alto, bar 5 beat 1): D#4 isn't in B minor  [a2e11cab:24]",
+   "W_OFF_KEY (track tenor, bar 2 beat 1): C4 isn't in B minor  [a2e11cab:31]",
+   "W_OFF_KEY (track tenor, bar 4 beat 1): C4 isn't in B minor  [a2e11cab:33]",
+   "W_OFF_KEY (track tenor, bar 5 beat 2+2/4): C4 isn't in B minor  [a2e11cab:34]",
+   "W_OFF_KEY (track tenor, bar 7 beat 3): C4 isn't in B minor  [a2e11cab:36]",
+   "W_OFF_KEY (track tenor, bar 8 beat 3): C4 isn't in B minor  [a2e11cab:37]",
+   "W_OFF_KEY (track bass, bar 2 beat 1): C3 isn't in B minor  [a2e11cab:41]",
+   "W_OFF_KEY (track bass, bar 3 beat 3): D#3 isn't in B minor  [a2e11cab:42]",
+   "W_OFF_KEY (track bass, bar 6 beat 2): C3 isn't in B minor  [a2e11cab:45]",
+   "W_OFF_KEY (track bass, bar 7 beat 2): C3 isn't in B minor  [a2e11cab:46]",
+   "W_OFF_KEY (track bass, bar 8 beat 1): C3 isn't in B minor  [a2e11cab:47]"
+  ],
+  "offs": [
+   [
+    "bar 8 beat 1",
+    "C5"
+   ],
+   [
+    "bar 1 beat 3+2/4",
+    "D#4"
+   ],
+   [
+    "bar 1 beat 4+2/4",
+    "D#4"
+   ],
+   [
+    "bar 2 beat 2",
+    "D#4"
+   ],
+   [
+    "bar 4 beat 1",
+    "D#4"
+   ],
+   [
+    "bar 4 beat 2",
+    "D#4"
+   ]
+  ],
+  "imp": []
+ },
+ "ae809cad": {
+  "ev": [
+   "no chord bar 2 beat 3 ['A#3', 'C#5', 'E5', 'G4']",
+   "leap b +9 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 4+2/4): bass D3 against tenor C#4, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 4 beat 2+2/4): soprano C#5 against tenor D4, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 1 beat 4): G4 isn't in A major  [ae809cad:18]",
+   "W_OFF_KEY (track alto, bar 6 beat 3): D#4 isn't in A major  [ae809cad:23]",
+   "W_OFF_KEY (track tenor, bar 2 beat 3): G4 isn't in A major  [ae809cad:27]",
+   "W_OFF_KEY (track bass, bar 1 beat 4): G3 isn't in A major  [ae809cad:34]",
+   "W_OFF_KEY (track bass, bar 2 beat 3): A#3 isn't in A major  [ae809cad:35]"
+  ],
+  "offs": [
+   [
+    "bar 1 beat 4",
+    "G4"
+   ],
+   [
+    "bar 6 beat 3",
+    "D#4"
+   ],
+   [
+    "bar 2 beat 3",
+    "G4"
+   ],
+   [
+    "bar 1 beat 4",
+    "G3"
+   ],
+   [
+    "bar 2 beat 3",
+    "A#3"
+   ]
+  ],
+  "imp": []
+ },
+ "b3bd56c6": {
+  "ev": [
+   "cross t>a bar 8 beat 2",
+   "no chord bar 4 beat 3 ['A#4', 'C5', 'F3', 'F4']",
+   "no chord bar 6 beat 2 ['A#3', 'D#3', 'D#4', 'G#4']",
+   "no chord bar 7 beat 3 ['A#2', 'C5', 'D#4', 'F4']",
+   "leap t -14 bar 4 beat 4",
+   "leap t +12 bar 5 beat 1",
+   "leap t -6 bar 8 beat 4",
+   "leap b -12 bar 2 beat 3",
+   "leap b +12 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 6 beat 1+2/4): bass Db3 against tenor C4, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 4+2/4): soprano Db5 against tenor C4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CROSSING (bar 8 beat 2): tenor F4 is above alto Db4, for 8 cell(s)",
+   "W_LEAP (track tenor, bar 4 beat 4): Eb4 to Db3 is 14 semitones",
+   "W_OFF_KEY (track soprano, bar 6 beat 3): G4 isn't in Bb minor  [b3bd56c6:15]",
+   "W_OFF_KEY (track alto, bar 4 beat 1+2/4): G4 isn't in Bb minor  [b3bd56c6:23]",
+   "W_OFF_KEY (track alto, bar 5 beat 3): G4 isn't in Bb minor  [b3bd56c6:24]",
+   "W_OFF_KEY (track bass, bar 5 beat 2): G3 isn't in Bb minor  [b3bd56c6:44]"
+  ],
+  "offs": [
+   [
+    "bar 6 beat 3",
+    "G4"
+   ],
+   [
+    "bar 4 beat 1+2/4",
+    "G4"
+   ],
+   [
+    "bar 5 beat 3",
+    "G4"
+   ],
+   [
+    "bar 5 beat 2",
+    "G3"
+   ]
+  ],
+  "imp": []
+ },
+ "c3874d17": {
+  "ev": [
+   "no chord bar 5 beat 1 ['A#2', 'C4', 'D5', 'F4']",
+   "no chord bar 11 beat 1 ['A#2', 'C4', 'D5', 'F4']",
+   "leap b -12 bar 4 beat 2",
+   "leap b +12 bar 7 beat 1",
+   "leap b -12 bar 10 beat 3"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 3+2/4): bass A2 against tenor Bb3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 4+2/4): soprano Bb4 against tenor A3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 9 beat 3+2/4): bass Bb2 against tenor A3, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 5 beat 3): E4 isn't in Bb major  [c3874d17:28]",
+   "W_OFF_KEY (track alto, bar 6 beat 2): E4 isn't in Bb major  [c3874d17:29]",
+   "W_OFF_KEY (track alto, bar 7 beat 3): Gb4 isn't in Bb major  [c3874d17:30]",
+   "W_OFF_KEY (track tenor, bar 8 beat 2): Gb3 isn't in Bb major  [c3874d17:45]",
+   "W_OFF_KEY (track bass, bar 2 beat 2): E3 isn't in Bb major  [c3874d17:53]",
+   "W_PARALLEL_5TH (bar 9 beat 3): alto and tenor move C4/F3 to F4/Bb3"
+  ],
+  "offs": [
+   [
+    "bar 5 beat 3",
+    "E4"
+   ],
+   [
+    "bar 6 beat 2",
+    "E4"
+   ],
+   [
+    "bar 7 beat 3",
+    "F#4"
+   ],
+   [
+    "bar 8 beat 2",
+    "F#3"
+   ],
+   [
+    "bar 2 beat 2",
+    "E3"
+   ]
+  ],
+  "imp": []
+ },
+ "c68f530a": {
+  "ev": [
+   "no chord bar 1 beat 3 ['A4', 'D3', 'E4', 'G4']",
+   "no chord bar 1 beat 4 ['A4', 'D3', 'E4', 'F#4']",
+   "no chord bar 2 beat 4 ['A3', 'D3', 'D5', 'E4']",
+   "no chord bar 4 beat 1 ['A4', 'D4', 'D4', 'G4']",
+   "no chord bar 4 beat 4 ['A3', 'D3', 'D5', 'E4']",
+   "no chord bar 5 beat 4 ['A3', 'D3', 'D5', 'G4']",
+   "no chord bar 8 beat 2 ['C5', 'E3', 'E4', 'G#4']",
+   "leap b -12 bar 2 beat 3",
+   "leap b +12 bar 7 beat 2+2/4"
+  ],
+  "warn": [
+   "W_CLASH (bar 2 beat 1+2/4): alto F#4 against bass G3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 2+2/4): bass F#3 against tenor G4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 4+2/4): bass C#4 against soprano D5, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 4+2/4): bass C#4 against tenor D4, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 5 beat 1+2/4): alto G4 against bass F#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 1+2/4): bass C#3 against tenor D4, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track soprano, bar 8 beat 2): C5 isn't in D major  [c68f530a:17]",
+   "W_OFF_KEY (track soprano, bar 8 beat 4): C5 isn't in D major  [c68f530a:17]",
+   "W_OFF_KEY (track alto, bar 8 beat 2): G#4 isn't in D major  [c68f530a:27]",
+   "W_OFF_KEY (track tenor, bar 6 beat 1+2/4): C4 isn't in D major  [c68f530a:35]",
+   "W_OFF_KEY (track tenor, bar 6 beat 3): C4 isn't in D major  [c68f530a:35]",
+   "W_OFF_KEY (track tenor, bar 8 beat 3): C4 isn't in D major  [c68f530a:37]",
+   "W_OFF_KEY (track bass, bar 6 beat 2): D#3 isn't in D major  [c68f530a:45]",
+   "W_OFF_KEY (track bass, bar 6 beat 3+2/4): D#3 isn't in D major  [c68f530a:45]",
+   "W_OFF_KEY (track bass, bar 7 beat 3+2/4): A#3 isn't in D major  [c68f530a:46]",
+   "W_OFF_KEY (track bass, bar 8 beat 3+2/4): G#3 isn't in D major  [c68f530a:47]"
+  ],
+  "offs": [
+   [
+    "bar 8 beat 2",
+    "C5"
+   ],
+   [
+    "bar 8 beat 4",
+    "C5"
+   ],
+   [
+    "bar 8 beat 2",
+    "G#4"
+   ],
+   [
+    "bar 6 beat 1+2/4",
+    "C4"
+   ],
+   [
+    "bar 6 beat 3",
+    "C4"
+   ],
+   [
+    "bar 8 beat 3",
+    "C4"
+   ]
+  ],
+  "imp": []
+ },
+ "cc754988": {
+  "ev": [
+   "beat-to-beat 8ve s/t bar 4 beat 3",
+   "no chord bar 2 beat 3 ['C#4', 'D#4', 'G#3', 'G#4']",
+   "no chord bar 6 beat 2 ['B3', 'C#3', 'F#4', 'G#4']",
+   "no chord bar 8 beat 2 ['C#4', 'D#4', 'F#3', 'G#2']",
+   "no chord bar 8 beat 3 ['C#3', 'C#4', 'F#3', 'G#3']",
+   "leap b -14 bar 4 beat 1",
+   "leap b +14 bar 4 beat 2",
+   "leap b -12 bar 8 beat 2"
+  ],
+  "warn": [
+   "W_LEAP (track bass, bar 4 beat 1): Eb3 to Db2 is 14 semitones",
+   "W_LEAP (track bass, bar 4 beat 2): Db2 to Eb3 is 14 semitones",
+   "W_OFF_KEY (track soprano, bar 5 beat 4): B4 isn't in Db major  [cc754988:14]",
+   "W_OFF_KEY (track tenor, bar 3 beat 4): A3 isn't in Db major  [cc754988:32]",
+   "W_OFF_KEY (track tenor, bar 4 beat 2+2/4): A3 isn't in Db major  [cc754988:33]",
+   "W_OFF_KEY (track tenor, bar 6 beat 2): B3 isn't in Db major  [cc754988:35]",
+   "W_OFF_KEY (track bass, bar 2 beat 2): G3 isn't in Db major  [cc754988:41]",
+   "W_PARALLEL_5TH (bar 1 beat 4): soprano and alto move Ab4/Db4 to Db5/Gb4",
+   "W_PARALLEL_5TH (bar 2 beat 2): soprano and alto move C5/F4 to Bb4/Eb4"
+  ],
+  "offs": [
+   [
+    "bar 5 beat 4",
+    "B4"
+   ],
+   [
+    "bar 3 beat 4",
+    "A3"
+   ],
+   [
+    "bar 4 beat 2+2/4",
+    "A3"
+   ],
+   [
+    "bar 6 beat 2",
+    "B3"
+   ],
+   [
+    "bar 2 beat 2",
+    "G3"
+   ]
+  ],
+  "imp": []
+ },
+ "d36f32a1": {
+  "ev": [
+   "beat-to-beat 5th s/a bar 10 beat 3",
+   "beat-to-beat 5th a/b bar 3 beat 2",
+   "no chord bar 2 beat 3 ['A3', 'B4', 'E3', 'E4']",
+   "no chord bar 6 beat 2 ['C#3', 'F#4', 'G#3', 'G#4']",
+   "no chord bar 8 beat 2 ['B3', 'C#5', 'F#2', 'F#4']",
+   "no chord bar 10 beat 3 ['A2', 'A4', 'D4', 'E3']",
+   "leap b -12 bar 8 beat 2",
+   "leap b -12 bar 10 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 4+2/4): bass A2 against tenor G#3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 2 beat 2+2/4): bass D3 against soprano C#5, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 1+2/4): bass G#2 against tenor A3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 3 beat 2+2/4): alto D4 against soprano C#5, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 4 beat 2): D#4 isn't in A major  [d36f32a1:25]",
+   "W_OFF_KEY (track alto, bar 5 beat 4): F4 isn't in A major  [d36f32a1:26]",
+   "W_OFF_KEY (track alto, bar 6 beat 2+2/4): F4 isn't in A major  [d36f32a1:27]",
+   "W_OFF_KEY (track tenor, bar 7 beat 3): A#3 isn't in A major  [d36f32a1:40]",
+   "W_OFF_KEY (track tenor, bar 8 beat 2+2/4): A#3 isn't in A major  [d36f32a1:41]",
+   "W_OFF_KEY (track bass, bar 7 beat 4): G3 isn't in A major  [d36f32a1:52]",
+   "W_PARALLEL_5TH (bar 6 beat 2): soprano and bass move A4/D3 to G#4/C#3",
+   "W_PARALLEL_5TH (bar 10 beat 1): alto and tenor move F#4/B3 to E4/A3",
+   "W_PARALLEL_5TH (bar 5 beat 4): tenor and bass move A3/D3 to G#3/C#3",
+   "W_PARALLEL_8VE (bar 5 beat 1): soprano and bass move E4/E2 to G#4/G#2, after a held note (fine if that is a phrase break)",
+   "W_PARALLEL_8VE (bar 7 beat 3): alto and bass move D4/D3 to F#4/F#3"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 2",
+    "D#4"
+   ],
+   [
+    "bar 5 beat 4",
+    "F4"
+   ],
+   [
+    "bar 6 beat 2+2/4",
+    "F4"
+   ],
+   [
+    "bar 7 beat 3",
+    "A#3"
+   ],
+   [
+    "bar 8 beat 2+2/4",
+    "A#3"
+   ],
+   [
+    "bar 7 beat 4",
+    "G3"
+   ]
+  ],
+  "imp": []
+ },
+ "d387c408": {
+  "ev": [
+   "no chord bar 6 beat 3 ['A#3', 'D#3', 'D#5', 'G#3']",
+   "leap b -12 bar 4 beat 2"
+  ],
+  "warn": [
+   "W_OFF_KEY (track tenor, bar 8 beat 3): C4 isn't in Ab minor  [d387c408:37]",
+   "W_OFF_KEY (track bass, bar 5 beat 1): C3 isn't in Ab minor  [d387c408:44]",
+   "W_PARALLEL_8VE (bar 3 beat 2): alto and tenor move D#4/D#3 to F#4/F#3"
+  ],
+  "offs": [
+   [
+    "bar 8 beat 3",
+    "C4"
+   ],
+   [
+    "bar 5 beat 1",
+    "C3"
+   ]
+  ],
+  "imp": []
+ },
+ "d9590a0d": {
+  "ev": [
+   "beat-to-beat 5th a/t bar 3 beat 4",
+   "no chord bar 2 beat 3 ['C#4', 'C#5', 'F#3', 'G#4']",
+   "no chord bar 3 beat 1 ['A#4', 'C#4', 'F#3', 'G#4']",
+   "no chord bar 3 beat 2 ['C#3', 'C#4', 'F#4', 'G#4']",
+   "no chord bar 3 beat 4 ['C#3', 'C#4', 'F#3', 'G#4']",
+   "no chord bar 4 beat 4 ['C#3', 'C#4', 'F#4', 'G#3']",
+   "no chord bar 5 beat 4 []",
+   "no chord bar 6 beat 3 ['C#4', 'F#3', 'G#4', 'G#4']",
+   "leap b +12 bar 2 beat 2",
+   "leap b +12 bar 6 beat 2"
+  ],
+  "warn": [
+   "W_CLASH (bar 1 beat 2+2/4): bass B2 against tenor A#3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 4 beat 3+2/4): bass B2 against tenor A#3, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 6 beat 4+2/4): alto F#4 against bass F3, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track bass, bar 3 beat 3): C3 isn't in F# major  [d9590a0d:39]",
+   "W_PARALLEL_8VE (bar 5 beat 2): soprano and bass move F4/F2 to F#4/F#2"
+  ],
+  "offs": [
+   [
+    "bar 3 beat 3",
+    "C3"
+   ]
+  ],
+  "imp": []
+ },
+ "dc9781d5": {
+  "ev": [
+   "leap b -10 bar 12 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 10 beat 2, on the beat): bass G#3 against soprano A5, a minor 2nd/9th, for 4 cell(s)",
+   "W_CLASH (bar 11 beat 2+2/4): bass D3 against soprano C#5, a major 7th, for 2 cell(s)",
+   "W_MONOTONE (track alto): 16 of 29 notes (55%) are A4",
+   "W_OFF_KEY (track soprano, bar 7 beat 3): D#5 isn't in A major  [dc9781d5:16]",
+   "W_PARALLEL_5TH (bar 1 beat 2): soprano and bass move E5/A3 to C#5/F#3",
+   "W_PARALLEL_5TH (bar 6 beat 2): alto and bass move A4/D3 to F#4/B2"
+  ],
+  "offs": [
+   [
+    "bar 7 beat 3",
+    "D#5"
+   ]
+  ],
+  "imp": []
+ },
+ "de093c0f": {
+  "ev": [
+   "no third bar 5 beat 3",
+   "leap b -11 bar 5 beat 3"
+  ],
+  "warn": [
+   "W_CLASH (bar 7 beat 1+2/4): bass Ab2 against tenor G3, a major 7th, for 2 cell(s)",
+   "W_OFF_KEY (track alto, bar 8 beat 1): E4 isn't in C minor  [de093c0f:27]",
+   "W_PARALLEL_5TH (bar 6 beat 1): alto and bass move Eb4/Ab2 to F4/Bb2"
+  ],
+  "offs": [
+   [
+    "bar 8 beat 1",
+    "E4"
+   ]
+  ],
+  "imp": []
+ },
+ "e50be9ed": {
+  "ev": [
+   "contrary 5th s/b bar 5 beat 1",
+   "contrary 5th t/b bar 9 beat 2",
+   "no chord bar 4 beat 1 ['C#4', 'D#4', 'D#5', 'G#2']",
+   "no chord bar 8 beat 1 ['A3', 'B3', 'E2', 'E4']",
+   "no chord bar 10 beat 2 ['A4', 'C4', 'D#3', 'F#5']",
+   "no third bar 12 beat 1",
+   "leap b +9 bar 9 beat 1",
+   "leap b -12 bar 11 beat 3"
+  ],
+  "warn": [
+   "W_OFF_KEY (track alto, bar 12 beat 2): F4 isn't in Db minor  [e50be9ed:35]"
+  ],
+  "offs": [
+   [
+    "bar 12 beat 2",
+    "F4"
+   ]
+  ],
+  "imp": []
+ },
+ "eb098fff": {
+  "ev": [
+   "no chord bar 5 beat 1 ['C#3', 'D#4', 'F4', 'G#4']",
+   "no chord bar 5 beat 4 ['A3', 'C5', 'D#3', 'F#4']",
+   "no chord bar 10 beat 1 ['A#3', 'A#4', 'D#4', 'F3']",
+   "leap b -12 bar 4 beat 2",
+   "leap b -12 bar 8 beat 2",
+   "leap b -12 bar 10 beat 2"
+  ],
+  "warn": [
+   "W_OFF_KEY (track soprano, bar 9 beat 4): B4 isn't in Bb minor  [eb098fff:18]",
+   "W_OFF_KEY (track alto, bar 10 beat 3): D4 isn't in Bb minor  [eb098fff:31]",
+   "W_OFF_KEY (track bass, bar 5 beat 2): D3 isn't in Bb minor  [eb098fff:50]",
+   "W_PARALLEL_5TH (bar 3 beat 2): alto and tenor move F4/Bb3 to Eb4/Ab3",
+   "W_PARALLEL_5TH (bar 3 beat 3): alto and tenor move Eb4/Ab3 to Ab4/Db4"
+  ],
+  "offs": [
+   [
+    "bar 9 beat 4",
+    "B4"
+   ],
+   [
+    "bar 10 beat 3",
+    "D4"
+   ],
+   [
+    "bar 5 beat 2",
+    "D3"
+   ]
+  ],
+  "imp": []
+ },
+ "ed7705d7": {
+  "ev": [
+   "beat-to-beat 5th s/a bar 3 beat 1",
+   "no chord bar 2 beat 3 ['B3', 'C#5', 'F#3', 'F#4']",
+   "no chord bar 4 beat 3 ['A3', 'D3', 'E4', 'F#4']",
+   "no third bar 9 beat 1",
+   "no chord bar 9 beat 2 ['A3', 'B2', 'B4', 'E4']",
+   "leap b -12 bar 2 beat 4",
+   "leap b +12 bar 3 beat 1",
+   "leap b -12 bar 4 beat 2+2/4",
+   "leap b -12 bar 8 beat 4"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 4+2/4): alto D4 against soprano C#5, a major 7th, for 2 cell(s)",
+   "W_CLASH (bar 8 beat 1+2/4): soprano D5 against tenor C#4, a minor 2nd/9th, for 2 cell(s)",
+   "W_OFF_KEY (track soprano, bar 5 beat 4): C5 isn't in B minor  [ed7705d7:14]",
+   "W_OFF_KEY (track alto, bar 9 beat 3): D#4 isn't in B minor  [ed7705d7:29]",
+   "W_OFF_KEY (track tenor, bar 5 beat 2+2/4): C4 isn't in B minor  [ed7705d7:36]",
+   "W_OFF_KEY (track bass, bar 5 beat 1): D#3 isn't in B minor  [ed7705d7:47]",
+   "W_PARALLEL_8VE (bar 1 beat 4): tenor and bass move A#3/A#2 to B3/B2"
+  ],
+  "offs": [
+   [
+    "bar 5 beat 4",
+    "C5"
+   ],
+   [
+    "bar 9 beat 3",
+    "D#4"
+   ],
+   [
+    "bar 5 beat 2+2/4",
+    "C4"
+   ],
+   [
+    "bar 5 beat 1",
+    "D#3"
+   ]
+  ],
+  "imp": []
+ },
+ "f6d5b420": {
+  "ev": [
+   "no chord bar 2 beat 3 ['A#4', 'D#3', 'D#4', 'G#4']",
+   "no chord bar 4 beat 2 ['B3', 'C#5', 'E4', 'F#2']",
+   "no chord bar 7 beat 3 ['A#3', 'C#5', 'E4', 'G2']",
+   "no chord bar 8 beat 3 ['C#4', 'D#4', 'G#2', 'G#4']",
+   "leap b -12 bar 4 beat 2",
+   "leap b +9 bar 5 beat 1",
+   "leap b -13 bar 7 beat 3",
+   "leap b +13 bar 7 beat 4"
+  ],
+  "warn": [
+   "W_CLASH (bar 6 beat 4+2/4): alto E4 against bass D#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 7 beat 4+2/4): alto D#4 against bass E3, a major 7th, for 2 cell(s)",
+   "W_LEAP (track bass, bar 7 beat 3): G#3 to G2 is 13 semitones",
+   "W_LEAP (track bass, bar 7 beat 4): G2 to G#3 is 13 semitones",
+   "W_OFF_KEY (track tenor, bar 1 beat 4): C4 isn't in Ab minor  [f6d5b420:30]",
+   "W_OFF_KEY (track tenor, bar 8 beat 4): C4 isn't in Ab minor  [f6d5b420:37]",
+   "W_PARALLEL_8VE (bar 1 beat 3): soprano and tenor move A#4/A#3 to B4/B3"
+  ],
+  "offs": [
+   [
+    "bar 1 beat 4",
+    "C4"
+   ],
+   [
+    "bar 8 beat 4",
+    "C4"
+   ]
+  ],
+  "imp": []
+ },
+ "fb8613fd": {
+  "ev": [
+   "no chord bar 8 beat 1 ['A#4', 'C#5', 'E4', 'G3']",
+   "no chord bar 8 beat 2 ['A#4', 'B4', 'D#4', 'G#3']",
+   "leap b +12 bar 5 beat 1"
+  ],
+  "warn": [
+   "W_CLASH (bar 3 beat 1+2/4): soprano B4 against tenor A#3, a minor 2nd/9th, for 2 cell(s)",
+   "W_CLASH (bar 4 beat 2, on the beat): soprano B4 against tenor A#3, a minor 2nd/9th, for 4 cell(s)",
+   "W_CLASH (bar 4 beat 2, on the beat): bass B2 against tenor A#3, a major 7th, for 4 cell(s)",
+   "W_CLASH (bar 8 beat 2, on the beat): alto A#4 against soprano B4, a minor 2nd/9th, for 4 cell(s)",
+   "W_OFF_KEY (track alto, bar 4 beat 1): E4 isn't in F# major  [fb8613fd:23]",
+   "W_OFF_KEY (track alto, bar 6 beat 3): D4 isn't in F# major  [fb8613fd:25]",
+   "W_OFF_KEY (track tenor, bar 8 beat 1): E4 isn't in F# major  [fb8613fd:37]",
+   "W_OFF_KEY (track bass, bar 1 beat 3): A2 isn't in F# major  [fb8613fd:40]",
+   "W_OFF_KEY (track bass, bar 5 beat 4): D3 isn't in F# major  [fb8613fd:44]",
+   "W_OFF_KEY (track bass, bar 7 beat 2): E3 isn't in F# major  [fb8613fd:46]",
+   "W_OFF_KEY (track bass, bar 8 beat 1): G3 isn't in F# major  [fb8613fd:47]",
+   "W_PARALLEL_8VE (bar 2 beat 1): soprano and bass move F4/F2 to F#4/F#2"
+  ],
+  "offs": [
+   [
+    "bar 4 beat 1",
+    "E4"
+   ],
+   [
+    "bar 6 beat 3",
+    "D4"
+   ],
+   [
+    "bar 8 beat 1",
+    "E4"
+   ],
+   [
+    "bar 1 beat 3",
+    "A2"
+   ],
+   [
+    "bar 5 beat 4",
+    "D3"
+   ],
+   [
+    "bar 7 beat 2",
+    "E3"
+   ]
+  ],
+  "imp": []
+ }
+}
