@@ -1,0 +1,5 @@
+                           pieces   direct 5ths/8ves, outer  per 1000 outer moves  doubled leading tone  end on tonic  minor w/ major 3rd   bars in the top 2 soprano rhythms
+Bach, 36 whole chorales        36                        10                   7.4                     9       32 of 36           17 of 20                            38%   ['1 1 1 1', '1 1 2']
+no sentence                    15                         8                  21.4                     1       15 of 15            7 of 8                             58%   ['1 1 1 1', '1 1 2']
+parallel-fifths sentence       16                         5                  13.2                     2       16 of 16            7 of 8                             68%   ['1 1 1 1', '1 1 2']
+motion sentence                16                        15                  33.5                     5       16 of 16            8 of 8                             71%   ['1 1 1 1', '1 1 2']

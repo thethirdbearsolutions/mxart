@@ -1,0 +1,5 @@
+no sentence (c01-c16, less c13)    15 pieces   off-beat share of lower-voice attacks: median   5.6%  (range 0 to 10)   parallel 5ths   6.3, 8ves  0.0 per 1000 moves   monotone voices 5   new-rhythm bars 38%
+parallel-fifths sentence (d)       16 pieces   off-beat share of lower-voice attacks: median   3.4%  (range 1 to 8)   parallel 5ths   0.6, 8ves  0.6 per 1000 moves   monotone voices 3   new-rhythm bars 38%
+motion sentence (e)                16 pieces   off-beat share of lower-voice attacks: median  14.1%  (range 9 to 20)   parallel 5ths   8.2, 8ves  4.4 per 1000 moves   monotone voices 1   new-rhythm bars 62%
+both sentences (f)                 16 pieces   off-beat share of lower-voice attacks: median  12.2%  (range 8 to 16)   parallel 5ths   2.6, 8ves  0.5 per 1000 moves   monotone voices 0   new-rhythm bars 56%
+Bach chorales, whole               36 pieces   off-beat share of lower-voice attacks: median  24.8%  (range 3 to 51)   parallel 5ths   0.7, 8ves  0.1 per 1000 moves   monotone voices 0   new-rhythm bars 72%

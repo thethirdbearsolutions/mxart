@@ -865,10 +865,36 @@ KB = {
                   "the beat rose from 5.6% to 14.1% (Bach 24.8%); every piece moved and none reached Bach's median. Bars "
                   "with a new rhythm rose from 38% to 62% (Bach 72%).",
                   "It costs parallels: fifths 8.2 and octaves 4.4 per 1000 moves against 6.3 and 0.0 without it, in 13 of "
-                  "16 pieces. Use it together with the parallel-fifths sentence and check the result; the pair is untested.",
+                  "16 pieces.",
+                  "Both sentences together (16 chorales, registered first): motion 12.2% and parallel fifths 2.6 per 1000. "
+                  "Most of each, all of neither.",
+                  "The motion sentence, then lint, then a repair (13 chorales, two wordings of the repair): 26 parallels to 0 "
+                  "and not one off-beat note lost. Here the check does what two sentences do not.",
                   "Model folk melodies are closer: 20% off the beat against 34% in Essen."],
         exceptions=["Not a fault. A hymn in plain block chords is a legitimate thing to want."],
         remedy="Let the lower voices move between the beats with passing notes and suspensions, as Bach's do."),
+    "N_ONE_TEMPLATE": dict(
+        what="Finding with no check yet, about a set rather than a piece: every piece fills the same template.",
+        status="no check; found by a second reader working blind (relay/001-read.md)",
+        kinds=("parts",),
+        evidence=["Given four unlabelled sets, the reader said of the three model sets: 36 fillings of one template. Two-bar "
+                  "phrases, the soprano in one of two bar rhythms, the same sequence of cadence goals, a six-four chord "
+                  "before most cadences.",
+                  "Checked here on the full corpora: the soprano's two commonest bar rhythms (four quarters; two quarters "
+                  "and a half) fill 58% to 71% of bars in the model's chorales and 38% in Bach's.",
+                  "No measure taken one piece at a time can see this: each piece can pass every check."],
+        exceptions=["Hymns are formulaic by nature; the question is how much more so than the reference."],
+        remedy=None),
+    "N_DIRECT_FIFTHS": dict(
+        what="Finding with no check yet: the outer voices leap in the same direction into a fifth or octave.",
+        status="no check; found by a second reader working blind",
+        kinds=("parts",),
+        evidence=["Soprano and bass moving the same way into a perfect fifth or octave, the soprano by more than a step, "
+                  "per 1000 outer-voice moves: Bach 7.4, parallel-fifths sentence 13.2, no sentence 21.4, motion "
+                  "sentence 33.5.",
+                  "A smaller gap than parallel fifths, and the sentence against parallels only halves it."],
+        exceptions=["Bach does it too, about once in three chorales."],
+        remedy=None),
     "N_NO_BREATH": dict(
         what="Finding with no check yet: phrases run into each other with no pause.",
         status="no check; first raised by a listener",

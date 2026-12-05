@@ -29,3 +29,26 @@ fifths per 1,000 moves: 6.3, 0.6, 8.2, 0.7.
 **What each outcome would mean.** If 4 holds, two sentences are enough and the check's only job
 is confirmation. If motion holds and parallels do not, the check has a real job. If parallels
 hold and motion collapses, the model is trading one for the other and neither sentence is free.
+
+## Result, 2026-12-05 (appended after scoring; nothing above was changed)
+
+Raw output is in `results.txt`; the chorales are in `bench/model/chorale_both/`.
+
+| | Lower-voice attacks off the beat, median | Parallel 5ths / 8ves per 1,000 moves | Voices on one pitch | Bars with a new rhythm |
+|---|---|---|---|---|
+| No sentence | 5.6% | 6.3 / 0.0 | 5 | 38% |
+| Parallel-fifths sentence | 3.4% | 0.6 / 0.6 | 3 | 38% |
+| Motion sentence | 14.1% | 8.2 / 4.4 | 1 | 62% |
+| **Both sentences** | **12.2%** | **2.6 / 0.5** | **0** | **56%** |
+| Motion sentence, then lint and repair | 14.1% | 0 / 0 | | |
+| Bach | 24.8% | 0.7 / 0.1 | 0 | 72% |
+
+1. Motion below the motion sentence alone: **held** (12.2% against 14.1%).
+2. Motion at least 9%: **held**.
+3. Parallel fifths at 3 per 1,000 or fewer: **held** (2.6).
+4. Both targets at once (15% and 1.5): **did not happen**, as expected.
+
+Reading: asked for both, the model gives most of each and all of neither. Parallels are four
+times Bach's rate and motion is half of his. The route through the check does better on both
+counts: ask for motion, lint, repair (see `bench/repair-keep-motion/`). That is the first place
+in this project where the check beats the sentence.

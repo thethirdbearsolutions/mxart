@@ -1,0 +1,194 @@
+{
+ "X/98db42f0.mid": {
+  "source": "bach",
+  "piece": "bwv428"
+ },
+ "X/1b636759.mid": {
+  "source": "bach",
+  "piece": "bwv92"
+ },
+ "X/026c65ef.mid": {
+  "source": "bach",
+  "piece": "bwv395"
+ },
+ "X/531aef66.mid": {
+  "source": "bach",
+  "piece": "bwv318"
+ },
+ "X/f897932c.mid": {
+  "source": "bach",
+  "piece": "bwv148"
+ },
+ "X/858fca3b.mid": {
+  "source": "bach",
+  "piece": "bwv298"
+ },
+ "X/41174c12.mid": {
+  "source": "bach",
+  "piece": "bwv291"
+ },
+ "X/3edf70c8.mid": {
+  "source": "bach",
+  "piece": "bwv103"
+ },
+ "X/7f045eca.mid": {
+  "source": "bach",
+  "piece": "bwv48"
+ },
+ "X/b0469461.mid": {
+  "source": "bach",
+  "piece": "bwv64"
+ },
+ "X/c2926fae.mid": {
+  "source": "bach",
+  "piece": "bwv77"
+ },
+ "X/af41954b.mid": {
+  "source": "bach",
+  "piece": "bwv145-a"
+ },
+ "Y/24e9c32b.mid": {
+  "source": "none",
+  "piece": "c16"
+ },
+ "Y/c839e25a.mid": {
+  "source": "none",
+  "piece": "c05"
+ },
+ "Y/aa056f7f.mid": {
+  "source": "none",
+  "piece": "c06"
+ },
+ "Y/c49b01c7.mid": {
+  "source": "none",
+  "piece": "c01"
+ },
+ "Y/dac68e63.mid": {
+  "source": "none",
+  "piece": "c14"
+ },
+ "Y/c88a6a37.mid": {
+  "source": "none",
+  "piece": "c03"
+ },
+ "Y/9c466f39.mid": {
+  "source": "none",
+  "piece": "c09"
+ },
+ "Y/4f37d575.mid": {
+  "source": "none",
+  "piece": "c11"
+ },
+ "Y/f7f8f9f5.mid": {
+  "source": "none",
+  "piece": "c08"
+ },
+ "Y/44f0538b.mid": {
+  "source": "none",
+  "piece": "c10"
+ },
+ "Y/f29b3d64.mid": {
+  "source": "none",
+  "piece": "c15"
+ },
+ "Y/68998161.mid": {
+  "source": "none",
+  "piece": "c04"
+ },
+ "W/3eee97d3.mid": {
+  "source": "fifths",
+  "piece": "d10"
+ },
+ "W/40a00ac3.mid": {
+  "source": "fifths",
+  "piece": "d08"
+ },
+ "W/1e358c91.mid": {
+  "source": "fifths",
+  "piece": "d05"
+ },
+ "W/3d341cf5.mid": {
+  "source": "fifths",
+  "piece": "d02"
+ },
+ "W/647b2630.mid": {
+  "source": "fifths",
+  "piece": "d13"
+ },
+ "W/a8776cf9.mid": {
+  "source": "fifths",
+  "piece": "d07"
+ },
+ "W/1ab6c23e.mid": {
+  "source": "fifths",
+  "piece": "d11"
+ },
+ "W/b4e2f549.mid": {
+  "source": "fifths",
+  "piece": "d15"
+ },
+ "W/0b671880.mid": {
+  "source": "fifths",
+  "piece": "d09"
+ },
+ "W/f0a2814c.mid": {
+  "source": "fifths",
+  "piece": "d12"
+ },
+ "W/06a74563.mid": {
+  "source": "fifths",
+  "piece": "d04"
+ },
+ "W/c3014db3.mid": {
+  "source": "fifths",
+  "piece": "d16"
+ },
+ "Z/403bed57.mid": {
+  "source": "motion",
+  "piece": "e14"
+ },
+ "Z/805414ec.mid": {
+  "source": "motion",
+  "piece": "e01"
+ },
+ "Z/98b3c019.mid": {
+  "source": "motion",
+  "piece": "e12"
+ },
+ "Z/2a3c04ed.mid": {
+  "source": "motion",
+  "piece": "e15"
+ },
+ "Z/83e214f2.mid": {
+  "source": "motion",
+  "piece": "e16"
+ },
+ "Z/4d253cf6.mid": {
+  "source": "motion",
+  "piece": "e09"
+ },
+ "Z/ddec0311.mid": {
+  "source": "motion",
+  "piece": "e07"
+ },
+ "Z/950aad58.mid": {
+  "source": "motion",
+  "piece": "e04"
+ },
+ "Z/287b2927.mid": {
+  "source": "motion",
+  "piece": "e05"
+ },
+ "Z/0557ee7b.mid": {
+  "source": "motion",
+  "piece": "e06"
+ },
+ "Z/eafeb71a.mid": {
+  "source": "motion",
+  "piece": "e11"
+ },
+ "Z/99508fb5.mid": {
+  "source": "motion",
+  "piece": "e10"
+ }
+}
