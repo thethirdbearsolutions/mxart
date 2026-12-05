@@ -173,3 +173,12 @@ def test_rest_does_not_hide_parallel():
     src = "mxart 1\ntempo 100\ntime 4/4\ngrid 8\n@voices hi lo\n@track hi\n| C5 - . D5 - - - - |\n@track lo\n| F4 - . G4 - - - - |\n"
     info, warn = mxart.lint(mxart.parse(src, "t"), None)
     assert any(w.startswith("W_PARALLEL_5TH") for w in warn)
+
+
+def test_revise_reports_change_and_warning(tmp_path):
+    head = "mxart 1\ntempo 100\ntime 4/4\ngrid 4\n@voices hi lo\n"
+    a = tmp_path / "a.mx"; b = tmp_path / "b.mx"
+    a.write_text(head + "@track hi\n| C5 D5 E5 D5 | C5 D5 E5 D5 |\n@track lo\n| F4 G4 C4 B3 | A3 B3 C4 B3 |\n")
+    b.write_text(head + "@track hi\n| C5 D5 E5 D5 | C5 D5 E5 D5 |\n@track lo\n| F4 B3 C4 B3 | A3 B3 C4 B3 |\n")
+    out = mxart.revise(str(a), str(b))
+    assert "lo, bar 1 beat 2: G4 became B3" in out and "gone: W_PARALLEL_5TH" in out

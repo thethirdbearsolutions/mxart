@@ -213,3 +213,23 @@ correctly, short of the 65% I had put at 45%. Six of seven registered expectatio
 Two things to carry forward. `W_LEAP` fires on 2 of 20 fresh Bach chorales as written, so its
 threshold now has a false-alarm rate. And a single file cannot show an improvement: that needs a
 before and an after.
+
+## 13. `revise`: a before and an after
+
+Built because of section 12. `mxart revise BEFORE AFTER --against DIR` lists the notes that
+changed, the warnings that went and came, and each measure that moved, saying whether it moved
+toward the reference and whether it crossed the edge of the reference band.
+
+First uses, both on material already in the repo:
+
+- The 20 round-1 repair pairs that are still on disk (`repair/orig` against arms A, B, C): 37 notes
+  changed, 36 warnings gone, 3 new. Two repairs pushed "moves by step" out of the Bach band; one
+  brought "leaps" in and one brought "most-used pitch" in. So by these measures the repairs were
+  close to free, which fits what the listener said: the repairs were not heard as better, and
+  nothing here says they should be.
+- A planted wrong-note file from packet 3 (`10c4e924` against its source): two alto notes changed,
+  no measure moved, and one warning *went away* (`W_MONOTONE`, because the wrong notes broke up a
+  pinned alto). A fault that reads as an improvement. `revise` shows where the change is; it does
+  not yet know a chord tone from a wrong note.
+
+Not yet tested blind. The next packet should be pairs.

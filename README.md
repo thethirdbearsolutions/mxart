@@ -51,6 +51,7 @@ with `#` are comments.
 | `roll FILE` | A text piano roll with bar and beat rulers. `--full` gives a row per semitone. |
 | `render FILE -o out.mid [--wav out.wav]` | A type 1 MIDI file, and a plain synth to listen with. |
 | `import in.mid -o out.mx --grid N` | MIDI as text. Overlapping notes become extra voices. Says how many notes were off the grid. |
+| `revise BEFORE AFTER [--against DIR] [--voices NAMES]` | What a revision did: the notes that changed, the warnings that went and came, and which measures moved toward or away from a reference. One file cannot show an improvement; two can. |
 | `cmp A B` | Do two files (`.mx` or `.mid`) hold the same notes? |
 
 Errors: `E_BAR_LENGTH E_BAD_NOTE E_HOLD E_UNKNOWN_KEY E_TRACK_LENGTH E_BAD_OPT E_BAD_ROW

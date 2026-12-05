@@ -797,6 +797,80 @@ def describe(path, against=None):
     return "\n".join(out)
 
 
+def revise(before, after, against=None, voices=None):
+    """What a revision did: which notes changed, which warnings went and came, and which way each
+    measure moved. A single file cannot show an improvement; a before and an after can."""
+    import glob as _glob, os as _os
+    docs = []
+    for path in (before, after):
+        d = load_any(path) if _os.path.isfile(path) and path.endswith((".mid", ".midi", ".mx")) else None
+        if d is None:
+            return f"revise: cannot read {path}"
+        if voices and not d.voices:
+            d.voices = [(0, voices)]
+        docs.append(d)
+    a, b = docs
+    if a.grid != b.grid or a.num != b.num:
+        return "revise: the two files have different grids or time signatures"
+    out = [f"{before} -> {after}"]
+    changes = []
+    for ta in a.tracks:
+        tb = next((t for t in b.tracks if t.name == ta.name), None)
+        if tb is None:
+            changes.append((0, f"  track {ta.name}: removed")); continue
+        na, nb = {n.start: n for n in ta.notes}, {n.start: n for n in tb.notes}
+        for st in sorted(set(na) | set(nb)):
+            x, y = na.get(st), nb.get(st)
+            nm = lambda n: ("drum " + str(n.pitch)) if ta.kind == "drums" else name_of(n.pitch, a.flats)
+            if x and y and (x.pitch, x.dur) != (y.pitch, y.dur):
+                what = f"{nm(x)} became {nm(y)}" if x.pitch != y.pitch else f"{nm(x)} now lasts {y.dur} cell(s), was {x.dur}"
+            elif x and not y:
+                what = f"{nm(x)} removed"
+            elif y and not x:
+                what = f"{nm(y)} added"
+            else:
+                continue
+            changes.append((st, f"  {ta.name}, {a.where(st)}: {what}"))
+    for tb in b.tracks:
+        if not any(t.name == tb.name for t in a.tracks):
+            changes.append((0, f"  track {tb.name}: added"))
+    out.append(f"notes changed: {len(changes)}" + ("" if changes else " (the same notes)"))
+    out += [c for _, c in sorted(changes)[:24]] + ([f"  ... and {len(changes) - 24} more"] if len(changes) > 24 else [])
+    strip = lambda w: w.replace(a.path, "").replace(b.path, "")
+    wa, wb = [strip(w) for w in lint(a, None)[1]], [strip(w) for w in lint(b, None)[1]]
+    gone, came = [w for w in wa if w not in wb], [w for w in wb if w not in wa]
+    out.append(f"warnings: {len(wa)} before, {len(wb)} after; {len(gone)} gone, {len(came)} new"
+               + ("" if a.voices else "   (no @voices group: parallels not checked; pass --voices)"))
+    out += [f"  gone: {w}" for w in gone[:12]] + [f"  new:  {w}" for w in came[:12]]
+    ma, mb = measures(a), measures(b)
+    ref = []
+    if against:
+        for f in sorted(_glob.glob(_os.path.join(against, "**", "*.mx"), recursive=True) + _glob.glob(_os.path.join(against, "**", "*.mid"), recursive=True)):
+            d = load_any(f); r = measures(d) if d else None
+            if r: ref.append(r)
+    if ma and mb:
+        out.append("measures that moved" + (f", against {len(ref)} pieces under {against}" if ref else "") + ":")
+        moved = 0
+        for k, label in MEASURES:
+            if abs(ma[k] - mb[k]) < 0.05:
+                continue
+            moved += 1
+            line = f"  {label:<46}{ma[k]:>6.1f} -> {mb[k]:<6.1f}"
+            if ref:
+                v = sorted(r[k] for r in ref); lo, mid, hi = v[len(v) // 10], v[len(v) // 2], v[-1 - len(v) // 10]
+                inside = lambda x: lo <= x <= hi
+                way = ("toward" if abs(mb[k] - mid) < abs(ma[k] - mid) else "away from") + f" the reference ({mid:.1f}; middle 80% {lo:.1f} to {hi:.1f})"
+                if inside(ma[k]) and inside(mb[k]):
+                    way = f"both inside the reference band ({lo:.1f} to {hi:.1f})"
+                if inside(ma[k]) != inside(mb[k]):
+                    way += ", now inside the band" if inside(mb[k]) else ", NOW OUTSIDE THE BAND"
+                line += "  " + way
+            out.append(line)
+        if not moved:
+            out.append("  none")
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- the knowledge base
 # Each code is an entry: what it means, where it stands, what was measured, when it is wrong, and
 # the sentence that makes a model avoid it. A warning is where a finding lives; `explain` reads it back.
@@ -1038,12 +1112,18 @@ def main(argv=None):
     p.add_argument("code", nargs="?")
     p = sub.add_parser("brief", help="the sentences to put in a composing brief, from the knowledge base")
     p.add_argument("--kind", choices=("parts", "melody"), default="parts", help="parts: several voices; melody: one line")
+    p = sub.add_parser("revise", help="what a revision did: notes changed, warnings gone and new, measures moved toward or away from a reference")
+    p.add_argument("before"); p.add_argument("after"); p.add_argument("--against", metavar="DIR")
+    p.add_argument("--voices", metavar="NAMES", help="track names, highest first, to check for parallels when the files have no @voices line")
     p = sub.add_parser("cmp", help="do two files (.mx or .mid) hold the same notes? velocities aren't compared")
     p.add_argument("a"); p.add_argument("b")
     a = ap.parse_args(argv)
 
     if a.cmd == "describe":
         print(describe(a.file, a.against))
+        return 0
+    if a.cmd == "revise":
+        print(revise(a.before, a.after, a.against, a.voices.replace(",", " ").split() if a.voices else None))
         return 0
     if a.cmd == "explain":
         text = explain(a.code)
