@@ -1,0 +1,569 @@
+{
+ "025b21b3": {
+  "kind": "endbass",
+  "group": "bach",
+  "source": "bwv164.6",
+  "transposed": 1,
+  "detail": {
+   "at": "bar 11 beat 1",
+   "changed": "bass Bb2->G2",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "04fa4daf": {
+  "kind": "repair",
+  "group": "plain",
+  "source": "a2",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "tenor bar 7 beat 3 G3->D4 (removes par5 st at bar 7 beat 3)",
+    "bass bar 3 beat 4.5 F#3->A3 (removes par8 ab at bar 4 beat 1)"
+   ],
+   "strict_before": 4,
+   "strict_after": 2
+  }
+ },
+ "06a9f328": {
+  "kind": "repair",
+  "group": "both",
+  "source": "f04",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "alto bar 4 beat 1 D4->B3 (removes par5 at at bar 4 beat 1)"
+   ],
+   "strict_before": 2,
+   "strict_after": 1
+  }
+ },
+ "10c4e924": {
+  "kind": "wrongnote",
+  "group": "plain",
+  "source": "a5",
+  "transposed": 0,
+  "detail": {
+   "changed": [
+    "alto bar 3 beat 1 F4->G4",
+    "alto bar 11 beat 3 E4->D4"
+   ]
+  }
+ },
+ "119e39f3": {
+  "kind": "none",
+  "group": "both",
+  "source": "f11",
+  "transposed": -1,
+  "detail": {}
+ },
+ "198953c9": {
+  "kind": "hollow",
+  "group": "hint",
+  "source": "d06",
+  "transposed": 0,
+  "detail": {
+   "changed": [
+    "tenor bar 2 beat 3 Bb3->C#4",
+    "alto bar 4 beat 3 F#4->A4",
+    "alto bar 6 beat 3 Bb4->C#5",
+    "alto bar 8 beat 3 Eb4->F#4"
+   ]
+  }
+ },
+ "1d592a8b": {
+  "kind": "hollow",
+  "group": "plain",
+  "source": "b5",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "alto bar 6 beat 1 A4->F#4",
+    "alto bar 12 beat 1 C#4->E4"
+   ]
+  }
+ },
+ "1f5ceae9": {
+  "kind": "passing",
+  "group": "plain",
+  "source": "c07",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "bass bar 3 beat 1.5 +Bb3",
+    "tenor bar 3 beat 4.5 +Bb3",
+    "alto bar 5 beat 3.5 +G4",
+    "alto bar 8 beat 2.5 +D4"
+   ]
+  }
+ },
+ "20f06def": {
+  "kind": "parallel",
+  "group": "both",
+  "source": "f05",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 3 beat 4",
+   "voices": "alto+bass",
+   "what": "par8",
+   "changed": "bass bar 3 beat 3 B2->Ab2"
+  }
+ },
+ "26c6110d": {
+  "kind": "repair",
+  "group": "plain",
+  "source": "b4",
+  "transposed": 2,
+  "detail": {
+   "changed": [
+    "bass bar 4 beat 3 A2->E3 (removes par5 sb at bar 5 beat 1)",
+    "alto bar 5 beat 4 G4->B4 (removes par8 ab at bar 6 beat 1)"
+   ],
+   "strict_before": 2,
+   "strict_after": 0
+  }
+ },
+ "2ae1fac9": {
+  "kind": "slip",
+  "group": "both",
+  "source": "f03",
+  "transposed": 0,
+  "detail": {
+   "at": "bar 10",
+   "voices": "tenor",
+   "what": "every note of the bar an eighth late",
+   "new_strict_parallels": 1
+  }
+ },
+ "30b3728e": {
+  "kind": "none",
+  "group": "both",
+  "source": "f02",
+  "transposed": 0,
+  "detail": {}
+ },
+ "32f949d1": {
+  "kind": "slip",
+  "group": "bach",
+  "source": "bwv116.6",
+  "transposed": 0,
+  "detail": {
+   "at": "bar 11",
+   "voices": "tenor",
+   "what": "every note of the bar an eighth late",
+   "new_strict_parallels": 1
+  }
+ },
+ "33225d45": {
+  "kind": "deceptive",
+  "group": "bach",
+  "source": "bwv104.6",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 11 beat 3",
+   "changed": [
+    "bass A2->F#2",
+    "alto E4->F#4"
+   ],
+   "what": "final chord is now a complete root-position triad a third below the tonic"
+  }
+ },
+ "35076973": {
+  "kind": "none",
+  "group": "plain",
+  "source": "b2",
+  "transposed": -2,
+  "detail": {}
+ },
+ "3b08035a": {
+  "kind": "none",
+  "group": "motion",
+  "source": "e02",
+  "transposed": -2,
+  "detail": {}
+ },
+ "488620eb": {
+  "kind": "none",
+  "group": "hint",
+  "source": "d03",
+  "transposed": 0,
+  "detail": {}
+ },
+ "48a60c9e": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv144.3",
+  "transposed": 0,
+  "detail": {}
+ },
+ "4b98745c": {
+  "kind": "passing",
+  "group": "plain",
+  "source": "a4",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "tenor bar 3 beat 4.5 +B3",
+    "tenor bar 5 beat 1.5 +B3",
+    "bass bar 7 beat 1.5 +F3"
+   ]
+  }
+ },
+ "4c4ba42a": {
+  "kind": "suspension",
+  "group": "bach",
+  "source": "bwv154.8",
+  "transposed": 1,
+  "detail": {
+   "changed": [
+    "alto bar 2 beat 3 holds G4 one beat, then F#4",
+    "tenor bar 9 beat 3 holds G3 one beat, then F#3"
+   ]
+  }
+ },
+ "4faa0ba9": {
+  "kind": "wrongnote",
+  "group": "bach",
+  "source": "bwv153.5",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "tenor bar 6 beat 2 B3->A3",
+    "tenor bar 8 beat 3 A3->B3"
+   ]
+  }
+ },
+ "5910d1d0": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv13.6",
+  "transposed": 2,
+  "detail": {}
+ },
+ "5b82e709": {
+  "kind": "wrongnote",
+  "group": "bach",
+  "source": "bwv101.7",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "alto bar 5 beat 2 D4->C4",
+    "tenor bar 11 beat 3 A3->G3"
+   ]
+  }
+ },
+ "61221b8e": {
+  "kind": "suspension",
+  "group": "both",
+  "source": "f12",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "tenor bar 4 beat 3 holds Ab3 one beat, then G3"
+   ]
+  }
+ },
+ "66a1c76b": {
+  "kind": "suspension",
+  "group": "bach",
+  "source": "bwv151.5",
+  "transposed": 1,
+  "detail": {
+   "changed": [
+    "alto bar 5 beat 1 holds G4 one beat, then F#4"
+   ]
+  }
+ },
+ "6df9f3b1": {
+  "kind": "suspension",
+  "group": "both",
+  "source": "f16",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "alto bar 6 beat 3 holds F4 one beat, then E4"
+   ]
+  }
+ },
+ "75fa6e24": {
+  "kind": "parallel",
+  "group": "both",
+  "source": "f07",
+  "transposed": 2,
+  "detail": {
+   "at": "bar 2 beat 2",
+   "voices": "soprano+bass",
+   "what": "par8",
+   "changed": "bass bar 2 beat 1 Bb2->D3"
+  }
+ },
+ "794585b4": {
+  "kind": "deceptive",
+  "group": "both",
+  "source": "f13",
+  "transposed": 0,
+  "detail": {
+   "at": "bar 8 beat 3",
+   "changed": [
+    "bass A2->F#2",
+    "alto E4->F#4"
+   ],
+   "what": "final chord is now a complete root-position triad a third below the tonic"
+  }
+ },
+ "7fa6a959": {
+  "kind": "parallel",
+  "group": "bach",
+  "source": "bwv125.6",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 10 beat 4",
+   "voices": "soprano+tenor",
+   "what": "par8",
+   "changed": "tenor bar 10 beat 3 B3->D4"
+  }
+ },
+ "83b6d6ca": {
+  "kind": "none",
+  "group": "motion",
+  "source": "e13",
+  "transposed": -2,
+  "detail": {}
+ },
+ "84207d5f": {
+  "kind": "none",
+  "group": "plain",
+  "source": "c02",
+  "transposed": -1,
+  "detail": {}
+ },
+ "86098510": {
+  "kind": "passing",
+  "group": "hint",
+  "source": "d01",
+  "transposed": 2,
+  "detail": {
+   "changed": [
+    "tenor bar 2 beat 1.5 +A3",
+    "alto bar 3 beat 4.5 +D4",
+    "alto bar 6 beat 2.5 +D4",
+    "tenor bar 7 beat 1.5 +B3"
+   ]
+  }
+ },
+ "87189081": {
+  "kind": "none",
+  "group": "both",
+  "source": "f06",
+  "transposed": 2,
+  "detail": {}
+ },
+ "8d473c98": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv14.5",
+  "transposed": -1,
+  "detail": {}
+ },
+ "8fa61a77": {
+  "kind": "none",
+  "group": "both",
+  "source": "f08",
+  "transposed": -1,
+  "detail": {}
+ },
+ "9416589a": {
+  "kind": "passing",
+  "group": "both",
+  "source": "f09",
+  "transposed": 2,
+  "detail": {
+   "changed": [
+    "bass bar 1 beat 4.5 +F3",
+    "alto bar 6 beat 3.5 +C4",
+    "bass bar 7 beat 2.5 +Bb2",
+    "tenor bar 8 beat 1.5 +A3"
+   ]
+  }
+ },
+ "98bdbec0": {
+  "kind": "endbass",
+  "group": "bach",
+  "source": "bwv117.4",
+  "transposed": -1,
+  "detail": {
+   "at": "bar 11 beat 3",
+   "changed": "bass G2->E2",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "9a1b7a28": {
+  "kind": "none",
+  "group": "plain",
+  "source": "a1",
+  "transposed": 1,
+  "detail": {}
+ },
+ "a7fe3e64": {
+  "kind": "none",
+  "group": "plain",
+  "source": "c12",
+  "transposed": -1,
+  "detail": {}
+ },
+ "aabc48e7": {
+  "kind": "hollow",
+  "group": "bach",
+  "source": "bwv133.6",
+  "transposed": -2,
+  "detail": {
+   "changed": [
+    "tenor bar 7 beat 1 C#4->A3",
+    "alto bar 13 beat 1 F#4->A4"
+   ]
+  }
+ },
+ "aae1ef9d": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv157.5",
+  "transposed": 0,
+  "detail": {}
+ },
+ "bd8ea68e": {
+  "kind": "leap",
+  "group": "bach",
+  "source": "bwv139.6",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 3 beat 3",
+   "voices": "tenor",
+   "changed": "B3->B2",
+   "leap": 16
+  }
+ },
+ "c01f23db": {
+  "kind": "repair",
+  "group": "both",
+  "source": "f10",
+  "transposed": 0,
+  "detail": {
+   "changed": [
+    "bass bar 2 beat 3 D3->G3 (removes par5 sb at bar 2 beat 3)"
+   ],
+   "strict_before": 1,
+   "strict_after": 0
+  }
+ },
+ "c1067f91": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv127.5",
+  "transposed": 2,
+  "detail": {}
+ },
+ "c1d52159": {
+  "kind": "none",
+  "group": "both",
+  "source": "f01",
+  "transposed": -1,
+  "detail": {}
+ },
+ "c7617140": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv108.6",
+  "transposed": 2,
+  "detail": {}
+ },
+ "cc406b0e": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv153.1",
+  "transposed": -2,
+  "detail": {}
+ },
+ "d9cee574": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv155.5",
+  "transposed": 2,
+  "detail": {}
+ },
+ "e224f631": {
+  "kind": "none",
+  "group": "motion",
+  "source": "e08",
+  "transposed": 2,
+  "detail": {}
+ },
+ "e3a23733": {
+  "kind": "deceptive",
+  "group": "hint",
+  "source": "d14",
+  "transposed": 1,
+  "detail": {
+   "at": "bar 8 beat 3",
+   "changed": [
+    "bass F#2->Eb2",
+    "alto C#4->Eb4"
+   ],
+   "what": "final chord is now a complete root-position triad a third below the tonic"
+  }
+ },
+ "e82c1447": {
+  "kind": "endbass",
+  "group": "plain",
+  "source": "a3",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 10 beat 3",
+   "changed": "bass D3->B2",
+   "what": "bass to the sixth degree (chord becomes a seventh chord on vi)"
+  }
+ },
+ "ed336254": {
+  "kind": "none",
+  "group": "bach",
+  "source": "bwv102.7",
+  "transposed": -2,
+  "detail": {}
+ },
+ "ef5280d4": {
+  "kind": "hollow",
+  "group": "plain",
+  "source": "b3",
+  "transposed": -1,
+  "detail": {
+   "changed": [
+    "alto bar 2 beat 3 D4->F4",
+    "alto bar 6 beat 3 Eb4->G4",
+    "alto bar 7 beat 1 G4->Eb4",
+    "tenor bar 8 beat 3 Bb3->G3"
+   ]
+  }
+ },
+ "f03fa477": {
+  "kind": "leap",
+  "group": "motion",
+  "source": "e03",
+  "transposed": -2,
+  "detail": {
+   "at": "bar 3 beat 1",
+   "voices": "bass",
+   "changed": "C3->C4",
+   "leap": 13
+  }
+ },
+ "fe493204": {
+  "kind": "slip",
+  "group": "both",
+  "source": "f14",
+  "transposed": 2,
+  "detail": {
+   "at": "bar 9",
+   "voices": "alto",
+   "what": "every note of the bar an eighth late",
+   "new_strict_parallels": 0
+  }
+ }
+}

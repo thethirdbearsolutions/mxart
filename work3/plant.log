@@ -1,0 +1,56 @@
+55 files
+33225d45 deceptive bach bwv104.6 -2 {'at': 'bar 11 beat 3', 'changed': ['bass A2->F#2', 'alto E4->F#4'], 'what': 'final chord is now a complete root-position triad a third below the tonic'}
+794585b4 deceptive both f13 0 {'at': 'bar 8 beat 3', 'changed': ['bass A2->F#2', 'alto E4->F#4'], 'what': 'final chord is now a complete root-position triad a third below the tonic'}
+e3a23733 deceptive hint d14 1 {'at': 'bar 8 beat 3', 'changed': ['bass F#2->Eb2', 'alto C#4->Eb4'], 'what': 'final chord is now a complete root-position triad a third below the tonic'}
+025b21b3 endbass bach bwv164.6 1 {'at': 'bar 11 beat 1', 'changed': 'bass Bb2->G2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+98bdbec0 endbass bach bwv117.4 -1 {'at': 'bar 11 beat 3', 'changed': 'bass G2->E2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+e82c1447 endbass plain a3 -2 {'at': 'bar 10 beat 3', 'changed': 'bass D3->B2', 'what': 'bass to the sixth degree (chord becomes a seventh chord on vi)'}
+198953c9 hollow hint d06 0 {'changed': ['tenor bar 2 beat 3 Bb3->C#4', 'alto bar 4 beat 3 F#4->A4', 'alto bar 6 beat 3 Bb4->C#5', 'alto bar 8 beat 3 Eb4->F#4']}
+1d592a8b hollow plain b5 -2 {'changed': ['alto bar 6 beat 1 A4->F#4', 'alto bar 12 beat 1 C#4->E4']}
+aabc48e7 hollow bach bwv133.6 -2 {'changed': ['tenor bar 7 beat 1 C#4->A3', 'alto bar 13 beat 1 F#4->A4']}
+ef5280d4 hollow plain b3 -1 {'changed': ['alto bar 2 beat 3 D4->F4', 'alto bar 6 beat 3 Eb4->G4', 'alto bar 7 beat 1 G4->Eb4', 'tenor bar 8 beat 3 Bb3->G3']}
+bd8ea68e leap bach bwv139.6 -2 {'at': 'bar 3 beat 3', 'voices': 'tenor', 'changed': 'B3->B2', 'leap': 16}
+f03fa477 leap motion e03 -2 {'at': 'bar 3 beat 1', 'voices': 'bass', 'changed': 'C3->C4', 'leap': 13}
+119e39f3 none both f11 -1 {}
+30b3728e none both f02 0 {}
+35076973 none plain b2 -2 {}
+3b08035a none motion e02 -2 {}
+488620eb none hint d03 0 {}
+48a60c9e none bach bwv144.3 0 {}
+5910d1d0 none bach bwv13.6 2 {}
+83b6d6ca none motion e13 -2 {}
+84207d5f none plain c02 -1 {}
+87189081 none both f06 2 {}
+8d473c98 none bach bwv14.5 -1 {}
+8fa61a77 none both f08 -1 {}
+9a1b7a28 none plain a1 1 {}
+a7fe3e64 none plain c12 -1 {}
+aae1ef9d none bach bwv157.5 0 {}
+c1067f91 none bach bwv127.5 2 {}
+c1d52159 none both f01 -1 {}
+c7617140 none bach bwv108.6 2 {}
+cc406b0e none bach bwv153.1 -2 {}
+d9cee574 none bach bwv155.5 2 {}
+e224f631 none motion e08 2 {}
+ed336254 none bach bwv102.7 -2 {}
+20f06def parallel both f05 -2 {'at': 'bar 3 beat 4', 'voices': 'alto+bass', 'what': 'par8', 'changed': 'bass bar 3 beat 3 B2->Ab2'}
+75fa6e24 parallel both f07 2 {'at': 'bar 2 beat 2', 'voices': 'soprano+bass', 'what': 'par8', 'changed': 'bass bar 2 beat 1 Bb2->D3'}
+7fa6a959 parallel bach bwv125.6 -1 {'at': 'bar 10 beat 4', 'voices': 'soprano+tenor', 'what': 'par8', 'changed': 'tenor bar 10 beat 3 B3->D4'}
+1f5ceae9 passing plain c07 -2 {'changed': ['bass bar 3 beat 1.5 +Bb3', 'tenor bar 3 beat 4.5 +Bb3', 'alto bar 5 beat 3.5 +G4', 'alto bar 8 beat 2.5 +D4']}
+4b98745c passing plain a4 -1 {'changed': ['tenor bar 3 beat 4.5 +B3', 'tenor bar 5 beat 1.5 +B3', 'bass bar 7 beat 1.5 +F3']}
+86098510 passing hint d01 2 {'changed': ['tenor bar 2 beat 1.5 +A3', 'alto bar 3 beat 4.5 +D4', 'alto bar 6 beat 2.5 +D4', 'tenor bar 7 beat 1.5 +B3']}
+9416589a passing both f09 2 {'changed': ['bass bar 1 beat 4.5 +F3', 'alto bar 6 beat 3.5 +C4', 'bass bar 7 beat 2.5 +Bb2', 'tenor bar 8 beat 1.5 +A3']}
+04fa4daf repair plain a2 -2 {'changed': ['tenor bar 7 beat 3 G3->D4 (removes par5 st at bar 7 beat 3)', 'bass bar 3 beat 4.5 F#3->A3 (removes par8 ab at bar 4 beat 1)'], 'strict_before': 4, 'strict_after': 2}
+06a9f328 repair both f04 -2 {'changed': ['alto bar 4 beat 1 D4->B3 (removes par5 at at bar 4 beat 1)'], 'strict_before': 2, 'strict_after': 1}
+26c6110d repair plain b4 2 {'changed': ['bass bar 4 beat 3 A2->E3 (removes par5 sb at bar 5 beat 1)', 'alto bar 5 beat 4 G4->B4 (removes par8 ab at bar 6 beat 1)'], 'strict_before': 2, 'strict_after': 0}
+c01f23db repair both f10 0 {'changed': ['bass bar 2 beat 3 D3->G3 (removes par5 sb at bar 2 beat 3)'], 'strict_before': 1, 'strict_after': 0}
+2ae1fac9 slip both f03 0 {'at': 'bar 10', 'voices': 'tenor', 'what': 'every note of the bar an eighth late', 'new_strict_parallels': 1}
+32f949d1 slip bach bwv116.6 0 {'at': 'bar 11', 'voices': 'tenor', 'what': 'every note of the bar an eighth late', 'new_strict_parallels': 1}
+fe493204 slip both f14 2 {'at': 'bar 9', 'voices': 'alto', 'what': 'every note of the bar an eighth late', 'new_strict_parallels': 0}
+4c4ba42a suspension bach bwv154.8 1 {'changed': ['alto bar 2 beat 3 holds G4 one beat, then F#4', 'tenor bar 9 beat 3 holds G3 one beat, then F#3']}
+61221b8e suspension both f12 -1 {'changed': ['tenor bar 4 beat 3 holds Ab3 one beat, then G3']}
+66a1c76b suspension bach bwv151.5 1 {'changed': ['alto bar 5 beat 1 holds G4 one beat, then F#4']}
+6df9f3b1 suspension both f16 -2 {'changed': ['alto bar 6 beat 3 holds F4 one beat, then E4']}
+10c4e924 wrongnote plain a5 0 {'changed': ['alto bar 3 beat 1 F4->G4', 'alto bar 11 beat 3 E4->D4']}
+4faa0ba9 wrongnote bach bwv153.5 -1 {'changed': ['tenor bar 6 beat 2 B3->A3', 'tenor bar 8 beat 3 A3->B3']}
+5b82e709 wrongnote bach bwv101.7 -2 {'changed': ['alto bar 5 beat 2 D4->C4', 'tenor bar 11 beat 3 A3->G3']}
