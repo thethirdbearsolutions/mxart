@@ -1,0 +1,42 @@
+mxart 1
+tempo 84
+time 4/4
+grid 8
+
+@voices soprano alto tenor bass
+@track soprano program=19 vel=90
+| G4 - G4 - A4 - - G4 |
+| G4 - - - E4 - - - |
+| E4 - C4 - F4 - E4 - |
+| D4 - - - - - . . |
+| D4 - - D4 C4 - C4 - |
+| F4 - - - E4 - - - |
+| A4 - F4 - E4 - D4 - |
+| C4 - - - - - . . |
+@track alto program=19 vel=90
+| G4 - E4 - D4 - F4 - |
+| E4 - D4 - C4 - C4 - |
+| A3 - A3 - A3 - C4 - |
+| D4 - - - - - . . |
+| G3 - G3 - C4 - A3 - |
+| D4 - D4 - C4 - A3 - |
+| F4 - C4 - C4 - D4 - |
+| C4 - - - - - . . |
+@track tenor program=19 vel=90
+| C4 - C4 - D4 - C4 - |
+| C4 - D4 - A3 - G3 - |
+| E3 - F3 - C4 - A3 - |
+| G3 - - - - - . . |
+| D3 - D3 - G3 - E3 - |
+| A3 - A3 - G3 - E3 - |
+| D4 - C4 - G3 - G3 - |
+| G3 - - - - - . . |
+@track bass program=19 vel=90
+| C3 - C3 - D3 - F3 - |
+| C3 - G2 - A2 - C3 - |
+| A2 - F2 - F2 - A2 - |
+| G2 - - - - - . . |
+| G2 - G2 - C3 - A2 - |
+| D3 - D3 - C3 - A2 - |
+| D3 - F3 - C3 - G2 - |
+| C3 - - - - - . . |
