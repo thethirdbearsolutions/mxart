@@ -4,7 +4,7 @@ sys.path.insert(0, "."); sys.path.insert(0, "listening/round2")
 import mxart, make_versions as mv
 from collections import Counter
 BACH = os.environ.get("BACH_DIR", "/home/user/mxbench/human")
-KEYS = dict(mv.KEYS); KEYS.update({f"e{i:02d}": KEYS[f"c{i:02d}"] for i in range(1, 17)})
+KEYS = dict(mv.KEYS); KEYS.update({f"{x}{i:02d}": KEYS[f"c{i:02d}"] for i in range(1, 17) for x in "efg"})
 def moves(d):
     snd = [{n.start + k: n.pitch for n in mv.track(d, v).notes for k in range(n.dur)} for v in mv.V]; n = 0
     for a in range(4):
@@ -40,6 +40,7 @@ if __name__ == "__main__":
     batch("no sentence (c01-c16, less c13)", model("bench/model/chorale/c*.mid"))
     batch("parallel-fifths sentence (d)", model("bench/model/chorale_hint/d*.mid"))
     e = batch("motion sentence (e)", model("bench/model/chorale_motion/e*.mid"))
+    batch("both sentences (f)", model("bench/model/chorale_both/f*.mid"))
     if os.path.exists(f"{BACH}/meta.json"):
         meta = json.load(open(f"{BACH}/meta.json")); docs = []
         for k in sorted(meta):
