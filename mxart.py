@@ -17,7 +17,7 @@ A tune is a plain-text grid: one cell per step, one row of bars per track.
     @drums kick
     | k...k... |                    drum rows: one palette char per cell
 
-Commands: check, lint, explain, brief, roll, render, import, cmp. Python 3.9+; --wav needs numpy.
+Commands: check, lint, describe, explain, brief, roll, render, import, cmp. Python 3.9+; --wav needs numpy.
 """
 import argparse
 import math
@@ -73,6 +73,7 @@ class Doc:
     def __init__(self, path):
         self.path = path
         self.tempo, self.num, self.den, self.grid = 120, 4, 4, 16
+        self.step = None   # cells per quarter-note beat, if the file says `step N` instead of `grid N`
         self.key = None   # (tonic pc, mode, name)
         self.palette = {}
         self.voices = []  # (line, [track names, highest first]): groups checked for part-writing
@@ -153,18 +154,26 @@ def parse(text, path):
             doc.num, doc.den = map(int, w[1].split("/"))
         elif w[0] == "grid" and len(w) == 2 and w[1].isdigit() and int(w[1]) > 0:
             doc.grid = int(w[1])
+        elif w[0] == "step" and len(w) == 2 and w[1].isdigit() and int(w[1]) > 0:
+            doc.step = int(w[1])
         elif w[0] == "key" and len(w) == 3 and w[2] in SCALES and midi_of(w[1] + "4") is not None:
             doc.key = (midi_of(w[1] + "4") % 12, w[2], w[1][0].upper() + w[1][1:])
         elif len(w) == 2 and len(w[0]) == 1 and w[0] not in RESERVED and (w[1].isdigit() and int(w[1]) < 128):
             if w[0] in doc.palette:
                 doc.err("E_DUP_KEY", i, f"drum key '{w[0]}' is already defined")
             doc.palette[w[0]] = int(w[1])
-        elif w[0] in ("tempo", "time", "grid", "key"):
+        elif w[0] in ("tempo", "time", "grid", "key", "step"):
             doc.err("E_HEADER", i, {"tempo": "tempo 20..400", "time": "time N/D with D one of 1 2 4 8 16",
-                                    "grid": "grid N (cells per bar)", "key": "key C major | key F# minor"}[w[0]]
+                                    "grid": "grid N (cells per bar)", "step": "step N (cells per quarter note)", "key": "key C major | key F# minor"}[w[0]]
                     + f", not '{line}'")
         else:
             doc.err("E_BAD_LINE", i, f"not a header, a drum key, a track or a bar row: '{line[:40]}'")
+    if doc.step is not None:
+        g = Fraction(doc.step * doc.num * 4, doc.den)
+        if g.denominator != 1:
+            doc.err("E_GRID", 1, f"step {doc.step} in {doc.num}/{doc.den} gives a bar of {float(g):g} cells; pick a step that makes it whole")
+        else:
+            doc.grid = int(g)
     if doc.cell_ticks.denominator != 1:
         doc.err("E_GRID", 1, f"grid {doc.grid} in {doc.num}/{doc.den} gives a cell of {float(doc.cell_ticks):.2f} ticks; "
                              f"pick a grid that divides {PPQ * 4 * doc.num // doc.den}")
@@ -592,6 +601,12 @@ def lint(doc, cap=8, harmony=False):
         if not any(b * g <= n.start < (b + 1) * g for t in doc.tracks for n in t.notes):
             warn.append(f"W_EMPTY_BAR (bar {b + 1}): no track attacks a note")
     for line, names in doc.voices:
+        starts = {t.name: min(n.start for n in t.notes) for t in pitched if t.notes and t.name in names}
+        first = min(starts.values(), default=0)
+        for name, st in starts.items():
+            if st - first >= 2 * g:
+                warn.append(f"W_LATE_VOICE (track {name}, {doc.where(st)}): enters {(st - first) // g} bars after the first voice; "
+                            "if that isn't meant, look for a stray delay before its first note")
         pw = part_writing(doc, names)
         warn += [w for w in pw if not w.startswith("W_CROSSING")]
         harm += [w for w in pw if w.startswith("W_CROSSING")]
@@ -676,6 +691,77 @@ def to_wav(doc, path, sr=22050):
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes((mix * 32767).astype("<i2").tobytes())
+
+
+# ---------------------------------------------------------------- describing a tune against a reference
+
+MEASURES = [("offbeat", "attacks off the beat, %"), ("newrhythm", "bars with a rhythm not heard before, %"),
+            ("lengths", "different note lengths"), ("rests", "time spent resting, %"), ("repeats", "repeated notes, %"),
+            ("steps", "moves by step, %"), ("leaps", "leaps of a fifth or more, %"), ("top", "most-used pitch, % of notes")]
+
+
+def measures(doc):
+    """Median over the pitched voices of some plain properties. No judgement in here: see `describe`."""
+    rows = []
+    g = doc.grid
+    for t in doc.tracks:
+        ns = sorted(t.notes, key=lambda n: n.start)
+        if t.kind != "track" or len(ns) < 8:
+            continue
+        ps = [n.pitch for n in ns]
+        iv = [abs(b - a) for a, b in zip(ps, ps[1:])]
+        rhy = [tuple((n.start % g, n.dur) for n in ns if b * g <= n.start < (b + 1) * g) for b in range(doc.nbars)]
+        rows.append(dict(offbeat=100 * sum(not doc.on_beat(n.start) for n in ns) / len(ns), newrhythm=100 * len(set(rhy)) / len(rhy),
+                         lengths=len({n.dur for n in ns}), rests=100 * (1 - len({n.start + k for n in ns for k in range(n.dur)}) / (doc.nbars * g)),
+                         repeats=100 * sum(i == 0 for i in iv) / len(iv), steps=100 * sum(0 < i <= 2 for i in iv) / len(iv),
+                         leaps=100 * sum(i >= 7 for i in iv) / len(iv), top=100 * Counter(ps).most_common(1)[0][1] / len(ps)))
+    if not rows:
+        return None
+    med = lambda xs: sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2
+    return {k: med([r[k] for r in rows]) for k, _ in MEASURES}
+
+
+def load_any(path):
+    """A .mx file, or a .mid read at a sixteenth-note grid."""
+    if path.endswith((".mid", ".midi")):
+        with open(path, "rb") as f:
+            data = f.read()
+        ts = read_midi(data)["timesigs"]
+        num, den = ts[0][1:] if ts else (4, 4)
+        if (16 * num) % den:
+            return None
+        doc = parse(from_midi(data, 16 * num // den)[0], path)
+    else:
+        doc = load(path)
+    return None if doc.errors else doc
+
+
+def describe(path, against=None):
+    import glob as _glob, os as _os
+    doc = load_ok(path) if not path.endswith((".mid", ".midi")) else load_any(path)
+    m = measures(doc) if doc else None
+    if m is None:
+        return f"{path}: nothing to describe (no pitched voice with 8 notes or more)"
+    ref = []
+    if against:
+        files = sorted(_glob.glob(_os.path.join(against, "**", "*.mx"), recursive=True) + _glob.glob(_os.path.join(against, "**", "*.mid"), recursive=True))
+        for f in files:
+            d = load_any(f)
+            r = measures(d) if d else None
+            if r:
+                ref.append(r)
+    out = [f"{path}: median over its voices" + (f", against {len(ref)} pieces under {against}" if against else "")]
+    for k, label in MEASURES:
+        line = f"  {label:<40}{m[k]:>7.1f}"
+        if ref:
+            v = sorted(r[k] for r in ref)
+            lo, mid, hi = v[len(v) // 10], v[len(v) // 2], v[-1 - len(v) // 10]
+            where = "below" if m[k] < lo else "above" if m[k] > hi else ""
+            line += f"   reference {mid:>6.1f}  (middle 80%: {lo:.1f} to {hi:.1f})" + (f"   <- {where} the reference" if where else "")
+        out.append(line)
+    if against and not ref:
+        out.append(f"  no readable .mx or .mid files under {against}")
+    return "\n".join(out)
 
 
 # ---------------------------------------------------------------- the knowledge base
@@ -819,19 +905,23 @@ KB = {
                   "surrounding notes together.",
                   "Ruled out: beating between the synth's partials (no correlation with the audio), and clipping (peak 0.37)."],
         exceptions=[], remedy=None),
-    "N_LATE_VOICE": dict(
-        what="Finding with no check yet: one voice starts bars after the others because of a stray timing event.",
-        status="no check",
+    "W_LATE_VOICE": dict(
+        what="A voice of a @voices group whose first note comes two bars or more after another voice of the group has started.",
+        status="active, only within a @voices group",
         kinds=("parts",),
         evidence=["One of 42 model chorales had its soprano enter nine bars late (a tempo event with a delay, written "
-                  "before the first note). The lint was silent; of 30 repair agents shown that piece, one noticed."],
-        exceptions=["Fugues and rounds stagger entries on purpose."],
+                  "before the first note). There was no check then; of 30 repair agents shown that piece, one noticed.",
+                  "Applied to every voice it fires on 0 of 36 Bach chorales and 1 of 26 model chorales (that one), but on "
+                  "54 of 146 Corelli movements, 4 of 11 Saint-Georges stretches and 91 of 152 Haydn stretches, where "
+                  "voices enter in turn. So it is checked only where the file says the voices are a choir."],
+        exceptions=["Fugues, rounds and imitative openings stagger entries deliberately: leave those out of @voices."],
         remedy=None),
     "N_GRID": dict(
         what="Finding about the format: grid counts cells per bar, so its meaning changes with the metre.",
         status="format wart",
         kinds=(),
-        evidence=["Importing 3/4 pieces at grid 16 moved 4% of Bach's notes; grid 12 moved none.",
+        evidence=["Importing 3/4 pieces at grid 16 moved 4% of Bach's notes; grid 12 moved none. Writing `step 4` "
+                  "(cells per quarter note) instead of `grid` means the same thing in every metre.",
                   "At a sixteenth-note grid, notes that don't fit: Bach 0%, Corelli 0.3%, Saint-Georges 5%, Buxtehude 6%, "
                   "Haydn quartets 11.5%, Hummel 24% (triplets, faster notes, ornaments)."],
         exceptions=[], remedy=None),
@@ -878,6 +968,8 @@ def main(argv=None):
     p.add_argument("file"); p.add_argument("-o", required=True); p.add_argument("--wav")
     p = sub.add_parser("import", help="a .mid as .mx text, quantized to --grid")
     p.add_argument("file"); p.add_argument("-o", required=True); p.add_argument("--grid", type=int, default=16)
+    p = sub.add_parser("describe", help="plain measures of a tune, and where they fall against a folder of reference music")
+    p.add_argument("file"); p.add_argument("--against", metavar="DIR", help="a folder of .mx or .mid files to compare with")
     p = sub.add_parser("explain", help="what a code means, what was measured, when it is wrong, what to say instead")
     p.add_argument("code", nargs="?")
     p = sub.add_parser("brief", help="the sentences to put in a composing brief, from the knowledge base")
@@ -886,6 +978,9 @@ def main(argv=None):
     p.add_argument("a"); p.add_argument("b")
     a = ap.parse_args(argv)
 
+    if a.cmd == "describe":
+        print(describe(a.file, a.against))
+        return 0
     if a.cmd == "explain":
         text = explain(a.code)
         print(text if text else f"explain: E_BAD_ARG: no entry for '{a.code}'; codes: {' '.join(KB)}")

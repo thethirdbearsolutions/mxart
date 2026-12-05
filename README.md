@@ -23,7 +23,7 @@ no check yet.
 mxart 1
 tempo 112
 time 4/4
-grid 8                       cells per bar
+grid 8                       cells per bar (or `step 2`: cells per quarter note, the same in any metre)
 key C major                  optional: turns on the off-key lint
 k 36                         drum palette: one char, then a GM drum note
 
@@ -45,6 +45,7 @@ with `#` are comments.
 |---|---|
 | `check FILE...` | Every format error at once, each as `file:line: CODE (track, bar, cell): message`. Exit 1 on any. |
 | `lint FILE` | Per track: range, most-used pitch, largest leap, where it ends, which bars repeat or transpose which. Then located warnings. `--strict` exits 1 on any. |
+| `describe FILE [--against DIR]` | Plain measures of a tune (attacks off the beat, new rhythms, rests, steps, leaps), and where each falls against a folder of reference music. It makes no judgement; it is how gaps with no name get found. |
 | `explain [CODE]` | The knowledge base. For a code: what it means, what was measured on real and model-written music, when it is wrong, and the sentence to put in a brief so it doesn't happen. With no code, every entry and its status. |
 | `brief --kind parts` | Those sentences, ready to paste into a composing prompt. |
 | `roll FILE` | A text piano roll with bar and beat rulers. `--full` gives a row per semitone. |
@@ -60,7 +61,8 @@ Warnings: `W_MONOTONE` (half or more of a track is one pitch), `W_LEAP` (over an
 
 Part-writing is checked only where you ask for it. A line `@voices soprano alto tenor bass`
 (track names, highest first) turns on `W_PARALLEL_5TH` and `W_PARALLEL_8VE` between those
-voices. One that follows a note held two beats or more is marked as a likely phrase break.
+voices, and `W_LATE_VOICE` for one that starts two bars or more after the others. A parallel
+that follows a note held two beats or more is marked as a likely phrase break.
 
 `lint --harmony` also lists `W_OFF_KEY`, `W_CLASH` (a minor 2nd/9th or major 7th) and
 `W_CROSSING`. They are off by default because measured on Bach, Corelli, Haydn,

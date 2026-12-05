@@ -140,6 +140,29 @@ def test_explain_and_brief():
     assert run("brief", "--kind", "melody")[1].strip() == ""       # nothing measured for a single line yet
 
 
+def test_step_counts_cells_per_beat_in_any_metre():
+    a = mxart.parse("time 3/4\nstep 4\n@track a\n| C4 - - - D4 - - - E4 - - - |\n", "t")
+    assert a.errors == [] and a.grid == 12 and [(n.start, n.dur) for n in a.tracks[0].notes] == [(0, 4), (4, 4), (8, 4)]
+    b = mxart.parse("time 6/8\nstep 4\n@track a\n| C4 - - - - - D4 - - - - - |\n", "t")
+    assert b.errors == [] and b.grid == 12
+
+
+def test_late_voice_is_flagged():
+    text = "grid 4\n@track a\n| C4 D4 E4 F4 | G4 - - - | C4 - - - |\n@track b\n| . . . . | . . . . | C3 - - - |\n"
+    assert not any(w.startswith("W_LATE_VOICE") for w in mxart.lint(mxart.parse(text, "t"))[1])     # only for a declared choir
+    _, warn = mxart.lint(mxart.parse(text.replace("grid 4\n", "grid 4\n@voices a b\n"), "t"))
+    assert any(w.startswith("W_LATE_VOICE (track b, bar 3 beat 1): enters 2 bars after") for w in warn)
+    _, warn = mxart.lint(mxart.load(os.path.join(EX, "tune.mx")))
+    assert not any(w.startswith("W_LATE_VOICE") for w in warn)
+
+
+def test_describe_places_a_tune_against_a_reference():
+    rc, out = run("describe", os.path.join(EX, "dull.mx"), "--against", EX)
+    assert rc == 0 and "against 2 pieces" in out and "attacks off the beat, %" in out
+    rc, out = run("describe", os.path.join(EX, "tune.mx"))
+    assert rc == 0 and "reference" not in out
+
+
 if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):
