@@ -701,7 +701,8 @@ def to_wav(doc, path, sr=22050):
 
 MEASURES = [("offbeat", "attacks off the beat, %"), ("newrhythm", "bars with a rhythm not heard before, %"),
             ("lengths", "different note lengths"), ("rests", "time spent resting, %"), ("repeats", "repeated notes, %"),
-            ("steps", "moves by step, %"), ("leaps", "leaps of a fifth or more, %"), ("top", "most-used pitch, % of notes")]
+            ("steps", "moves by step, %"), ("leaps", "leaps of a fifth or more, %"), ("top", "most-used pitch, % of notes"),
+            ("hollow", "beats where the chord has no third, %"), ("final", "last chord is a triad on its bass (100 = yes)")]
 
 
 def measures(doc):
@@ -722,7 +723,35 @@ def measures(doc):
     if not rows:
         return None
     med = lambda xs: sorted(xs)[len(xs) // 2] if len(xs) % 2 else sum(sorted(xs)[len(xs) // 2 - 1:len(xs) // 2 + 1]) / 2
-    return {k: med([r[k] for r in rows]) for k, _ in MEASURES}
+    out = {k: med([r[k] for r in rows]) for k, _ in MEASURES if k in rows[0]}
+    out.update(chord_measures(doc))
+    return out
+
+
+def chord_measures(doc):
+    """Two properties of the chords, for pieces in three or more voices. They need no key.
+    A piece in fewer voices gets 0 and 100, so it never stands out on these."""
+    vs = [t for t in doc.tracks if t.kind == "track" and len(t.notes) >= 8]
+    if len(vs) < 3:
+        return dict(hollow=0.0, final=100.0)
+    snd = [{n.start + k: n.pitch for n in t.notes for k in range(n.dur)} for t in vs]
+    beat = doc.grid // doc.num if doc.grid % doc.num == 0 else 1
+    full = hollow = 0
+    last = None
+    for c in range(0, doc.nbars * doc.grid, beat):
+        ps = [m[c] for m in snd if c in m]
+        if len(ps) < 3:
+            continue
+        last = ps
+        pcs = {p % 12 for p in ps}
+        full += 1
+        hollow += not any((a - b) % 12 in (3, 4) for a in pcs for b in pcs)
+    final = 100.0
+    if last:
+        root = min(last) % 12
+        pcs = {(p - root) % 12 for p in last}
+        final = 100.0 if pcs <= {0, 3, 7} or pcs <= {0, 4, 7} else 0.0
+    return dict(hollow=100 * hollow / full if full else 0.0, final=final)
 
 
 def load_any(path):

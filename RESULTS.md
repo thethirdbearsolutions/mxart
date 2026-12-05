@@ -176,3 +176,26 @@ either check, both were counted on the corpora (`bench/gaps/gaps.py`, output in
 - **Beat to beat**: Bach does it in half his chorales, four times as often as the plain model
   set. It tracks how much the lower voices move, not how well the piece is written. As a
   warning it would run backwards, the same way `W_CLASH` and `W_OFF_KEY` did. Not added.
+
+## 11. The second blind read: everything in the chord went unseen
+
+A sibling session planted one change in each of 31 of 40 chorales (9 untouched) and I read them
+blind (`relay/002-*`). I called altered or untouched correctly for 27 of 40, found all 5 planted
+leaps and 5 of 6 planted parallels, and identified 0 of 20 changes that live in the chord: wrong
+chord tones, cadences with the third removed, a last chord moved off the tonic, and added
+passing notes (the one improvement, which I called a fault in 4 of 5 files). Read alone, the
+shipped lint flagged 61% of altered files and 56% of untouched ones, because the pieces already
+had parallels of their own. Four of my seven registered expectations held.
+
+The reader also showed that my ad-hoc scan had already computed a number that separates the
+hollow-cadence files (4, 4, 4, 8 "no third" beats against 0 or 1 elsewhere) and I had not used
+it, having no reference for what is normal. So `describe` now reports two chord measures that
+need no key, and puts them against a reference like the others:
+
+| measure | Bach (36) | model sets (74) | on the packet, after the fact |
+|---|---|---|---|
+| last chord is a triad on its bass | 100% of pieces | 98.6% | 0 in 4 of 5 "ending" files, 100 in all 35 others |
+| beats where the chord has no third | median 3.8%, most under 8.3% | median 3.1%, most under 10% | above 10% in 4 of 4 "hollow" files, but also in 3 wrong-note files, 1 parallel file and 1 untouched |
+
+These were fitted with the key open, so they count as hypotheses until a fresh packet tests
+them. The first looks like a check; the second is only a measure.
