@@ -233,3 +233,22 @@ First uses, both on material already in the repo:
   not yet know a chord tone from a wrong note.
 
 Not yet tested blind. The next packet should be pairs.
+
+## 14. The fourth blind read, in pairs: improvements become visible, and a measure rewards a fault
+
+46 before/after pairs with the order hidden (`relay/004-*`), read with `revise`. Same or changed:
+46 of 46. Which file is better, over the 34 pairs with a definite answer: right in 23, wrong in 0,
+no direction given in 11. The tool's lines alone: 23 right, 2 wrong, 9 silent. Improvements named
+by the tool alone: 7 of 11, against 0 of 12 with a single file in section 12. Six of seven
+registered expectations held.
+
+Three findings for the knowledge base:
+
+- **Toward the reference is not better.** Shifting an inner voice an eighth late for one bar
+  raises "attacks off the beat" into Bach's band. The tool called the damaged file the better one
+  in 2 of 3 such pairs. A reference band describes; it does not approve.
+- **A lazy repair looks like a clean win.** Removing a parallel by repeating the previous note
+  made every warning go away and moved no measure across an edge, 3 of 3. This is
+  `N_REPAIR_FLATTENS` caught in the act. `revise` now marks such notes.
+- **Still no line for:** a wrong chord at the final cadence (now at least shown: `revise` prints
+  both last chords), a suspension, or a wrong note that happens not to disturb a measure.

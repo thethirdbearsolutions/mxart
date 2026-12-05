@@ -814,6 +814,7 @@ def revise(before, after, against=None, voices=None):
         return "revise: the two files have different grids or time signatures"
     out = [f"{before} -> {after}"]
     changes = []
+    flat_n = [0]
     for ta in a.tracks:
         tb = next((t for t in b.tracks if t.name == ta.name), None)
         if tb is None:
@@ -824,6 +825,13 @@ def revise(before, after, against=None, voices=None):
             nm = lambda n: ("drum " + str(n.pitch)) if ta.kind == "drums" else name_of(n.pitch, a.flats)
             if x and y and (x.pitch, x.dur) != (y.pitch, y.dur):
                 what = f"{nm(x)} became {nm(y)}" if x.pitch != y.pitch else f"{nm(x)} now lasts {y.dur} cell(s), was {x.dur}"
+                prev = max((n for n in tb.notes if n.start < st), key=lambda n: n.start, default=None)
+                if x.pitch != y.pitch and prev is not None and prev.pitch == y.pitch and ta.kind == "track":
+                    what += " (now repeats the note before it)"
+                    flat_n[0] += 1
+                prev0 = max((n for n in ta.notes if n.start < st), key=lambda n: n.start, default=None)
+                if x.pitch != y.pitch and prev0 is not None and prev0.pitch == x.pitch and ta.kind == "track":
+                    what += " (no longer repeats the note before it)"
             elif x and not y:
                 what = f"{nm(x)} removed"
             elif y and not x:
@@ -836,6 +844,23 @@ def revise(before, after, against=None, voices=None):
             changes.append((0, f"  track {tb.name}: added"))
     out.append(f"notes changed: {len(changes)}" + ("" if changes else " (the same notes)"))
     out += [c for _, c in sorted(changes)[:24]] + ([f"  ... and {len(changes) - 24} more"] if len(changes) > 24 else [])
+    if flat_n[0]:
+        out.append(f"  {flat_n[0]} changed note(s) now repeat the note before: a line made flatter (see N_REPAIR_FLATTENS)")
+    ends = []
+    for d in (a, b):
+        cells = {}
+        for t in d.tracks:
+            if t.kind == "track":
+                for n in t.notes:
+                    for k in range(n.dur):
+                        cells.setdefault(n.start + k, []).append(n.pitch)
+        ends.append(cells[max(cells)] if cells else [])
+    if ends[0] and ends[1] and sorted(ends[0]) != sorted(ends[1]):
+        same_pcs = {x % 12 for x in ends[0]} == {x % 12 for x in ends[1]}
+        nm2 = lambda ps: "+".join(name_of(x, a.flats) for x in sorted(ps))
+        out.append(f"last chord: {nm2(ends[0])} became {nm2(ends[1])}"
+                   + (" (the same notes, spaced differently)" if same_pcs else
+                      " (the bass note changed)" if min(ends[0]) % 12 != min(ends[1]) % 12 else " (a different chord over the same bass)"))
     strip = lambda w: w.replace(a.path, "").replace(b.path, "")
     wa, wb = [strip(w) for w in lint(a, None)[1]], [strip(w) for w in lint(b, None)[1]]
     gone, came = [w for w in wa if w not in wb], [w for w in wb if w not in wa]
