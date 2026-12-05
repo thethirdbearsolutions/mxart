@@ -1,0 +1,8 @@
+blind-4/pairs/e82fc8a.mid -> blind-4/pairs/e82fc8b.mid
+notes changed: 1
+  bass, bar 2 beat 1: E3 became E2
+warnings: 1 before, 2 after; 0 gone, 1 new
+  new:  W_LEAP (track bass, bar 2 beat 1): F3 to E2 is 13 semitones
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                                9.8 -> 8.2     away from the reference (15.7; middle 80% 9.9 to 22.0)
+  moves by step, %                                75.3 -> 73.6    toward the reference (65.1; middle 80% 59.4 to 73.1)

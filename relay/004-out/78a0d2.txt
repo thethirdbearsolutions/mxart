@@ -1,0 +1,14 @@
+blind-4/pairs/78a0d2a.mid -> blind-4/pairs/78a0d2b.mid
+notes changed: 7
+  tenor, bar 9 beat 2: D4 now lasts 10 cell(s), was 8
+  tenor, bar 10 beat 1: C#4 removed
+  tenor, bar 10 beat 1+2/4: C#4 added
+  tenor, bar 10 beat 2: D4 removed
+  tenor, bar 10 beat 2+2/4: D4 added
+  tenor, bar 10 beat 3: E4 removed
+  tenor, bar 10 beat 3+2/4: E4 added
+warnings: 1 before, 2 after; 0 gone, 1 new
+  new:  W_PARALLEL_5TH (bar 10 beat 1+2/4): soprano and tenor move A5/D4 to G#5/C#4
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  attacks off the beat, %                         11.5 -> 14.4    toward the reference (21.0; middle 80% 14.1 to 28.6), now inside the band
+  different note lengths                           4.0 -> 4.5     both inside the reference band (3.0 to 5.0)

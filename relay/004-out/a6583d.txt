@@ -1,0 +1,19 @@
+blind-4/pairs/a6583da.mid -> blind-4/pairs/a6583db.mid
+notes changed: 12
+  alto, bar 10 beat 1: A4 became D4
+  tenor, bar 10 beat 1: D4 became A4
+  alto, bar 10 beat 2: A#4 became D4
+  tenor, bar 10 beat 2: D4 became A#4
+  alto, bar 10 beat 2+2/4: C5 became C4
+  tenor, bar 10 beat 2+2/4: C4 became C5
+  alto, bar 10 beat 3: F4 became A#3
+  tenor, bar 10 beat 3: A#3 became F4
+  alto, bar 10 beat 4: G4 became A#3
+  tenor, bar 10 beat 4: A#3 became G4
+  alto, bar 10 beat 4+2/4: A4 became A3
+  tenor, bar 10 beat 4+2/4: A3 became A4
+warnings: 1 before, 1 after; 0 gone, 0 new
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                               13.2 -> 11.4    both inside the reference band (9.9 to 22.0)
+  leaps of a fifth or more, %                      2.7 -> 3.7     both inside the reference band (1.2 to 5.3)
+  most-used pitch, % of notes                     26.0 -> 25.1    both inside the reference band (21.2 to 30.0)

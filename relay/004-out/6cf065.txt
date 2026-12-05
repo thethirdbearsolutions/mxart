@@ -1,0 +1,7 @@
+blind-4/pairs/6cf065a.mid -> blind-4/pairs/6cf065b.mid
+notes changed: 2
+  tenor, bar 2 beat 1: A3 became G3
+  tenor, bar 7 beat 1: E4 became D4
+warnings: 0 before, 0 after; 0 gone, 0 new
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  none

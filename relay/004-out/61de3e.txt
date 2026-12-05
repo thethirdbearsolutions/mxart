@@ -1,0 +1,10 @@
+blind-4/pairs/61de3ea.mid -> blind-4/pairs/61de3eb.mid
+notes changed: 2
+  tenor, bar 1 beat 3+2/4: C#4 became E4
+  tenor, bar 5 beat 1: E4 became C#4
+warnings: 3 before, 1 after; 2 gone, 0 new
+  gone: W_PARALLEL_8VE (bar 2 beat 1): soprano and tenor move C#5/C#4 to E5/E4
+  gone: W_PARALLEL_8VE (bar 5 beat 2): soprano and tenor move E5/E4 to C#5/C#4
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                                3.5 -> 5.0     toward the reference (15.7; middle 80% 9.9 to 22.0)
+  leaps of a fifth or more, %                      0.0 -> 1.6     toward the reference (3.3; middle 80% 1.2 to 5.3), now inside the band

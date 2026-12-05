@@ -1,0 +1,16 @@
+blind-4/pairs/744fc2a.mid -> blind-4/pairs/744fc2b.mid
+notes changed: 9
+  tenor, bar 7 beat 4: C4 now lasts 6 cell(s), was 4
+  tenor, bar 8 beat 1: F3 removed
+  tenor, bar 8 beat 1+2/4: F3 added
+  tenor, bar 8 beat 2: A#3 removed
+  tenor, bar 8 beat 2+2/4: A#3 added
+  tenor, bar 8 beat 3: G#3 removed
+  tenor, bar 8 beat 3+2/4: G#3 added
+  tenor, bar 8 beat 4: A#3 removed
+  tenor, bar 8 beat 4+2/4: A#3 added
+warnings: 0 before, 0 after; 0 gone, 0 new
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  attacks off the beat, %                         24.8 -> 28.0    both inside the reference band (14.1 to 28.6)
+  bars with a rhythm not heard before, %          77.3 -> 86.4    both inside the reference band (50.0 to 88.5)
+  different note lengths                           2.5 -> 3.0     toward the reference (4.5; middle 80% 3.0 to 5.0), now inside the band

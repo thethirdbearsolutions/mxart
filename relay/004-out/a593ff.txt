@@ -1,0 +1,8 @@
+blind-4/pairs/a593ffa.mid -> blind-4/pairs/a593ffb.mid
+notes changed: 1
+  tenor, bar 1 beat 4: G#4 became D#4
+warnings: 1 before, 1 after; 0 gone, 0 new
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                               11.5 -> 13.1    both inside the reference band (9.9 to 22.0)
+  moves by step, %                                60.2 -> 61.8    both inside the reference band (59.4 to 73.1)
+  most-used pitch, % of notes                     28.1 -> 29.7    both inside the reference band (21.2 to 30.0)

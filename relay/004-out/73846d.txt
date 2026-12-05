@@ -1,0 +1,7 @@
+blind-4/pairs/73846da.mid -> blind-4/pairs/73846db.mid
+notes changed: 1
+  bass, bar 6 beat 1: F2 became A#2
+warnings: 1 before, 0 after; 1 gone, 0 new
+  gone: W_PARALLEL_8VE (bar 6 beat 2): tenor and bass move F3/F2 to G#3/G#2
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  none

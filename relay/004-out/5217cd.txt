@@ -1,0 +1,14 @@
+blind-4/pairs/5217cda.mid -> blind-4/pairs/5217cdb.mid
+notes changed: 4
+  tenor, bar 3 beat 2: D#4 became C4
+  bass, bar 5 beat 1: F3 became A#3
+  tenor, bar 10 beat 1: D#4 became C4
+  alto, bar 11 beat 2: D4 became F4
+warnings: 0 before, 4 after; 0 gone, 4 new
+  new:  W_PARALLEL_5TH (bar 5 beat 1): soprano and bass move C5/F3 to F5/A#3, after a held note (fine if that is a phrase break)
+  new:  W_PARALLEL_5TH (bar 11 beat 2): alto and tenor move G4/C4 to F4/A#3
+  new:  W_PARALLEL_8VE (bar 3 beat 3): tenor and bass move C4/C3 to A#3/A#2
+  new:  W_PARALLEL_8VE (bar 10 beat 3): tenor and bass move C4/C3 to A#3/A#2, after a held note (fine if that is a phrase break)
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                               14.1 -> 11.8    both inside the reference band (9.9 to 22.0)
+  moves by step, %                                53.6 -> 65.4    toward the reference (65.1; middle 80% 59.4 to 73.1), now inside the band

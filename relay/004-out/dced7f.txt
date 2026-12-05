@@ -1,0 +1,10 @@
+blind-4/pairs/dced7fa.mid -> blind-4/pairs/dced7fb.mid
+notes changed: 2
+  bass, bar 1 beat 3: C3 became D3
+  bass, bar 3 beat 2: C3 became D3
+warnings: 2 before, 4 after; 0 gone, 2 new
+  new:  W_PARALLEL_5TH (bar 1 beat 3): soprano and bass move G4/C3 to A4/D3
+  new:  W_PARALLEL_5TH (bar 3 beat 2): soprano and bass move G4/C3 to A4/D3
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                               21.4 -> 17.9    both inside the reference band (9.9 to 22.0)
+  most-used pitch, % of notes                     27.6 -> 25.9    both inside the reference band (21.2 to 30.0)

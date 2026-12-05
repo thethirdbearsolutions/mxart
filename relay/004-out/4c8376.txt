@@ -1,0 +1,19 @@
+blind-4/pairs/4c8376a.mid -> blind-4/pairs/4c8376b.mid
+notes changed: 8
+  bass, bar 1 beat 4: C3 now lasts 4 cell(s), was 2
+  bass, bar 1 beat 4+2/4: A#2 removed
+  bass, bar 3 beat 1: A#3 now lasts 4 cell(s), was 2
+  bass, bar 3 beat 1+2/4: G#3 removed
+  tenor, bar 3 beat 4: A#3 now lasts 4 cell(s), was 2
+  tenor, bar 3 beat 4+2/4: G#3 removed
+  alto, bar 5 beat 3: D#4 now lasts 4 cell(s), was 2
+  alto, bar 5 beat 3+2/4: F4 removed
+warnings: 2 before, 4 after; 0 gone, 2 new
+  new:  W_MONOTONE (track alto): 14 of 28 notes (50%) are D#4
+  new:  W_MONOTONE (track tenor): 15 of 30 notes (50%) are A#3
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  attacks off the beat, %                          6.6 -> 3.5     away from the reference (21.0; middle 80% 14.1 to 28.6)
+  bars with a rhythm not heard before, %          43.8 -> 37.5    away from the reference (72.7; middle 80% 50.0 to 88.5)
+  repeated notes, %                               18.1 -> 18.5    both inside the reference band (9.9 to 22.0)
+  moves by step, %                                67.3 -> 60.1    both inside the reference band (59.4 to 73.1)
+  most-used pitch, % of notes                     34.9 -> 35.7    away from the reference (24.1; middle 80% 21.2 to 30.0)

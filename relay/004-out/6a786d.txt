@@ -1,0 +1,9 @@
+blind-4/pairs/6a786da.mid -> blind-4/pairs/6a786db.mid
+notes changed: 2
+  alto, bar 1 beat 3: A#3 became C4
+  alto, bar 10 beat 2: F4 became D#4
+warnings: 2 before, 2 after; 0 gone, 0 new
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                               16.2 -> 14.6    both inside the reference band (9.9 to 22.0)
+  moves by step, %                                58.2 -> 61.4    toward the reference (65.1; middle 80% 59.4 to 73.1), now inside the band
+  beats where the chord has no third, %           13.9 -> 11.1    toward the reference (3.8; middle 80% 0.0 to 8.3)

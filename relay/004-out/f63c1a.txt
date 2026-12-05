@@ -1,0 +1,7 @@
+blind-4/pairs/f63c1aa.mid -> blind-4/pairs/f63c1ab.mid
+notes changed: 1
+  bass, bar 11 beat 2: F#3 became C#3
+warnings: 0 before, 1 after; 0 gone, 1 new
+  new:  W_PARALLEL_8VE (bar 11 beat 3): soprano and bass move C#5/C#3 to B4/B2
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  moves by step, %                                55.8 -> 56.4    toward the reference (65.1; middle 80% 59.4 to 73.1)

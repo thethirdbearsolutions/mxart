@@ -1,0 +1,12 @@
+blind-4/pairs/aaf578a.mid -> blind-4/pairs/aaf578b.mid
+notes changed: 3
+  alto, bar 1 beat 3: F#4 became A4
+  alto, bar 5 beat 3: A4 became F#4
+  bass, bar 6 beat 3: A3 became E3
+warnings: 4 before, 1 after; 3 gone, 0 new
+  gone: W_PARALLEL_5TH (bar 1 beat 3): soprano and alto move B4/E4 to C#5/F#4
+  gone: W_PARALLEL_5TH (bar 5 beat 4): alto and bass move A4/D3 to B4/E3
+  gone: W_PARALLEL_5TH (bar 7 beat 1): alto and bass move E4/A3 to C#4/F#3, after a held note (fine if that is a phrase break)
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                               15.5 -> 13.8    both inside the reference band (9.9 to 22.0)
+  moves by step, %                                53.5 -> 55.1    toward the reference (65.1; middle 80% 59.4 to 73.1)

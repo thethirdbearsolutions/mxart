@@ -1,0 +1,16 @@
+blind-4/pairs/ab8ee2a.mid -> blind-4/pairs/ab8ee2b.mid
+notes changed: 8
+  alto, bar 2 beat 1: C4 became G4
+  tenor, bar 2 beat 1: G4 became C4
+  alto, bar 2 beat 2: B3 became G4
+  tenor, bar 2 beat 2: G4 became B3
+  alto, bar 2 beat 2+2/4: A3 became F#4
+  tenor, bar 2 beat 2+2/4: F#4 became A3
+  alto, bar 2 beat 3: G3 became G4
+  tenor, bar 2 beat 3: G4 became G3
+warnings: 1 before, 0 after; 1 gone, 0 new
+  gone: W_PARALLEL_8VE (bar 3 beat 1): alto and bass move G3/G2 to G4/G3, after a held note (fine if that is a phrase break)
+measures that moved, against 36 pieces under /home/user/mxbench/human/chorale:
+  repeated notes, %                                8.4 -> 13.2    toward the reference (15.7; middle 80% 9.9 to 22.0), now inside the band
+  moves by step, %                                65.9 -> 64.5    both inside the reference band (59.4 to 73.1)
+  leaps of a fifth or more, %                      4.8 -> 0.0     away from the reference (3.3; middle 80% 1.2 to 5.3), NOW OUTSIDE THE BAND
